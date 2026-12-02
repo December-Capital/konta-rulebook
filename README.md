@@ -53,7 +53,9 @@ din acest registru, așa că o cotă schimbată aici face exemplele să cadă p�
 
 - Dacă e-Factura va deveni obligatorie pentru toate firmele, și de când.
 - Dacă plafonul de rambursare a TVA crește la 70% pentru firmele care folosesc e-Factura.
-- Cifrele finale pentru 2027.
+- Prima CNAM, salariul minim și contribuțiile fixe ale fondatorului unei întreprinderi individuale
+  pentru 2027: legile bugetelor pe 2027 și hotărârea Guvernului nu sunt publicate încă. Celelalte
+  cifre pentru 2027 vin din Legea nr. 247/2026, publicată în Monitorul Oficial la 31 octombrie 2026.
 
 ## Pentru cine vrea să contribuie
 
