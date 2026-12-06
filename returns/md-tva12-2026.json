@@ -1,0 +1,979 @@
+{
+  "$schema": "../schemas/return.schema.json",
+  "id": "md-tva12-2026",
+  "return": "tva12",
+  "code": "TVA12",
+  "formLine": {
+    "ro": "Forma TVA 12",
+    "ru": "Форма TVA 12"
+  },
+  "jurisdiction": "MD",
+  "title": {
+    "ro": "Declarația privind TVA",
+    "ru": "Декларация по НДС"
+  },
+  "deadline": "tva12",
+  "period": {
+    "every": "month",
+    "printed": "MM/YYYY",
+    "source": {
+      "sourceIndex": 1,
+      "article": "Modul de completare, pct. 3.1, read 2026-12-06",
+      "page": 1,
+      "quote": "Perioada fiscală – se completează sub formă de cod cu următorul format: LL/AAAA, unde: LL – indică numărul lunii calendaristice ce corespunde perioadei fiscale pentru care se prezintă declaraţia; AAAA – indică anul respectiv."
+    }
+  },
+  "effectiveFrom": "2026-01-01",
+  "effectiveTo": null,
+  "publishedOn": "2026-12-06",
+  "status": "draft",
+  "notes": "DRAFT, not checked by a licensed accountant and not yet held against a return as filed. The layout is the blank SFS publishes as annex 1 approved by Ordinul SFS nr. 20 din 27.01.2023 (boxes 1 to 24 and 13.1, with TVA FACT and TVA LIVR); each box's meaning is the Modul de completare (annex 2 of Ordinul IFPS 1164/2012) in the text SFS publishes as in force from 01.01.2026, so this file starts with the fiscal period January 2026. The instruction for 2023-2025 is in hand and was not compared; the orders that amended it (Ordinul SFS 482/2025 and 529/2025 among them) were not read one by one, and legis.md refuses automated requests. The Russian wording is our translation, not the gazette's. What a product reads from the books ('fill.from'): supplies.standard and supplies.reduced are the invoices issued in the period at the standard rate and at the reduced rates, value without VAT and VAT, a cancelled invoice taken back out in the period of its cancellation, plus the advances received in the period on which VAT is due at such a rate (Codul fiscal art. 108 alin. (5)), less the advances settled against invoices in the period, which were declared when received and are inside the invoice's own figures; supplies.zeroRated and supplies.exempt are the invoices' lines exempt with and without the right of deduction, value only; advances.received.vat is the VAT on advances received in the period that no invoice of the same period settled (the instruction's pct. 3.14, which misprints the subbox as 11.1); purchases.domestic is the supplier invoices received in the period with lines at the standard or reduced rates, value without VAT, and the VAT of them that is deducted; services.imported, reverseCharge and purchases.imported are imports, purchases from non-residents and reverse charge. Three things here are our reading, for the compliance owner to confirm: taking a settled advance back out of boxes 1 to 4 in the period of the invoice; leaving purchases without VAT out of box 14, which the instruction allows but does not require; and showing a cancellation made in a later period inside boxes 1 to 6 and 14 to 15 rather than as an adjustment in box 11 or 18. Box 19 is the previous period's box 23; the box 24 of it that was not asked for or not accepted for refund, which the instruction adds, is a person's to add. Amounts are in lei and bani, as the books keep them. Where the electronic file of SIA „Declarație electronică” holds each box is not recorded here: its XSD is not public.",
+  "sources": [
+    {
+      "act": "Ordinul Serviciului Fiscal de Stat nr. 20 din 27.01.2023",
+      "article": "Anexa nr. 1: formularul „Declarația privind TVA” (Forma TVA 12) cu anexele TVA FACT și TVA LIVR, the blank SFS publishes (formular-tva12pdf-63d518a5010b3.pdf, 4 pages, SHA-256 f1b9ade84ceb74f2e0a7713033c5a9f7a5a3127684e504daae66e9c902c11c71); the order itself and its publication in Monitorul Oficial not read",
+      "url": "https://sfs.md/uploads/blank/174/document/formular-tva12pdf-63d518a5010b3.pdf",
+      "verified": false
+    },
+    {
+      "act": "Ordinul Inspectoratului Fiscal Principal de Stat nr. 1164 din 25.10.2012",
+      "article": "Anexa nr. 2: Modul de completare a Declarației privind TVA, the text SFS publishes as in force from 01.01.2026 (instructiune-in-vigoare-din-0101-6964a5c17092c9.11134351.pdf, 5 pages, SHA-256 6e2c5deb82afb5f1dc7ac24452afffedab4d424d4f2c156222eeea5930e5661b); the orders that amended it not read one by one",
+      "url": "https://sfs.md/uploads/blank/174/document/instructiune-in-vigoare-din-0101-6964a5c17092c9.11134351.pdf",
+      "verified": false
+    }
+  ],
+  "amounts": {
+    "currency": "MDL",
+    "decimals": 2
+  },
+  "approvedLine": {
+    "ro": "Anexa nr.1. Aprobată prin Ordinul SFS nr. 20 din 27.01.2023",
+    "ru": "Приложение № 1. Утверждено Приказом ГНС № 20 от 27.01.2023"
+  },
+  "header": [
+    {
+      "id": "fiscalCode",
+      "label": {
+        "ro": "Codul fiscal",
+        "ru": "Фискальный код"
+      },
+      "source": {
+        "sourceIndex": 0,
+        "article": "Forma TVA 12, antetul, read 2026-12-06",
+        "page": 1,
+        "quote": "Codul fiscal _____ Nr. de înregistrare TVA _ _ _ _ _ _ _"
+      }
+    },
+    {
+      "id": "vatCode",
+      "label": {
+        "ro": "Nr. de înregistrare TVA",
+        "ru": "Регистрационный номер НДС"
+      },
+      "source": {
+        "sourceIndex": 0,
+        "article": "Forma TVA 12, antetul, read 2026-12-06",
+        "page": 1,
+        "quote": "Codul fiscal _____ Nr. de înregistrare TVA _ _ _ _ _ _ _"
+      }
+    },
+    {
+      "id": "name",
+      "label": {
+        "ro": "Denumirea",
+        "ru": "Наименование"
+      },
+      "source": {
+        "sourceIndex": 0,
+        "article": "Forma TVA 12, antetul, read 2026-12-06",
+        "page": 1,
+        "quote": "Denumirea __________________________________________________"
+      }
+    },
+    {
+      "id": "address",
+      "label": {
+        "ro": "Adresa",
+        "ru": "Адрес"
+      },
+      "source": {
+        "sourceIndex": 0,
+        "article": "Forma TVA 12, antetul, read 2026-12-06",
+        "page": 1,
+        "quote": "Adresa ______________________________________________________"
+      }
+    },
+    {
+      "id": "period",
+      "label": {
+        "ro": "Perioada fiscală",
+        "ru": "Налоговый период"
+      },
+      "source": {
+        "sourceIndex": 0,
+        "article": "Forma TVA 12, antetul, read 2026-12-06",
+        "page": 1,
+        "quote": "Perioada fiscală ______________ Data prezentării ______________"
+      }
+    },
+    {
+      "id": "filedOn",
+      "label": {
+        "ro": "Data prezentării",
+        "ru": "Дата представления"
+      },
+      "source": {
+        "sourceIndex": 0,
+        "article": "Forma TVA 12, antetul, read 2026-12-06",
+        "page": 1,
+        "quote": "Perioada fiscală ______________ Data prezentării ______________"
+      }
+    },
+    {
+      "id": "economicClassification",
+      "label": {
+        "ro": "Clasificarea economică",
+        "ru": "Экономическая классификация"
+      },
+      "source": {
+        "sourceIndex": 0,
+        "article": "Forma TVA 12, antetul, read 2026-12-06",
+        "page": 1,
+        "quote": "Clasificarea economică:________"
+      }
+    }
+  ],
+  "columns": {
+    "value": {
+      "ro": "Valoarea fără TVA (lei)",
+      "ru": "Стоимость без НДС (леев)"
+    },
+    "vat": {
+      "ro": "Suma TVA (lei)",
+      "ru": "Сумма НДС (леев)"
+    }
+  },
+  "rows": [
+    {
+      "label": {
+        "ro": "Livrări de mărfuri și servicii",
+        "ru": "Поставки товаров и услуг"
+      },
+      "value": "1",
+      "vat": "2"
+    },
+    {
+      "label": {
+        "ro": "Livrări de mărfuri, servicii la cotă redusă",
+        "ru": "Поставки товаров, услуг по сниженной ставке"
+      },
+      "value": "3",
+      "vat": "4"
+    },
+    {
+      "label": {
+        "ro": "Livrări de mărfuri și servicii scutite de TVA cu drept de deducere",
+        "ru": "Поставки товаров и услуг, освобождённые от НДС с правом вычета"
+      },
+      "value": "5"
+    },
+    {
+      "label": {
+        "ro": "Livrări de mărfuri și servicii scutite de TVA fără drept de deducere",
+        "ru": "Поставки товаров и услуг, освобождённые от НДС без права вычета"
+      },
+      "value": "6"
+    },
+    {
+      "label": {
+        "ro": "Import și procurări de servicii",
+        "ru": "Импорт и приобретение услуг"
+      },
+      "value": "7",
+      "vat": "8"
+    },
+    {
+      "label": {
+        "ro": "Taxare inversă",
+        "ru": "Обратное обложение"
+      },
+      "value": "9",
+      "vat": "10"
+    },
+    {
+      "label": {
+        "ro": "Ajustarea TVA aferentă livrărilor",
+        "ru": "Корректировка НДС по поставкам"
+      },
+      "vat": "11"
+    },
+    {
+      "label": {
+        "ro": "Total",
+        "ru": "Всего"
+      },
+      "value": "12",
+      "vat": "13"
+    },
+    {
+      "label": {
+        "ro": "Inclusiv plăți anticipate (în avans)",
+        "ru": "В том числе предварительная оплата (аванс)"
+      },
+      "vat": "13.1",
+      "within": true
+    },
+    {
+      "label": {
+        "ro": "Procurări de mărfuri, servicii",
+        "ru": "Приобретения товаров, услуг"
+      },
+      "value": "14",
+      "vat": "15"
+    },
+    {
+      "label": {
+        "ro": "Import și procurări de mărfuri, servicii",
+        "ru": "Импорт и приобретения товаров, услуг"
+      },
+      "value": "16",
+      "vat": "17"
+    },
+    {
+      "label": {
+        "ro": "Ajustarea TVA aferentă procurărilor",
+        "ru": "Корректировка НДС по приобретениям"
+      },
+      "vat": "18"
+    },
+    {
+      "label": {
+        "ro": "Suma TVA spre deducere din perioada precedentă",
+        "ru": "Сумма НДС к вычету из предыдущего периода"
+      },
+      "vat": "19"
+    },
+    {
+      "label": {
+        "ro": "Total TVA spre deducere",
+        "ru": "Всего НДС к вычету"
+      },
+      "vat": "20"
+    },
+    {
+      "label": {
+        "ro": "TVA aferentă bugetului",
+        "ru": "НДС, причитающийся бюджету"
+      },
+      "vat": "21"
+    },
+    {
+      "label": {
+        "ro": "TVA aferentă bugetului pentru taxarea inversă",
+        "ru": "НДС, причитающийся бюджету по обратному обложению"
+      },
+      "note": {
+        "ro": "suma echivalentă celei reflectate în boxa 10",
+        "ru": "сумма, равная отражённой в ячейке 10"
+      },
+      "vat": "22"
+    },
+    {
+      "label": {
+        "ro": "Suma TVA spre deducere în perioada ulterioară",
+        "ru": "Сумма НДС к вычету в последующем периоде"
+      },
+      "vat": "23"
+    },
+    {
+      "label": {
+        "ro": "TVA spre restituire",
+        "ru": "НДС к возмещению"
+      },
+      "vat": "24"
+    }
+  ],
+  "boxes": [
+    {
+      "code": "1",
+      "name": {
+        "ro": "Livrări de mărfuri şi servicii",
+        "ru": "Поставки товаров и услуг"
+      },
+      "fill": {
+        "from": "supplies.standard.value"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.2, read 2026-12-06",
+        "page": 1,
+        "quote": "În boxa 1 \"Livrări de mărfuri şi servicii\" se indică valoarea livrărilor de mărfuri, servicii impozitate la cota standard efectuate pe teritoriul Republicii Moldova, inclusiv sumele primite ca plată anticipată (în avans) pentru aceste livrări, precum şi ajustarea valorii livrărilor impozitate la cota standard a TVA, în conformitate cu art.98 din Codul fiscal, efectuată în perioada pentru care se prezintă Declaraţia privind TVA."
+      }
+    },
+    {
+      "code": "2",
+      "name": {
+        "ro": "Suma TVA aferentă livrărilor de mărfuri şi servicii",
+        "ru": "Сумма НДС по поставкам товаров и услуг"
+      },
+      "fill": {
+        "from": "supplies.standard.vat"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.3, read 2026-12-06",
+        "page": 1,
+        "quote": "În boxa 2 \"Suma TVA aferentă livrărilor de mărfuri şi servicii\" se indică suma TVA calculată de la valoarea livrărilor reflectate în boxa 1, inclusiv suma TVA calculată de la plată anticipată (în avans) primită pentru aceste livrări, precum şi TVA aferentă ajustării valorii livrărilor reflectate în boxa 1."
+      }
+    },
+    {
+      "code": "3",
+      "name": {
+        "ro": "Livrări de mărfuri, servicii la cota redusă",
+        "ru": "Поставки товаров, услуг по сниженной ставке"
+      },
+      "fill": {
+        "from": "supplies.reduced.value"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.5, read 2026-12-06",
+        "page": 1,
+        "quote": "În boxa 3 \"Livrări de mărfuri, servicii la cota redusă\" se indică valoarea livrărilor de mărfuri şi servicii pentru care, conform legislaţiei în vigoare, este prevăzută aplicarea TVA la cota redusă, inclusiv sumele primite ca plată anticipată (în avans) pentru aceste livrări, precum şi ajustarea valorii livrărilor impozitate la cota redusă a TVA, în conformitate cu art.98 din Codul fiscal, efectuată în perioada pentru care se prezintă Declaraţia privind TVA."
+      }
+    },
+    {
+      "code": "4",
+      "name": {
+        "ro": "Suma TVA aferentă livrărilor de mărfuri, servicii la cota redusă",
+        "ru": "Сумма НДС по поставкам товаров, услуг по сниженной ставке"
+      },
+      "fill": {
+        "from": "supplies.reduced.vat"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.6, read 2026-12-06",
+        "page": 1,
+        "quote": "În boxa 4 \"Suma TVA aferentă livrărilor de mărfuri, servicii la cota redusă\" se indică suma TVA calculată de la valoarea livrărilor reflectate în boxa 3, inclusiv suma TVA calculată de la plata anticipată (în avans) primită pentru aceste livrări, precum şi TVA aferentă ajustării valorii livrărilor reflectate în boxa 3."
+      }
+    },
+    {
+      "code": "5",
+      "name": {
+        "ro": "Livrări de mărfuri şi servicii scutite de TVA cu drept de deducere",
+        "ru": "Поставки товаров и услуг, освобождённые от НДС с правом вычета"
+      },
+      "fill": {
+        "from": "supplies.zeroRated.value"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.7, read 2026-12-06",
+        "page": 1,
+        "quote": "În boxa 5 \"Livrări de mărfuri şi servicii scutite de TVA cu drept de deducere\" se indică valoarea livrărilor de mărfuri şi servicii pentru care, conform legislaţiei în vigoare, este prevăzută aplicarea scutirii de TVA cu drept de deducere, cu excepţia plăţilor primite ca plată anticipată (în avans) pentru aceste livrări."
+      }
+    },
+    {
+      "code": "6",
+      "name": {
+        "ro": "Livrări de mărfuri şi servicii scutite de TVA fără drept de deducere",
+        "ru": "Поставки товаров и услуг, освобождённые от НДС без права вычета"
+      },
+      "fill": {
+        "from": "supplies.exempt.value"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.8, read 2026-12-06",
+        "page": 2,
+        "quote": "În boxa 6 \"Livrări de mărfuri şi servicii scutite de TVA fără drept de deducere\" se indică valoarea livrărilor de mărfuri şi servicii scutite de TVA fără drept de deducere, conform legislaţiei în vigoare, cu excepţia plăţilor primite ca plată anticipată (în avans) pentru aceste livrări, precum şi ajustarea valorii livrărilor de mărfuri şi servicii scutite de TVA fără drept de deducere, efectuată în perioada pentru care se prezintă Declaraţia privind TVA."
+      }
+    },
+    {
+      "code": "7",
+      "name": {
+        "ro": "Import şi procurări de servicii",
+        "ru": "Импорт и приобретение услуг"
+      },
+      "fill": {
+        "from": "services.imported.value"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.9, read 2026-12-06",
+        "page": 2,
+        "quote": "În boxa 7 \"Import şi procurări de servicii\" se indică: - valoarea importului de servicii, pentru care survine obligaţia de calculare a TVA în conformitate cu art.109 alin.(2) din Codul fiscal;"
+      }
+    },
+    {
+      "code": "8",
+      "name": {
+        "ro": "Suma TVA aferentă importului şi procurării de servicii",
+        "ru": "Сумма НДС по импорту и приобретению услуг"
+      },
+      "fill": {
+        "from": "services.imported.vat"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.10, read 2026-12-06",
+        "page": 2,
+        "quote": "În boxa 8 \"Suma TVA aferentă importului şi procurării de servicii\" se indică: - suma TVA calculată de la valoarea serviciilor reflectate în boxa 7;"
+      }
+    },
+    {
+      "code": "9",
+      "name": {
+        "ro": "Taxare inversă",
+        "ru": "Обратное обложение"
+      },
+      "fill": {
+        "from": "reverseCharge.value"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.10^2, read 2026-12-06",
+        "page": 2,
+        "quote": "În boxa 9 \"Taxare inversă\" se indică: - valoarea achitată sau care urmează a fi achitată la procurarea proprietăţii specificate în art.95 alin.(1), lit.e) şi f) din Codul fiscal;"
+      }
+    },
+    {
+      "code": "10",
+      "name": {
+        "ro": "Suma TVA aferentă taxării inverse",
+        "ru": "Сумма НДС по обратному обложению"
+      },
+      "fill": {
+        "from": "reverseCharge.vat"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.10^3, read 2026-12-06",
+        "page": 2,
+        "quote": "În boxa 10 \"Suma TVA aferentă taxării inverse\" se indică suma TVA calculată de la valoarea procurărilor reflectate în boxa 9, inclusiv sumele TVA aferente bugetului în conformitate cu art.103 alin.(1) p.29) din Codul fiscal."
+      }
+    },
+    {
+      "code": "11",
+      "name": {
+        "ro": "Ajustarea TVA aferentă livrărilor",
+        "ru": "Корректировка НДС по поставкам"
+      },
+      "fill": {
+        "entered": true
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.11, read 2026-12-06",
+        "page": 2,
+        "quote": "În boxa 11 \"Ajustarea TVA aferentă livrărilor\" se indică: a) sumele TVA ajustate în cazul în care în perioadele fiscale precedente au fost comise erori în reflectarea TVA aferentă livrărilor efectuate;"
+      }
+    },
+    {
+      "code": "12",
+      "name": {
+        "ro": "Total",
+        "ru": "Всего"
+      },
+      "fill": {
+        "sum": [
+          "1",
+          "3",
+          "5",
+          "6"
+        ]
+      },
+      "formula": "(1+3+5+6)",
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.12, read 2026-12-06",
+        "page": 2,
+        "quote": "În boxa 12 \"Total\" se indică volumul total al livrărilor efectuate în perioada gestionară, constituit din suma indicilor din boxele 1, 3, 5, 6."
+      }
+    },
+    {
+      "code": "13",
+      "name": {
+        "ro": "Suma totală a TVA calculate",
+        "ru": "Общая сумма начисленного НДС"
+      },
+      "fill": {
+        "sum": [
+          "2",
+          "4",
+          "8",
+          "11"
+        ]
+      },
+      "formula": "(2+4+8+11)",
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.13, read 2026-12-06",
+        "page": 3,
+        "quote": "În boxa 13 \"Suma totală a TVA calculate\" se indică suma indicilor din boxele 2, 4, 8, 11."
+      }
+    },
+    {
+      "code": "13.1",
+      "name": {
+        "ro": "Inclusiv plăţi anticipate (în avans)",
+        "ru": "В том числе предварительная оплата (аванс)"
+      },
+      "fill": {
+        "from": "advances.received.vat"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.14, read 2026-12-06",
+        "page": 3,
+        "quote": "În subboxa 13.1 \"Inclusiv plăţi anticipate (în avans)\" se indică valoarea TVA aferentă plăţilor anticipate (în avans), încasate de la beneficiar pentru livrările impozitate cu TVA la cota standard şi cota redusă. Subboxa 11.1 nu se completează în cazul în care plata anticipată (în avans) a fost primită în aceeaşi perioadă fiscală în care a fost efectuată livrarea."
+      }
+    },
+    {
+      "code": "14",
+      "name": {
+        "ro": "Procurări de mărfuri, servicii",
+        "ru": "Приобретения товаров, услуг"
+      },
+      "fill": {
+        "from": "purchases.domestic.value"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.15, read 2026-12-06",
+        "page": 3,
+        "quote": "În boxa 14 \"Procurări de mărfuri, servicii\" se indică valoarea mărfurilor şi serviciilor procurate pe teritoriul Republicii Moldova folosite pentru desfăşurarea activităţii de întreprinzător, precum şi ajustarea valorii impozabile a acestora la cota standard şi la cota redusă, în conformitate cu art.98 şi art.102 alin.(6) şi (7) din Codul fiscal, efectuate în perioada pentru care se prezintă Declaraţia privind TVA, cu excepţia procurărilor efectuate de la persoanele juridice şi fizice rezidente care se află pe teritoriul Republicii Moldova şi nu au relaţii fiscale cu sistemul ei bugetar."
+      }
+    },
+    {
+      "code": "15",
+      "name": {
+        "ro": "Suma TVA aferentă procurărilor de mărfuri, servicii",
+        "ru": "Сумма НДС по приобретениям товаров, услуг"
+      },
+      "fill": {
+        "from": "purchases.domestic.vat"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.16, read 2026-12-06",
+        "page": 3,
+        "quote": "În boxa 15 \"Suma TVA aferentă procurărilor de mărfuri, servicii\" se indică suma TVA pentru procurările de mărfuri şi servicii efectuate pe teritoriul Republicii Moldova, determinate în boxa 14 care, în conformitate cu prevederile art.102 al Codului fiscal, este destinată deducerii."
+      }
+    },
+    {
+      "code": "16",
+      "name": {
+        "ro": "Import şi procurări de mărfuri, servicii",
+        "ru": "Импорт и приобретения товаров, услуг"
+      },
+      "fill": {
+        "from": "purchases.imported.value"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.17, read 2026-12-06",
+        "page": 3,
+        "quote": "În boxa 16 \"Import şi procurări de mărfuri, servicii\" se indică: – pentru mărfurile importate: valoarea facturată sau valoarea în vamă; – pentru serviciile importate: valoarea la care se aplică TVA;"
+      }
+    },
+    {
+      "code": "17",
+      "name": {
+        "ro": "Suma TVA aferentă importului şi procurărilor de mărfuri, servicii",
+        "ru": "Сумма НДС по импорту и приобретениям товаров, услуг"
+      },
+      "fill": {
+        "from": "purchases.imported.vat"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.18, read 2026-12-06",
+        "page": 3,
+        "quote": "În boxa 17 \"Suma TVA aferentă importului şi procurărilor de mărfuri, servicii\" se indică: – suma TVA aferentă bunurilor şi serviciilor reflectate în boxa 16, destinată deducerii potrivit art.101 alin.(1^2), art.101^7 alin.(2) şi art.102 din Codul fiscal;"
+      }
+    },
+    {
+      "code": "18",
+      "name": {
+        "ro": "Ajustarea TVA aferentă procurărilor",
+        "ru": "Корректировка НДС по приобретениям"
+      },
+      "fill": {
+        "entered": true
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.19, read 2026-12-06",
+        "page": 3,
+        "quote": "În boxa 18 \"Ajustarea TVA aferentă procurărilor\" se indică: a) sumele TVA ajustate în cazul în care în perioadele fiscale precedente au fost comise erori în reflectarea sumelor TVA destinate deducerii;"
+      }
+    },
+    {
+      "code": "19",
+      "name": {
+        "ro": "Suma TVA spre deducere din perioada precedentă",
+        "ru": "Сумма НДС к вычету из предыдущего периода"
+      },
+      "fill": {
+        "previous": [
+          "23"
+        ]
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.20, read 2026-12-06",
+        "page": 3,
+        "quote": "În boxa 19 \"Suma TVA spre deducere din perioada precedentă\" se indică suma TVA spre deducere din perioada fiscală precedentă şi reflectată în declaraţia pentru perioada precedentă în boxa 23, majorată cu suma TVA, indicată în boxa 24, dar nesolicitată sau neacceptată spre restituire."
+      }
+    },
+    {
+      "code": "20",
+      "name": {
+        "ro": "Total TVA spre deducere",
+        "ru": "Всего НДС к вычету"
+      },
+      "fill": {
+        "sum": [
+          "15",
+          "17",
+          "18",
+          "19"
+        ]
+      },
+      "formula": "(15+17+18+19)",
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.21, read 2026-12-06",
+        "page": 4,
+        "quote": "În boxa 20 \"Total TVA spre deducere\" se indică suma totală a TVA spre deducere, calculată ca suma indicilor din boxele 15,17,18,19."
+      }
+    },
+    {
+      "code": "21",
+      "name": {
+        "ro": "TVA aferentă bugetului",
+        "ru": "НДС, причитающийся бюджету"
+      },
+      "fill": {
+        "sum": [
+          "13"
+        ],
+        "minus": [
+          "20"
+        ],
+        "notBelow": "0"
+      },
+      "formula": "(13-20)",
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.22, read 2026-12-06",
+        "page": 4,
+        "quote": "Boxa dată se completează numai în cazurile în care suma totală a TVA calculată în perioada fiscală dată depăşeşte suma totală a TVA spre deducere şi care se determină ca diferenţa boxelor (13 – 20)."
+      }
+    },
+    {
+      "code": "22",
+      "name": {
+        "ro": "TVA aferentă bugetului pentru taxarea inversă",
+        "ru": "НДС, причитающийся бюджету по обратному обложению"
+      },
+      "fill": {
+        "sum": [
+          "10"
+        ]
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.23, read 2026-12-06",
+        "page": 4,
+        "quote": "În boxa 22 \"TVA aferentă bugetului pentru taxarea inversă (suma echivalentă celei reflectate în boxa 10)\" se indică suma TVA aferentă bugetului (echivalentă cu suma TVA reflectată în boxa 10), calculată de la valoarea mărfurilor reflectată în boxa 9, inclusiv sumele TVA aferente bugetului, în conformitate cu art.103 alin.(1) pct.29) din Codul fiscal."
+      }
+    },
+    {
+      "code": "23",
+      "name": {
+        "ro": "Suma TVA spre deducere în perioada ulterioară",
+        "ru": "Сумма НДС к вычету в последующем периоде"
+      },
+      "fill": {
+        "sum": [
+          "20"
+        ],
+        "minus": [
+          "13",
+          "24"
+        ],
+        "notBelow": "0"
+      },
+      "formula": "(20-13-24)",
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.24, read 2026-12-06",
+        "page": 4,
+        "quote": "Boxa dată se completează numai în cazul în care suma totală a TVA spre deducere depăşeşte suma totală a TVA pe valoarea livrărilor efectuate în perioada fiscală dată şi TVA spre restituire care se determină ca diferenţa indicatorilor din boxele (20 – 13 – 24)."
+      }
+    },
+    {
+      "code": "24",
+      "name": {
+        "ro": "TVA spre restituire",
+        "ru": "НДС к возмещению"
+      },
+      "fill": {
+        "entered": true
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 3.25, read 2026-12-06",
+        "page": 4,
+        "quote": "În boxa 24 \"TVA spre restituire\" se indică suma TVA solicitată spre restituire."
+      }
+    }
+  ],
+  "annexes": [
+    {
+      "id": "received",
+      "code": "TVA FACT",
+      "formLine": {
+        "ro": "Forma TVA FACT",
+        "ru": "Форма TVA FACT"
+      },
+      "number": {
+        "ro": "Anexa nr.1 la Declarația privind TVA",
+        "ru": "Приложение № 1 к Декларации по НДС"
+      },
+      "title": {
+        "ro": "Lista facturilor fiscale primite",
+        "ru": "Список полученных налоговых накладных"
+      },
+      "lists": "invoices.received",
+      "count": {
+        "label": {
+          "ro": "Numărul de facturi fiscale primite",
+          "ru": "Количество полученных налоговых накладных"
+        }
+      },
+      "ordinal": {
+        "label": {
+          "ro": "Nr. d/o",
+          "ru": "№ п/п"
+        }
+      },
+      "columns": [
+        {
+          "code": "1",
+          "id": "fiscalCode",
+          "label": {
+            "ro": "C/f al furnizorului ce a eliberat factura fiscală",
+            "ru": "Ф/к поставщика, выдавшего налоговую накладную"
+          },
+          "required": true
+        },
+        {
+          "code": "2",
+          "id": "date",
+          "label": {
+            "ro": "Data eliberării facturii fiscale",
+            "ru": "Дата выдачи налоговой накладной"
+          },
+          "required": true
+        },
+        {
+          "code": "3",
+          "id": "series",
+          "label": {
+            "ro": "Seria facturii fiscale",
+            "ru": "Серия налоговой накладной"
+          },
+          "required": true
+        },
+        {
+          "code": "4",
+          "id": "number",
+          "label": {
+            "ro": "Numărul facturii fiscale",
+            "ru": "Номер налоговой накладной"
+          },
+          "required": true
+        },
+        {
+          "code": "5",
+          "id": "value",
+          "label": {
+            "ro": "Valoarea totală a livrării fără TVA, lei",
+            "ru": "Общая стоимость поставки без НДС, леев"
+          },
+          "required": false
+        },
+        {
+          "code": "6",
+          "id": "vat",
+          "label": {
+            "ro": "Suma totală a TVA aferentă livrării, lei",
+            "ru": "Общая сумма НДС по поставке, леев"
+          },
+          "required": false
+        }
+      ],
+      "totals": [
+        {
+          "column": "5"
+        },
+        {
+          "column": "6"
+        }
+      ],
+      "totalLabel": {
+        "ro": "Total",
+        "ru": "Всего"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 5, read 2026-12-06",
+        "page": 4,
+        "quote": "În anexa nr.1 (TVA FACT) la Declaraţia privind TVA se înregistrează toate facturile fiscale, inclusiv pentru refacturarea cheltuielilor compensate, primite în perioada fiscală pentru care se prezintă Declaraţia privind TVA, cu excepţia facturilor fiscale, la care, conform pct.15 din Instrucţiunea privind completarea formularului tipizat de document primar cu regim special \"Factura fiscală\", aprobată prin Ordinul Ministerului Finanţelor nr.118 din 28 august 2017, în rîndul 7 \"Redirijări\" se indică menţiunea \"Nonlivrare\"."
+      },
+      "requiredSource": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 8, tabelul, rândul 7, read 2026-12-06",
+        "page": 5,
+        "quote": "Eroare la completarea Anexei nr.1 la declaraţia TVA “Lista facturilor fiscale primite” 1. Nu este completat: - Codul fiscal al furnizorului; - Data eliberării facturii fiscale; - Seria şi/sau numărul facturii fiscale."
+      }
+    },
+    {
+      "id": "issued",
+      "code": "TVA LIVR",
+      "formLine": {
+        "ro": "Forma TVA LIVR",
+        "ru": "Форма TVA LIVR"
+      },
+      "number": {
+        "ro": "Anexa nr.2 la Declarația privind TVA",
+        "ru": "Приложение № 2 к Декларации по НДС"
+      },
+      "title": {
+        "ro": "Lista facturilor fiscale eliberate",
+        "ru": "Список выданных налоговых накладных"
+      },
+      "lists": "invoices.issued",
+      "count": {
+        "label": {
+          "ro": "Numărul de facturi fiscale eliberate",
+          "ru": "Количество выданных налоговых накладных"
+        }
+      },
+      "ordinal": {
+        "label": {
+          "ro": "Nr. d/o",
+          "ru": "№ п/п"
+        }
+      },
+      "columns": [
+        {
+          "code": "1",
+          "id": "fiscalCode",
+          "label": {
+            "ro": "C/f al beneficiarului ce a primit factura fiscală",
+            "ru": "Ф/к получателя, получившего налоговую накладную"
+          },
+          "required": true
+        },
+        {
+          "code": "2",
+          "id": "date",
+          "label": {
+            "ro": "Data eliberării facturii fiscale",
+            "ru": "Дата выдачи налоговой накладной"
+          },
+          "required": true
+        },
+        {
+          "code": "3",
+          "id": "series",
+          "label": {
+            "ro": "Seria facturii fiscale",
+            "ru": "Серия налоговой накладной"
+          },
+          "required": true
+        },
+        {
+          "code": "4",
+          "id": "number",
+          "label": {
+            "ro": "Numărul facturii fiscale",
+            "ru": "Номер налоговой накладной"
+          },
+          "required": true
+        },
+        {
+          "code": "5",
+          "id": "value",
+          "label": {
+            "ro": "Valoarea totală a livrării fără TVA, lei",
+            "ru": "Общая стоимость поставки без НДС, леев"
+          },
+          "required": false
+        },
+        {
+          "code": "6",
+          "id": "vat",
+          "label": {
+            "ro": "Suma totală a TVA aferentă livrării, lei",
+            "ru": "Общая сумма НДС по поставке, леев"
+          },
+          "required": false
+        }
+      ],
+      "totals": [
+        {
+          "column": "5"
+        },
+        {
+          "column": "6"
+        }
+      ],
+      "totalLabel": {
+        "ro": "Total",
+        "ru": "Всего"
+      },
+      "source": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 5^1, read 2026-12-06",
+        "page": 4,
+        "quote": "În anexa nr.2 (TVA LIVR) la Declaraţia privind TVA se înregistrează toate facturile fiscale, inclusiv pentru refacturarea cheltuielilor compensate, eliberate în perioada fiscală pentru care se prezintă Declaraţia privind TVA, cu excepţia facturilor fiscale, la care, conform pct.15 din Instrucţiunea privind completarea formularului tipizat de document primar cu regim special \"Factura fiscală\", aprobată prin Ordinul Ministerului Finanţelor nr.118 din 28 august 2017, în rîndul 7 \"Redirijări\" se indică menţiunea \"Nonlivrare\"."
+      },
+      "requiredSource": {
+        "sourceIndex": 1,
+        "article": "Modul de completare, pct. 8, tabelul, rândul 8, read 2026-12-06",
+        "page": 5,
+        "quote": "Eroare la completarea Anexei nr.2 la declaraţia TVA “Lista facturilor fiscale eliberate” 1. Nu este completat: - Codul fiscal al cumpărătorului; - Data eliberării facturii fiscale; - Seria şi/sau numărul facturii fiscale."
+      }
+    }
+  ],
+  "signatures": [
+    {
+      "id": "director",
+      "label": {
+        "ro": "Administrator",
+        "ru": "Администратор"
+      }
+    },
+    {
+      "id": "chiefAccountant",
+      "label": {
+        "ro": "Contabil şef",
+        "ru": "Главный бухгалтер"
+      }
+    }
+  ],
+  "signatureCaption": {
+    "ro": "Semnătura",
+    "ru": "Подпись"
+  },
+  "dateCaption": {
+    "ro": "Data",
+    "ru": "Дата"
+  }
+}

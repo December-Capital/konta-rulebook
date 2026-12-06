@@ -38,6 +38,15 @@ SFS și CNAS. Din aceleași fișiere se generează calendarul de pe
 [konta.md/calendar](https://konta.md/calendar/), cu abonament în calendarul telefonului și flux RSS
 al schimbărilor.
 
+## Declarațiile fiscale
+
+În `returns/` este Declarația privind TVA (TVA12) cu anexele TVA FACT și TVA LIVR, așa cum arată
+formularul publicat de SFS: fiecare boxă cu numărul și denumirea ei, cu formula tipărită pe formular
+(de exemplu boxa 12 este 1+3+5+6) și cu propoziția din modul de completare care spune ce se scrie
+în ea. După aceste date aplicația Konta completează declarația unei luni din facturile și avansurile
+înregistrate. Este un proiect: nu a fost încă verificată de un contabil autorizat și nici comparată
+cu o declarație depusă.
+
 ## Exemple de calcul al salariului
 
 În `vectors/payroll-md-2026.json` sunt exemple de salarii calculate lună de lună după metoda

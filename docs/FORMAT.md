@@ -43,6 +43,8 @@ schemas/classifier.schema.json the contract for a classifier
 forms/md-factura-fiscala-2026.json  the factură fiscală's layout (OMF 118/2017 as amended), what a print shows
 forms/md-cash-*-2026.json      the cash orders and the cash book: forms the entity draws up (Law 287/2017 art. 11, 15)
 schemas/form.schema.json       the contract for a document form
+returns/md-tva12-2026.json     the VAT return TVA12 with TVA FACT and TVA LIVR: its boxes, what fills each, the instruction's sentence
+schemas/return.schema.json     the contract for a fiscal return
 calendar/md-holidays.json      the weekend, the Labour Code's public holidays, each year's transfers of rest days
 calendar/md-deadlines.json     filing and payment deadlines, who they apply to, the rule for a non-working day
 calendar/md-changes.json       changes in the law: from when, the value before and after, the act
@@ -212,6 +214,47 @@ legis.md has no pages, so `page` is left out and the citation's `article` names 
 To read by hand: the Instrucțiune approved by HG 294/1998 (pct. 10 of OMF 118's Instrucțiune refers
 to it for the mandatory indicators) and Codul fiscal art. 117; and the consolidated text on legis.md,
 to confirm no amendment was missed by reading Monitorul Oficial's tables of contents.
+
+## Fiscal returns
+
+`returns/` holds a return filed with the state as its act lays it out, so a product fills and prints
+it in the form's own numbering and words and computes nothing the form does not say (rule 1).
+`md-tva12-2026` is the Declarația privind TVA: the blank SFS publishes as annex 1 approved by
+Ordinul SFS 20/2023 (boxes 1 to 24 and 13.1, with the annexes TVA FACT and TVA LIVR), each box with
+the sentence of the Modul de completare (annex 2 of Ordinul IFPS 1164/2012) in the text in force
+from 1 January 2026, and its page. It governs fiscal periods from January 2026.
+
+- `rows` are the blank's printed rows, top to bottom: a label with the box of the value without VAT
+  (`value`), the box of the VAT (`vat`), or both. `boxes` are the boxes themselves, by their number.
+- A box's `fill` says what fills it, exactly one of:
+  - `from`: a figure a product reads from the books for the period, by a name the schema lists
+    (`supplies.standard.value`, `purchases.domestic.vat`, ...). What each name means is in the
+    return's `notes`; a product that does not keep a figure leaves the box empty and says so.
+  - `sum`, with `minus` and `notBelow`: a formula over other boxes of the same return. Box 21 is
+    13 less 20 and never under zero; box 23 is 20 less 13 and 24, never under zero.
+  - `previous`: boxes of the previous period's return added up (box 19 is last month's box 23).
+  - `entered`: a figure only a person knows (an adjustment, the refund asked for).
+- `formula` is what the blank prints under a box's number, `(1+3+5+6)`; the validator refuses a
+  file whose `fill` computes anything else.
+- `annexes` are lists of documents: their columns in the form's order, which of them the
+  instruction refuses the return without (`required`, with `requiredSource`), and the columns
+  totalled.
+- The electronic file of SIA „Declarație electronică" is not described here. Its XSD is behind the
+  taxpayer's sign-in, so where it holds each box is kept out of this public repository. The schema
+  has the places for it (`element` on a box, a column or a total, and the `electronic` block with
+  `verified` and `typeName`), empty in every file published.
+
+`tools/validate-returns.mjs` refuses a citation of a source the return does not list, a box twice or
+out of the form's order, a box on no row or on two, a formula naming a box the return lacks or
+depending on itself, a printed formula that differs from the fill, an element named twice, an annex
+totalling a column it lacks, a deadline the calendar does not have, two returns governing one day,
+and an approved return whose sources are unverified, or whose electronic layout, where it has one, no filed
+return has confirmed.
+
+To read by hand before approving: Ordinul SFS 20/2023 and Ordinul IFPS 1164/2012 with every
+amendment on legis.md (it refuses automated requests); the three readings the notes name (a settled
+advance taken back out of boxes 1 to 4, purchases without VAT left out of box 14, a later
+cancellation shown in the boxes of supplies rather than as an adjustment); and one return as filed.
 
 ## Adding or changing a rule
 
