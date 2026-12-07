@@ -1,0 +1,611 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://december-capital.github.io/konta-rulebook/schemas/return.schema.json",
+  "title": "Konta fiscal return",
+  "description": "A return filed with the state, as its act lays it out: the boxes in the act's own numbering and words, what fills each (a figure a product reads from the books, a formula over other boxes, the previous period's return, or a figure only a person knows), the annexes, and the instruction's sentence behind each. A product fills and prints a return from this and nothing of its own.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "return",
+    "code",
+    "jurisdiction",
+    "title",
+    "period",
+    "effectiveFrom",
+    "publishedOn",
+    "status",
+    "sources",
+    "amounts",
+    "header",
+    "rows",
+    "boxes",
+    "annexes",
+    "signatures"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^md-[a-z0-9-]+-[0-9]{4}(\\.[0-9]+)?$"
+    },
+    "return": {
+      "type": "string",
+      "enum": [
+        "tva12"
+      ],
+      "description": "Which return, as a product asks for it."
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The form's official code, as printed: TVA12."
+    },
+    "formLine": {
+      "$ref": "form.schema.json#/$defs/text",
+      "description": "How the blank names itself in its corner: Forma TVA 12."
+    },
+    "jurisdiction": {
+      "const": "MD"
+    },
+    "title": {
+      "$ref": "form.schema.json#/$defs/text"
+    },
+    "deadline": {
+      "type": "string",
+      "description": "The id of its filing rule in calendar/md-deadlines.json."
+    },
+    "period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "every",
+        "printed",
+        "source"
+      ],
+      "properties": {
+        "every": {
+          "type": "string",
+          "enum": [
+            "month",
+            "quarter",
+            "year"
+          ]
+        },
+        "printed": {
+          "type": "string",
+          "description": "How the period is written on the form: MM for the month, YYYY for the year."
+        },
+        "electronic": {
+          "type": "string",
+          "description": "How the electronic file writes it, where known."
+        },
+        "source": {
+          "$ref": "form.schema.json#/$defs/citation"
+        }
+      }
+    },
+    "effectiveFrom": {
+      "type": "string",
+      "format": "date",
+      "description": "The first day of the first fiscal period it is filed for."
+    },
+    "effectiveTo": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "publishedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "approved",
+        "superseded"
+      ]
+    },
+    "approvedBy": {
+      "type": "string"
+    },
+    "approvedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "ruleset.schema.json#/properties/sources/items"
+      }
+    },
+    "amounts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "currency",
+        "decimals"
+      ],
+      "properties": {
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "decimals": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "source": {
+          "$ref": "form.schema.json#/$defs/citation"
+        }
+      }
+    },
+    "header": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "fiscalCode",
+              "vatCode",
+              "name",
+              "address",
+              "period",
+              "filedOn",
+              "economicClassification"
+            ]
+          },
+          "label": {
+            "$ref": "form.schema.json#/$defs/text"
+          },
+          "value": {
+            "type": "string",
+            "description": "What the field holds for every filer, where the form's own schema fixes it."
+          },
+          "source": {
+            "$ref": "form.schema.json#/$defs/citation"
+          }
+        }
+      }
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 1,
+      "description": "The form's printed rows, top to bottom: a label with the box of the value without VAT, the box of the VAT, or both.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label"
+        ],
+        "anyOf": [
+          {
+            "required": [
+              "value"
+            ]
+          },
+          {
+            "required": [
+              "vat"
+            ]
+          }
+        ],
+        "properties": {
+          "label": {
+            "$ref": "form.schema.json#/$defs/text"
+          },
+          "note": {
+            "$ref": "form.schema.json#/$defs/text",
+            "description": "Printed under the label, in brackets on the form."
+          },
+          "value": {
+            "type": "string",
+            "description": "The code of the box in the column 'Valoarea fără TVA'."
+          },
+          "vat": {
+            "type": "string",
+            "description": "The code of the box in the column 'Suma TVA'."
+          },
+          "within": {
+            "type": "boolean",
+            "description": "True for a row printed as part of the one above it ('Inclusiv ...')."
+          }
+        }
+      }
+    },
+    "columns": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "vat"
+      ],
+      "properties": {
+        "value": {
+          "$ref": "form.schema.json#/$defs/text"
+        },
+        "vat": {
+          "$ref": "form.schema.json#/$defs/text"
+        }
+      }
+    },
+    "boxes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "name",
+          "fill",
+          "source"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[0-9]+(\\.[0-9]+)?$",
+            "description": "The box's number on the form."
+          },
+          "name": {
+            "$ref": "form.schema.json#/$defs/text",
+            "description": "The box's name as the instruction gives it."
+          },
+          "fill": {
+            "$ref": "#/$defs/fill"
+          },
+          "formula": {
+            "type": "string",
+            "description": "The formula as the form prints it under the box's number, for example (1+3+5+6)."
+          },
+          "element": {
+            "type": "string",
+            "description": "Where the electronic file holds it: the path under the root, as the form's XSD names it."
+          },
+          "source": {
+            "$ref": "form.schema.json#/$defs/citation"
+          }
+        }
+      }
+    },
+    "annexes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "code",
+          "title",
+          "lists",
+          "count",
+          "columns",
+          "totals",
+          "source"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][A-Za-z0-9]*$"
+          },
+          "code": {
+            "type": "string",
+            "description": "The annex's form code as printed: TVA FACT."
+          },
+          "formLine": {
+            "$ref": "form.schema.json#/$defs/text"
+          },
+          "number": {
+            "$ref": "form.schema.json#/$defs/text",
+            "description": "Its heading: Anexa nr. 1 la Declarația privind TVA."
+          },
+          "title": {
+            "$ref": "form.schema.json#/$defs/text"
+          },
+          "lists": {
+            "type": "string",
+            "enum": [
+              "invoices.received",
+              "invoices.issued"
+            ],
+            "description": "What a product lists in it."
+          },
+          "count": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "$ref": "form.schema.json#/$defs/text"
+              },
+              "element": {
+                "type": "string"
+              }
+            }
+          },
+          "ordinal": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "$ref": "form.schema.json#/$defs/text"
+              },
+              "element": {
+                "type": "string"
+              }
+            }
+          },
+          "columns": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "code",
+                "id",
+                "label",
+                "required"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "pattern": "^[0-9]+$"
+                },
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "fiscalCode",
+                    "date",
+                    "series",
+                    "number",
+                    "value",
+                    "vat"
+                  ]
+                },
+                "label": {
+                  "$ref": "form.schema.json#/$defs/text"
+                },
+                "required": {
+                  "type": "boolean",
+                  "description": "True where the instruction refuses the return when the column is empty."
+                },
+                "maxLength": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "The longest text the electronic file takes, by the form's XSD."
+                },
+                "digitsOnly": {
+                  "type": "boolean",
+                  "description": "True where the form's XSD takes digits only."
+                },
+                "element": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "totals": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "column"
+              ],
+              "properties": {
+                "column": {
+                  "type": "string"
+                },
+                "element": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "totalLabel": {
+            "$ref": "form.schema.json#/$defs/text"
+          },
+          "element": {
+            "type": "string",
+            "description": "The table's element in the electronic file."
+          },
+          "source": {
+            "$ref": "form.schema.json#/$defs/citation"
+          },
+          "requiredSource": {
+            "$ref": "form.schema.json#/$defs/citation",
+            "description": "The instruction's sentence that refuses a return with an empty required column."
+          }
+        }
+      }
+    },
+    "signatures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "director",
+              "chiefAccountant"
+            ]
+          },
+          "label": {
+            "$ref": "form.schema.json#/$defs/text"
+          }
+        }
+      }
+    },
+    "signatureCaption": {
+      "$ref": "form.schema.json#/$defs/text"
+    },
+    "dateCaption": {
+      "$ref": "form.schema.json#/$defs/text"
+    },
+    "approvedLine": {
+      "$ref": "form.schema.json#/$defs/text",
+      "description": "The line the blank carries in its corner, naming the act that approved it."
+    },
+    "electronic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "root",
+        "verified",
+        "source"
+      ],
+      "properties": {
+        "schema": {
+          "type": "string",
+          "description": "The name the portal lists the form's XSD under."
+        },
+        "root": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "Of the XSD read."
+        },
+        "typeName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The value of the root's required TypeName attribute; null while no filed return has shown it."
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "True only once a return as filed, in XML, was read and every element named here matches it."
+        },
+        "unmapped": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Elements the XSD requires that no box of the form in force was matched to."
+        },
+        "source": {
+          "$ref": "form.schema.json#/$defs/citation"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "codes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9]+(\\.[0-9]+)?$"
+      }
+    },
+    "fill": {
+      "description": "What fills a box. Exactly one of: 'from', a figure a product reads from the books for the period; 'sum' (with 'minus' and 'notBelow'), a formula over other boxes of the same return; 'previous', boxes of the previous period's return added up; 'entered', a figure only a person knows.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "from"
+          ],
+          "properties": {
+            "from": {
+              "type": "string",
+              "enum": [
+                "supplies.standard.value",
+                "supplies.standard.vat",
+                "supplies.reduced.value",
+                "supplies.reduced.vat",
+                "supplies.zeroRated.value",
+                "supplies.exempt.value",
+                "services.imported.value",
+                "services.imported.vat",
+                "reverseCharge.value",
+                "reverseCharge.vat",
+                "advances.received.vat",
+                "purchases.domestic.value",
+                "purchases.domestic.vat",
+                "purchases.imported.value",
+                "purchases.imported.vat"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sum"
+          ],
+          "properties": {
+            "sum": {
+              "$ref": "#/$defs/codes"
+            },
+            "minus": {
+              "$ref": "#/$defs/codes"
+            },
+            "notBelow": {
+              "type": "string",
+              "pattern": "^-?[0-9]+(\\.[0-9]+)?$",
+              "description": "The least the box holds: a difference under it is written as it. A decimal as a string."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "previous"
+          ],
+          "properties": {
+            "previous": {
+              "$ref": "#/$defs/codes"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "entered"
+          ],
+          "properties": {
+            "entered": {
+              "const": true
+            }
+          }
+        }
+      ]
+    }
+  }
+}
