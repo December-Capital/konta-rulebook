@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/ruleset.schema.json",
+  "id": "md-2026.3",
+  "jurisdiction": "MD",
+  "effectiveFrom": "2026-12-11",
+  "effectiveTo": "2026-12-31",
+  "publishedOn": "2026-12-15",
+  "status": "draft",
+  "notes": "DRAFT, a sparse amendment to md-2026 from 11 December 2026: HG 699/2026 pct. 2.4 raises the VAT refund ceiling of the Regulation approved by HG 93/2013, pct. 47^3 subpct. 1), from 70% to 100% of the VAT buyers paid through SIA e-Factura and MEV cash registers, in force on publication in Monitorul Oficial nr. 637-640 of 11 December 2026, art. 704 (its pct. 5). Read there on 2026-12-15. Every other key falls through to md-2026 and md-2026.2; md-2027 carries the same figure from 1 January 2027.",
+  "sources": [
+    {
+      "act": "Hotărârea Guvernului nr. 699/2026 pentru modificarea unor hotărâri ale Guvernului (care vizează administrarea fiscală)",
+      "article": "pct. 2.4 (Regulamentul privind restituirea TVA, aprobat prin HG nr. 93/2013, pct. 47^3 subpct. 1): „70 %” se substituie cu „100 %”); pct. 5: în vigoare la data publicării; read 2026-12-15 in the issue's part II PDF, SHA-256 02aed690ac5701e886ac7f81b1092763204d0b562027eb054dd763877762aa00, pages 53-54",
+      "publication": "Monitorul Oficial nr. 637-640, art. 704, 11.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3397",
+      "verified": false
+    }
+  ],
+  "values": {
+    "tax.vat.refund_ceiling_efactura_or_mev": {
+      "number": "1.00",
+      "unit": "ratio",
+      "sourceIndex": 0,
+      "confidence": "unverified",
+      "note": "Raised from 70% (HG 496/2025, in md-2026) to 100% by HG 699/2026 pct. 2.4, in force on publication, 11 December 2026. The same decision adds a VAT refund for batteries and storage units under Codul fiscal art. 101^8 (Law 112/2026; HG 93/2013 chapter XI^4), which no key here models. The product does not read this key."
+    }
+  }
+}

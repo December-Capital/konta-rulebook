@@ -249,6 +249,61 @@
             "act": "Decretul 841-X/2026",
             "key": "nr. 841-X, 30 octombrie 2026",
             "note": "The President's decree promulgating Law 247/2026 (Monitorul Oficial nr. 543-544, art. 587). Read 2026-12-01."
+          },
+          {
+            "act": "Ordinul MF 150/2026",
+            "key": "nr. 150, 12 noiembrie 2026",
+            "note": "Amends OMF 120/2025: the self-declaration for art. 101^7 alin. (3) is filed through SIA „E-cerere” and can be withdrawn there. Procedure only; no rate, amount or deadline here changes. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3377, Part III, art. 948)."
+          },
+          {
+            "act": "Ordinul SFS 560/2026",
+            "key": "nr. 560, 10 noiembrie 2026",
+            "note": "Amends Ordinul SFS 194/2019 on how SFS delivers its acts. Procedure only. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3377, Part III, art. 958)."
+          },
+          {
+            "act": "Ordinul MF 161/2026",
+            "key": "nr. 161, 23 noiembrie 2026",
+            "note": "The state social insurance budget's own execution reports (OMF 38/2017); not a taxpayer's return. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3388, Part III, art. 983)."
+          },
+          {
+            "act": "Legea 261/2026",
+            "key": "nr. 261, 5 noiembrie 2026",
+            "note": "Fiscal Code, direct taxes: the EU parent-subsidiary and interest-and-royalties rules wait on the treaty of accession; art. 274^2 (a complaint against double taxation) from 1 January 2027; controlled foreign companies (chapter 11^3 of title V, the information by 30 June of the next year, fines in art. 260) from 1 January 2028, recorded in calendar/md-changes.json. No value in md-2027 changes. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3389, Part I, art. 640)."
+          },
+          {
+            "act": "Ordinul comun MS/CNAM 909/383-A/2026",
+            "key": "nr. 909/383-A, 25 noiembrie 2026",
+            "note": "Medical providers' primary records and reports to CNAM; not an employer's or a founder's premium. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3391, Part III, art. 1005)."
+          },
+          {
+            "act": "HG 691/2026",
+            "key": "nr. 691, 7 decembrie 2026",
+            "note": "The 2027 programme of statistical work. The calendar's NBS forms (M1, M3 and the others) keep their 2026 deadlines until the NBS publishes its 2027 forms; nothing here changes yet. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3396, Part II, art. 697)."
+          },
+          {
+            "act": "Ordinul MF 166/2026",
+            "key": "nr. 166, 2 decembrie 2026",
+            "note": "Local tax collectors' write-off of small debts (art. 172 alin. (3)): 10 lei becomes 20, their own dates move. Not the product's. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3396, Part III, art. 1016)."
+          },
+          {
+            "act": "Ordinul SFS 608/2026",
+            "key": "nr. 608, 3 decembrie 2026",
+            "note": "Taxpayer registration (Ordinul SFS 352/2017): subdivisions not brought into line with the classifier by 30 April 2027 are closed by SFS, recorded in calendar/md-changes.json; the bank-account annex 13 goes on 1 January 2027. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3396, Part III, art. 1020)."
+          },
+          {
+            "act": "HG 699/2026",
+            "key": "nr. 699, 7 decembrie 2026",
+            "note": "The VAT refund ceiling of HG 93/2013 pct. 47^3 from 70% to 100%, in force on 11 December 2026 (md-2026.3, md-2027); also the battery VAT refund of art. 101^8, any accounting document as proof in HG 693/2018 pct. 44^2, the cash-register register, excise stamps. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3397, Part II, art. 704)."
+          },
+          {
+            "act": "HG 704/2026",
+            "key": "nr. 704, 14 decembrie 2026",
+            "note": "The minimum wage from 1 January 2027, 7,000 lei: md-2027's payroll.minimum_wage.monthly. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3399, Part II, art. 709)."
+          },
+          {
+            "act": "HG 705/2026",
+            "key": "nr. 705, 14 decembrie 2026",
+            "note": "The forecast average monthly wage for 2027, 18,800 lei: md-2027's payroll.average_wage.forecast_monthly. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3399, Part II, art. 710)."
           }
         ],
         "related": []

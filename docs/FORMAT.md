@@ -34,6 +34,7 @@ Three reasons, all practical:
 schemas/ruleset.schema.json    the contract
 data/2026/md-2026.json         the year's base set
 data/2026/md-2026.2.json       a sparse amendment: only the keys that changed mid-year
+data/2026/md-2026.3.json       from 11 December 2026: the VAT refund ceiling at 100%
 data/2027/md-2027.json
 data/2027/md-2027.2.json       from 1 April 2027: the gas limit for the 8% VAT rate
 charts/md-pgcc-2020.json       Planul general de conturi contabile, in force from 1 January 2020

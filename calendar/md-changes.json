@@ -208,6 +208,66 @@
       "readOn": "2026-12-01",
       "note": "Promulgated by Decree nr. 841-X of 30.10.2026 and published on 31.10.2026; read in the issue's part I PDF (SHA-256 3ab57130ac7d8cb90138f6c615ae6a4ae28ae192ba185900914c1c6882ef9935), pages 12-15, 26 and 29. The figures are those of the text adopted on 22 October 2026.",
       "verified": false
+    },
+    {
+      "act": "Hotărârea Guvernului nr. 704/2026 privind stabilirea cuantumului salariului minim pe țară pentru anul 2027",
+      "article": "pct. 1-2",
+      "publication": "Monitorul Oficial nr. 645-648, art. 709, 15.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3399",
+      "cite": { "ro": "HG 704/2026", "ru": "ПП 704/2026", "en": "Government Decision 704/2026" },
+      "quote": "Se stabilește, începând cu 1 ianuarie 2027, salariul minim pe țară în cuantum de 7 000 de lei lunar pentru un program complet de lucru de 169 de ore (în medie pe lună), ceea ce reprezintă 41,42 lei pe oră.",
+      "readIn": "act",
+      "readOn": "2026-12-15",
+      "note": "Before: 6,300 lei, HG 771/2025. Read in the issue's part II PDF, SHA-256 0a5085b8f570e9918d77a65a04d164450ebd7f7713d1495fd5bd5fb56ed926ae, page 49.",
+      "verified": false
+    },
+    {
+      "act": "Hotărârea Guvernului nr. 705/2026 privind aprobarea cuantumului salariului mediu lunar pe economie, prognozat pentru anul 2027",
+      "article": "pct. 1-2",
+      "publication": "Monitorul Oficial nr. 645-648, art. 710, 15.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3399",
+      "cite": { "ro": "HG 705/2026", "ru": "ПП 705/2026", "en": "Government Decision 705/2026" },
+      "quote": "Se aprobă cuantumul salariului mediu lunar pe economie, prognozat pentru anul 2027, în mărime de 18 800 de lei, pentru utilizare în modul stabilit de legislație.",
+      "readIn": "act",
+      "readOn": "2026-12-15",
+      "note": "Before: 17,400 lei for 2026, HG 773/2025. In force on 1 January 2027 (pct. 2). Read in the issue's part II PDF, SHA-256 0a5085b8f570e9918d77a65a04d164450ebd7f7713d1495fd5bd5fb56ed926ae, page 50.",
+      "verified": false
+    },
+    {
+      "act": "Hotărârea Guvernului nr. 699/2026 pentru modificarea unor hotărâri ale Guvernului (care vizează administrarea fiscală)",
+      "article": "pct. 2.4, pct. 5",
+      "publication": "Monitorul Oficial nr. 637-640, art. 704, 11.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3397",
+      "cite": { "ro": "HG 699/2026", "ru": "ПП 699/2026", "en": "Government Decision 699/2026" },
+      "quote": "la punctul 47^3 subpunctul 1), textul „70 %” se substituie cu textul „100 %”; [...] Prezenta hotărâre intră în vigoare la data publicării în Monitorul Oficial al Republicii Moldova.",
+      "readIn": "act",
+      "readOn": "2026-12-15",
+      "note": "Amends the Regulation on VAT refunds approved by HG 93/2013. Read in the issue's part II PDF, SHA-256 02aed690ac5701e886ac7f81b1092763204d0b562027eb054dd763877762aa00, pages 53-54.",
+      "verified": false
+    },
+    {
+      "act": "Ordinul Serviciului Fiscal de Stat nr. 608/2026 cu privire la modificarea unor ordine ale Serviciului Fiscal de Stat",
+      "article": "pct. 2 (Ordinul SFS nr. 194/2025, pct. 21), pct. 3",
+      "publication": "Monitorul Oficial nr. 633-636, art. 1020, 10.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3396",
+      "cite": { "ro": "Ordinul SFS 608/2026", "ru": "Приказ ГНС 608/2026", "en": "SFS Order 608/2026" },
+      "quote": "În cazul în care contribuabilul nu a adus în concordanță subdiviziunile/obiectele impozabile înregistrate conform Clasificatorului tipurilor subdiviziunilor/obiectelor impozabile în termen de până la 30 aprilie 2027, Serviciul Fiscal de Stat efectuează din oficiu înscrierea privind închiderea subdiviziunii/obiectului impozabil",
+      "readIn": "act",
+      "readOn": "2026-12-15",
+      "note": "In force on publication but for pct. 1 subpct. 2), 3) and 7), from 1 January 2027. Read in the issue's part III PDF, SHA-256 6bcb3ffa8746bc551441847d82cec140a78bac890bd604e245555ecd9962bdaf, page 132.",
+      "verified": false
+    },
+    {
+      "act": "Legea nr. 261 din 05.11.2026 pentru modificarea Codului fiscal nr. 1163/1997 (privind impozitele directe)",
+      "article": "art. I pct. 2, 10-12 (Codul fiscal art. 8 alin. (2) lit. j^3), art. 134, art. 260 alin. (13)-(15), titlul V capitolul 11^3, art. 226^31-226^34), art. II",
+      "publication": "Monitorul Oficial nr. 606-609, art. 640, 27.11.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3389",
+      "cite": { "ro": "Legea 261/2026", "ru": "Закон 261/2026", "en": "Law 261/2026" },
+      "quote": "Informația privind societățile străine controlate se prezintă nu mai târziu de data de 30 iunie a anului următor [...] prezenta lege intră în vigoare la data intrării în vigoare a tratatului de aderare a Republicii Moldova la Uniunea Europeană, cu excepția art. I pct. 13, care intră în vigoare la 1 ianuarie 2027, și a art. I pct. 2, 10–12, care intră în vigoare la 1 ianuarie 2028.",
+      "readIn": "act",
+      "readOn": "2026-12-15",
+      "note": "Read in the issue's part I PDF, SHA-256 95ce9bf599994f8693a339cbacead3834b86ab33834af52ebe5aba07a5b04f6f, pages 13-21. The rest of the law (the EU parent-subsidiary, interest and royalties rules) waits on the treaty of accession; art. I pct. 13 (art. 274^2, a complaint against double taxation) applies from 1 January 2027.",
+      "verified": false
     }
   ],
   "changes": [
@@ -391,6 +451,30 @@
       "sourceIndex": 12
     },
     {
+      "id": "subdivisions-classifier-2027-04",
+      "effectiveFrom": "2026-12-10",
+      "recordedOn": "2026-12-15",
+      "topic": "deadline",
+      "title": { "ro": "Subdiviziunile, aduse în acord cu clasificatorul până la 30 aprilie 2027", "ru": "Подразделения: привести в соответствие с классификатором до 30 апреля 2027 года", "en": "Subdivisions brought into line with the classifier by 30 April 2027" },
+      "detail": { "ro": "Subdiviziunile și obiectele impozabile care nu sunt aduse în acord cu Clasificatorul tipurilor subdiviziunilor/obiectelor impozabile până la 30 aprilie 2027 sunt închise din oficiu de SFS.", "ru": "Подразделения и объекты налогообложения, не приведённые в соответствие с Классификатором типов подразделений/объектов налогообложения до 30 апреля 2027 года, ГНС закрывает по собственной инициативе.", "en": "Subdivisions and taxable objects not brought into line with the classifier of subdivision and taxable object types by 30 April 2027 are closed by SFS of its own motion." },
+      "state": "law",
+      "sourceIndex": 21
+    },
+    {
+      "id": "vat-refund-ceiling-2026-12",
+      "effectiveFrom": "2026-12-11",
+      "recordedOn": "2026-12-15",
+      "topic": "threshold",
+      "title": { "ro": "Restituirea TVA după art. 101⁶: până la 100% din TVA achitată de cumpărători", "ru": "Возврат НДС по ст. 101⁶: до 100% НДС, уплаченного покупателями", "en": "VAT refund under art. 101⁶: up to 100% of the VAT buyers paid" },
+      "detail": { "ro": "Regulamentul aprobat prin HG 93/2013, pct. 47³ subpct. 1): plafonul restituirii, calculat din TVA achitată de cumpărători prin e-Factura și prin echipamentele de casă conectate la MEV, crește de la 70% la 100%. În vigoare la publicare.", "ru": "Положение, утверждённое ПП 93/2013, п. 47³ подп. 1): предел возврата, рассчитываемый из НДС, уплаченного покупателями через e-Factura и через кассовые аппараты, подключённые к MEV, повышается с 70% до 100%. Вступает в силу с публикации.", "en": "The Regulation approved by Government Decision 93/2013, pct. 47³ subpct. 1): the refund ceiling, computed from the VAT buyers paid through e-Factura and through cash registers connected to MEV, rises from 70% to 100%. In force on publication." },
+      "key": "tax.vat.refund_ceiling_efactura_or_mev",
+      "before": "0.70",
+      "after": "1.00",
+      "unit": "ratio",
+      "state": "law",
+      "sourceIndex": 20
+    },
+    {
       "id": "accounting-size-2027",
       "effectiveFrom": "2027-01-01",
       "recordedOn": "2026-10-15",
@@ -500,6 +584,34 @@
       "sourceIndex": 17
     },
     {
+      "id": "minimum-wage-2027",
+      "effectiveFrom": "2027-01-01",
+      "recordedOn": "2026-12-15",
+      "topic": "wage",
+      "title": { "ro": "Salariul minim pe țară", "ru": "Минимальная заработная плата по стране", "en": "National minimum wage" },
+      "detail": { "ro": "Pentru 169 de ore în medie pe lună, adică 41,42 lei pe oră.", "ru": "За 169 часов в среднем в месяц, то есть 41,42 лея в час.", "en": "For 169 hours a month on average, so 41.42 lei an hour." },
+      "key": "payroll.minimum_wage.monthly",
+      "before": "6300",
+      "after": "7000",
+      "unit": "MDL/month",
+      "state": "law",
+      "sourceIndex": 18
+    },
+    {
+      "id": "average-wage-2027",
+      "effectiveFrom": "2027-01-01",
+      "recordedOn": "2026-12-15",
+      "topic": "wage",
+      "title": { "ro": "Salariul mediu lunar pe economie, prognozat", "ru": "Прогнозируемая средняя месячная заработная плата по экономике", "en": "Forecast average monthly wage" },
+      "detail": { "ro": "Folosit ca bază în mai multe reguli fiscale, de exemplu minimul impozitului unic din parcurile IT.", "ru": "Используется как база в ряде налоговых правил, например минимум единого налога в IT-парках.", "en": "Used as a base in several tax rules, the IT Park single tax minimum among them." },
+      "key": "payroll.average_wage.forecast_monthly",
+      "before": "17400",
+      "after": "18800",
+      "unit": "MDL/month",
+      "state": "law",
+      "sourceIndex": 19
+    },
+    {
       "id": "vat-gas-cap-2027-04",
       "effectiveFrom": "2027-04-01",
       "recordedOn": "2026-10-24",
@@ -509,6 +621,16 @@
       "key": "tax.vat.reduced_rate_gas_monthly_cap_m3",
       "state": "law",
       "sourceIndex": 17
+    },
+    {
+      "id": "controlled-foreign-companies-2028",
+      "effectiveFrom": "2028-01-01",
+      "recordedOn": "2026-12-15",
+      "topic": "form",
+      "title": { "ro": "Societățile străine controlate: informația până la 30 iunie a anului următor", "ru": "Контролируемые иностранные компании: информация до 30 июня следующего года", "en": "Controlled foreign companies: the information by 30 June of the next year" },
+      "detail": { "ro": "Persoana juridică rezidentă care controlează (peste 50%) o societate străină impozitată mai puțin decât ar fi în Moldova include profitul ei nedistribuit în venitul impozabil și prezintă informația privind societățile străine controlate până la 30 iunie a anului următor; amenzi de la 10 000 la 100 000 de lei.", "ru": "Юридическое лицо-резидент, контролирующее (более 50%) иностранную компанию, облагаемую ниже, чем в Молдове, включает её нераспределённую прибыль в облагаемый доход и представляет информацию о контролируемых иностранных компаниях до 30 июня следующего года; штрафы от 10 000 до 100 000 леев.", "en": "A resident legal entity controlling (over 50%) a foreign company taxed less than it would be in Moldova includes its undistributed profit in taxable income and files the information on controlled foreign companies by 30 June of the next year; fines from 10,000 to 100,000 lei." },
+      "state": "law",
+      "sourceIndex": 22
     }
   ]
 }
