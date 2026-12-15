@@ -330,6 +330,19 @@
       "publication": "Monitorul Oficial nr. 637-640, art. 704, 11.12.2026",
       "url": "https://monitorul.gov.md/ro/monitor/3397",
       "verified": false
+    },
+    {
+      "act": "Codul fiscal al Republicii Moldova nr. 1163/1997",
+      "article": "art. 54^1 alin. (1), (3) lit. a) și (3^1) („1,7 milioane de lei”), art. 54^3 („Cota impozitului pe venit constituie 4% din obiectul impunerii”), art. 112 alin. (1) („1,7 milioane de lei”), art. 370 alin. (1) („7% din obiectul impunerii, dar nu mai puţin decât suma minimă stabilită la alin.(2)”) și alin. (2) („30% din cuantumul salariului mediu lunar pe economie, prognozat pentru anul la care se referă perioada fiscală”); read 2026-12-15 in the consolidated text on legis.md, last amended by Law 112 of 11.06.2026 (MO nr. 277-279, art. 271, in force 25.06.2026); none of these is amended by Law 247/2026, which changes only art. 54^1 alin. (1)'s „60%” to „25%” (art. III pct. 18)",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=155071&lang=ro",
+      "verified": false
+    },
+    {
+      "act": "Legea nr. 12/2026 pentru modificarea art. 112 din Codul fiscal nr. 1163/1997",
+      "article": "art. I (Codul fiscal art. 112 alin. (1) și (4): „1,5 milioane” devine „1,7 milioane”); art. II: în vigoare la 1 martie 2026",
+      "publication": "Monitorul Oficial nr. 96-99, art. 60, 26.02.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3234",
+      "verified": false
     }
   ],
   "values": {
@@ -339,6 +352,20 @@
       "sourceIndex": 1,
       "confidence": "unverified",
       "note": "Art. 15 lit. b) untouched by Law 247/2026. Its art. IV sets 18% for 2027 for legal entities in section K (financial and insurance activities), by derogation in Law 1164/1997 art. 24 alin. (38): tax.profit.section_k_rate."
+    },
+    "tax.profit.ivao_rate": {
+      "number": "0.04",
+      "unit": "ratio",
+      "sourceIndex": 48,
+      "confidence": "unverified",
+      "note": "IVAO: tax on operational revenue for eligible SMEs, in place of profit tax, art. 54^3, unchanged for 2027. What Law 247/2026 changes from 2027 is who may apply it: art. 54^1 alin. (1) excludes a company whose revenue from business and management consultancy (CAEM 70.22) was more than 25% of its sales the year before, down from 60%. Konta does not read this key; konta.md's IT Park comparison does."
+    },
+    "tax.profit.ivao_revenue_ceiling": {
+      "number": "1700000",
+      "unit": "MDL",
+      "sourceIndex": 48,
+      "confidence": "unverified",
+      "note": "Art. 54^1 alin. (3) lit. a) and (3^1): 1.7 million lei in the consolidated text read on legis.md on 2026-12-15, untouched by Law 247/2026. md-2026 still has 1.5 million (Law 318/2025, from 1 January 2026); which act raised it to 1.7 million, and from when in 2026, is not read here: for the compliance owner. What it measures is supplies exempt from VAT without the right of deduction (or exempt and taxable together, the exempt ones above half), as of 31 December of the year before, not all revenue."
     },
     "tax.profit.section_k_rate": {
       "number": "0.18",
@@ -383,12 +410,26 @@
       "citationChanged": "md-2026 cites Law 77/2016 on IT parks through MITP's page, while its own note names Codul fiscal art. 370 alin. (1), which sets the 7%; this set cites the Code.",
       "note": "Art. 370 alin. (1) untouched by the bill. Law 415/2023 art. 15 alin. (4) lets residents keep working under the rules in force until 2035 inclusive if the rules change: a grandfathering right, not a fixed rate."
     },
+    "itpark.single_tax.min_per_employee_monthly": {
+      "number": "5640",
+      "unit": "MDL/month",
+      "sourceIndex": 48,
+      "confidence": "unverified",
+      "note": "Art. 370 alin. (2): 30% of the forecast average monthly wage for the year, per employee a month; HG 705/2026 sets it at 18,800 lei for 2027, so 5,640 (5,220 in 2026, of 17,400). Konta does not read this key; konta.md's IT Park tool does."
+    },
     "tax.profit.undistributed_deferral_until": {
       "text": "2029-12-31",
       "unit": "date",
       "sourceIndex": 44,
       "confidence": "unverified",
       "note": "A deferral, not a zero rate. Codul fiscal art. 87 alin. (1^2) (Law 247/2026 art. III pct. 24): tax on profit earned in the fiscal periods 2027-2029 inclusive is paid by the 25th of the month after the month dividends are paid or losses covered, in the proportion the dividends bear to the profit before tax; the option is taken in the income tax return. Art. 84 alin. (6) changes 2023-2026 to 2023-2029 (pct. 23)."
+    },
+    "tax.vat.registration_threshold": {
+      "number": "1700000",
+      "unit": "MDL",
+      "sourceIndex": 49,
+      "confidence": "unverified",
+      "note": "Art. 112 alin. (1): 1.7 million lei over any 12 consecutive months, as Law 12/2026 set it from 1 March 2026 (md-2026.2); Law 247/2026 does not change art. 112, and the consolidated text read on legis.md on 2026-12-15 says the same. Konta does not read this key; konta.md's front page shows it."
     },
     "tax.vat.standard_rate": {
       "number": "0.20",
