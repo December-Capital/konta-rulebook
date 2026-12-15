@@ -1,0 +1,707 @@
+{
+  "about": "Payroll vectors for the 2027 rules: one employee, month by month, by the cumulative method of HG 697/2014. Each case runs its months in order from the start of the year; a month's year-to-date is the sum of the months before it. The rules are not repeated here: whoever runs the vectors reads them from this rulebook as of asOf (md-2027), so a value that changes there fails the vectors until they are recomputed and checked again. Amounts are lei as decimal strings with two decimals. Read by konta (backend/tests/Konta.Golden.Tests/PayrollVectorsTests.cs, over Konta.Domain.Payroll.PayrollArithmetic) and by konta-www (tools/test-salary.mjs, over assets/salary.js, the konta.md salary calculator), which must agree to the ban.",
+  "asOf": "2027-01-31",
+  "method": "cumulative",
+  "fields": {
+    "gross": "the month's salary",
+    "personalMonths": "months of the year through this one the personal exemption is owed for",
+    "dependantMonths": "dependant-months owed through this one",
+    "medical": "CNAM premium withheld",
+    "exemption": "exemptions granted this month (negative when the personal exemption is withdrawn)",
+    "taxable": "this month's share of the year's taxable income",
+    "incomeTax": "income tax withheld",
+    "net": "paid to the employee",
+    "social": "the employer's CNAS contribution"
+  },
+  "cases": [
+    {
+      "id": "sfs-worked-example",
+      "about": "The salary of the worked example SFS publishes for 2026, 10,000 a month with the personal exemption, at the 2027 rules: the exemption is 40,020 / 12 = 3,335 a month.",
+      "months": [
+        {
+          "gross": "10000.00",
+          "personalMonths": 1,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "900.00",
+            "exemption": "3335.00",
+            "taxable": "5765.00",
+            "incomeTax": "691.80",
+            "net": "8408.20",
+            "social": "2400.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "second-month",
+      "about": "A second month at the same salary withholds the year so far less what January withheld, which comes to the same.",
+      "months": [
+        {
+          "gross": "10000.00",
+          "personalMonths": 1,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "900.00",
+            "exemption": "3335.00",
+            "taxable": "5765.00",
+            "incomeTax": "691.80",
+            "net": "8408.20",
+            "social": "2400.00"
+          }
+        },
+        {
+          "gross": "10000.00",
+          "personalMonths": 2,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "900.00",
+            "exemption": "3335.00",
+            "taxable": "5765.00",
+            "incomeTax": "691.80",
+            "net": "8408.20",
+            "social": "2400.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "two-dependants",
+      "about": "Two dependants for one month add 2 x 11,040 / 12 = 1,840 to the personal 3,335.",
+      "months": [
+        {
+          "gross": "10000.00",
+          "personalMonths": 1,
+          "dependantMonths": 2,
+          "expect": {
+            "medical": "900.00",
+            "exemption": "5175.00",
+            "taxable": "3925.00",
+            "incomeTax": "471.00",
+            "net": "8629.00",
+            "social": "2400.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-exemption",
+      "about": "Without the personal exemption the whole salary less the premium is taxed.",
+      "months": [
+        {
+          "gross": "10000.00",
+          "personalMonths": 0,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "900.00",
+            "exemption": "0.00",
+            "taxable": "9100.00",
+            "incomeTax": "1092.00",
+            "net": "8008.00",
+            "social": "2400.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "three-months-owed",
+      "about": "Hired in January, first paid in March: three months of exemption against March.",
+      "months": [
+        {
+          "gross": "10000.00",
+          "personalMonths": 3,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "900.00",
+            "exemption": "10005.00",
+            "taxable": "0.00",
+            "incomeTax": "0.00",
+            "net": "9100.00",
+            "social": "2400.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exemption-exceeds-salary",
+      "about": "A month whose exemption exceeds its salary withholds no tax.",
+      "months": [
+        {
+          "gross": "2000.00",
+          "personalMonths": 1,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "180.00",
+            "exemption": "3335.00",
+            "taxable": "0.00",
+            "incomeTax": "0.00",
+            "net": "1820.00",
+            "social": "480.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "passing-the-cap",
+      "about": "40,000 a month: through September the year is at 360,000 and the exemption is owed; October passes the cap and gives the nine months back as tax; November and December have none.",
+      "months": [
+        {
+          "gross": "40000.00",
+          "personalMonths": 1,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 2,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 3,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 4,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 5,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 6,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 7,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 8,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 9,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "3335.00",
+            "taxable": "33065.00",
+            "incomeTax": "3967.80",
+            "net": "32432.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 10,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "-30015.00",
+            "taxable": "66415.00",
+            "incomeTax": "7969.80",
+            "net": "28430.20",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 11,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "0.00",
+            "taxable": "36400.00",
+            "incomeTax": "4368.00",
+            "net": "32032.00",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 12,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "0.00",
+            "taxable": "36400.00",
+            "incomeTax": "4368.00",
+            "net": "32032.00",
+            "social": "9600.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "at-the-cap",
+      "about": "30,000 a month: the year reaches 360,000 and does not pass it, so the exemption stays every month.",
+      "months": [
+        {
+          "gross": "30000.00",
+          "personalMonths": 1,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 2,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 3,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 4,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 5,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 6,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 7,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 8,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 9,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 10,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 11,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        },
+        {
+          "gross": "30000.00",
+          "personalMonths": 12,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "2700.00",
+            "exemption": "3335.00",
+            "taxable": "23965.00",
+            "incomeTax": "2875.80",
+            "net": "24424.20",
+            "social": "7200.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cap-keeps-dependants",
+      "about": "40,000 a month with one dependant: passing the cap withdraws the personal exemption, never the dependant's.",
+      "months": [
+        {
+          "gross": "40000.00",
+          "personalMonths": 1,
+          "dependantMonths": 1,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 2,
+          "dependantMonths": 2,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 3,
+          "dependantMonths": 3,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 4,
+          "dependantMonths": 4,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 5,
+          "dependantMonths": 5,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 6,
+          "dependantMonths": 6,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 7,
+          "dependantMonths": 7,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 8,
+          "dependantMonths": 8,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 9,
+          "dependantMonths": 9,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "4255.00",
+            "taxable": "32145.00",
+            "incomeTax": "3857.40",
+            "net": "32542.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 10,
+          "dependantMonths": 10,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "-29095.00",
+            "taxable": "65495.00",
+            "incomeTax": "7859.40",
+            "net": "28540.60",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 11,
+          "dependantMonths": 11,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "920.00",
+            "taxable": "35480.00",
+            "incomeTax": "4257.60",
+            "net": "32142.40",
+            "social": "9600.00"
+          }
+        },
+        {
+          "gross": "40000.00",
+          "personalMonths": 12,
+          "dependantMonths": 12,
+          "expect": {
+            "medical": "3600.00",
+            "exemption": "920.00",
+            "taxable": "35480.00",
+            "incomeTax": "4257.60",
+            "net": "32142.40",
+            "social": "9600.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rounding-to-the-ban",
+      "about": "Premium, contribution and tax each rounded to the ban: 111.1113, 296.2968, 134.8152.",
+      "months": [
+        {
+          "gross": "1234.57",
+          "personalMonths": 0,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "111.11",
+            "exemption": "0.00",
+            "taxable": "1123.46",
+            "incomeTax": "134.82",
+            "net": "988.64",
+            "social": "296.30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "half-a-ban",
+      "about": "The premium lands on half a ban, 1,111.185, and rounds away from zero to 1,111.19; half to even would give 1,111.18.",
+      "months": [
+        {
+          "gross": "12346.50",
+          "personalMonths": 1,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "1111.19",
+            "exemption": "3335.00",
+            "taxable": "7900.31",
+            "incomeTax": "948.04",
+            "net": "10287.27",
+            "social": "2963.16"
+          }
+        }
+      ]
+    },
+    {
+      "id": "minimum-wage",
+      "about": "The 2027 minimum wage, 7,000 (HG 704/2026), with the personal exemption.",
+      "months": [
+        {
+          "gross": "7000.00",
+          "personalMonths": 1,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "630.00",
+            "exemption": "3335.00",
+            "taxable": "3035.00",
+            "incomeTax": "364.20",
+            "net": "6005.80",
+            "social": "1680.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nothing-paid",
+      "about": "No salary in the month: nothing withheld, nothing paid, the exemption still owed.",
+      "months": [
+        {
+          "gross": "0.00",
+          "personalMonths": 1,
+          "dependantMonths": 0,
+          "expect": {
+            "medical": "0.00",
+            "exemption": "3335.00",
+            "taxable": "0.00",
+            "incomeTax": "0.00",
+            "net": "0.00",
+            "social": "0.00"
+          }
+        }
+      ]
+    }
+  ]
+}

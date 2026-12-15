@@ -52,7 +52,10 @@ cu o declarație depusă.
 În `vectors/payroll-md-2026.json` sunt exemple de salarii calculate lună de lună după metoda
 cumulativă din HG nr. 697/2014, cu valorile din `md-2026`: primul este exemplul publicat de SFS
 (brut 10.000 lei, primă 900, scutire 2.475, venit impozabil 6.625, impozit 795, net 8.305,
-CNAS 2.400), apoi persoane întreținute, plafonul scutirii personale și rotunjirea la ban. Aceleași
+CNAS 2.400), apoi persoane întreținute, plafonul scutirii personale și rotunjirea la ban. În
+`vectors/payroll-md-2027.json` sunt aceleași cazuri cu valorile din `md-2027` (scutirea personală
+40.020 lei pe an, salariul minim 7.000): la brut 10.000 lei, scutire 3.335, venit impozabil 5.765,
+impozit 691,80, net 8.408,20. Aceleași
 exemple le trec două programe scrise separat: calculul salariilor din aplicația Konta și
 calculatorul de pe [konta.md/calculator-salariu](https://konta.md/calculator-salariu/). Dacă unul
 dintre ele diferă cu un ban, testele lui cad. Fișierul nu repetă cotele: cine îl rulează le citește
