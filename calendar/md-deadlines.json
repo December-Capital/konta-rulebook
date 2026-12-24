@@ -5,7 +5,7 @@
   "jurisdiction": "MD",
   "publishedOn": "2026-10-15",
   "status": "draft",
-  "notes": "DRAFT. Filing and payment deadlines a working accountant checks each month, as rules, from 2026. Read on 2026-10-15: where the act's own text was found in Monitorul Oficial (an amending law quoting the article), readIn is 'act'; where only the authority's own words were reachable (SFS's monthly notices and its Q&A base, relayed word for word on monitorul.fisc.md because sfs.md refuses automated requests; CNAS notices on cnas.gov.md; BNS's forms pages), readIn is 'authority' and the note says where the article's wording was seen. Every article is to be read by hand in the consolidated text on legis.md before this file is approved; the list is in docs/FORMAT.md. Deliberately not here: the excise, environment, wine, gas-fuel, oversize-vehicle and dividend returns of particular trades (ACZ09, POLMED25, EMPOLDEP19, CFV21, TGN07, TDL13, DDP24, TFSP20, TRN21), the construction investors' annual DNTC26 on the deductions for technical norms in construction (Codul urbanismului și construcțiilor art. 347 alin. (5); SFS order 549/2026, due 25 March of the next year), road tax (paid at the vehicle's inspection, no calendar date), and individuals' own returns. They are in SFS's calendar on sfs.md.",
+  "notes": "DRAFT. Filing and payment deadlines a working accountant checks each month, as rules, from 2026. Read on 2026-10-15: where the act's own text was found in Monitorul Oficial (an amending law quoting the article), readIn is 'act'; where only the authority's own words were reachable (SFS's monthly notices and its Q&A base, relayed word for word on monitorul.fisc.md because sfs.md refuses automated requests; CNAS notices on cnas.gov.md; BNS's forms pages), readIn is 'authority' and the note says where the article's wording was seen. Every article is to be read by hand in the consolidated text on legis.md before this file is approved; the list is in docs/FORMAT.md. Deliberately not here: the excise, environment, wine, gas-fuel, oversize-vehicle and dividend returns of particular trades (ACZ09, POLMED25, EMPOLDEP19, CFV21, TGN07, TDL13, DDP24, TFSP20, TRN21), the construction investors' annual DNTC26 on the deductions for technical norms in construction (Codul urbanismului și construcțiilor art. 347 alin. (5); SFS order 549/2026, due 25 March of the next year), the postal and delivery providers' monthly TGTPI27 on the parcel handling fee (Codul fiscal art. 92^1; Ministry of Finance order 169/2026, due the last day of the next month, from January 2027), road tax (paid at the vehicle's inspection, no calendar date), and individuals' own returns. They are in SFS's calendar on sfs.md.",
   "sources": [
     {
       "act": "Codul fiscal al Republicii Moldova nr. 1163/1997",
@@ -599,6 +599,54 @@
       "readIn": "authority",
       "readOn": "2026-10-15",
       "verified": false
+    },
+    {
+      "act": "Ordinul Ministerului Finanțelor nr. 173/2026 cu privire la modificarea Ordinului ministrului finanțelor nr. 126/2017 și a Ordinului ministrului finanțelor nr. 94/2020",
+      "article": "pct. 1 subpct. 2) lit. f) (Ordinul nr. 94/2020, anexa nr. 2, rândul 1.5), pct. 2 subpct. 3) lit. a) (Ordinul nr. 126/2017, anexa nr. 6 pct. 5)",
+      "publication": "Monitorul Oficial nr. 667-670, art. 1056, 24.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3406",
+      "cite": {
+        "ro": "Ordinul MF 173/2026",
+        "ru": "Приказ МФ 173/2026",
+        "en": "Ministry of Finance Order 173/2026"
+      },
+      "quote": "la codul 421 col. 4 - suma dividendelor, distribuite din profiturile generate începând cu perioada fiscală 2027, inclusiv sub formă de acțiuni sau cote-părți, achitate în folosul persoanelor fizice rezidente; [...] Începând cu perioada de declarare a anului 2027, col. 4 nu se completează. [...] Declarația IPC21 se prezintă lunar, indiferent dacă întreprinzătorii individuali și gospodăriile țărănești (de fermier) respective au sau nu angajați. [...] Termenul de prezentare a dării de seamă este până la data de 15 ianuarie a anului următor celui de gestiune. [...] Prezentul ordin se publică în Monitorul Oficial al Republicii Moldova și intră în vigoare la data de 1 ianuarie 2027.",
+      "readIn": "act",
+      "readOn": "2026-12-24",
+      "note": "Replaces the IPC21 form (annex 1 to Order 94/2020), its classifier of insured persons and its completion requirements, and amends the instructions for IPC21, for IRM19 and for the founders' annual return (Order 126/2017, annex 6 pct. 5). It has no transitional rule: which form the return for December 2026, due 25 January 2027, is filed on is not said. Read in the issue's part III, pages 38-47. The watcher did not report it when it was published: its title names only the orders it amends.",
+      "verified": false
+    },
+    {
+      "act": "Legea nr. 179/2026 pentru modificarea unor acte normative (aplicarea principiului egalității de tratament între bărbații și femeile care desfășoară o activitate independentă)",
+      "article": "art. II pct. 4 (Legea nr. 489/1999 art. 5^1 alin. (2), (3), (5) și (6))",
+      "publication": "Monitorul Oficial nr. 494-497, art. 517, 02.10.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3354",
+      "cite": {
+        "ro": "Legea 179/2026",
+        "ru": "Закон 179/2026",
+        "en": "Law 179/2026"
+      },
+      "quote": "prezintă declarația prevăzută de prezentul articol o dată pe an, până la data de 25 ianuarie inclusiv a anului respectiv. (3) În cazul în care activitatea întreprinzătorilor individuali începe pe parcursul anului, declarația respectivă se prezintă în termen de 20 de zile de la data înregistrării desfășurării activității. [...] (5) Opțiunea pentru aplicarea taxei fixe anuale a contribuției de asigurări sociale care conferă dreptul la toate tipurile de prestații de asigurări sociale de stat este valabilă pentru întregul an și nu poate fi modificată pe parcursul acestuia. [...] Art. VII. - (1) Prezenta lege intră în vigoare la data de 1 ianuarie 2027.",
+      "readIn": "act",
+      "readOn": "2026-12-24",
+      "note": "Annex 1 pct. 1.6 to Law 489/1999 now has two fixed contributions, each 'în conformitate cu legea bugetului asigurărilor sociale de stat anuală' and paid monthly, 1/12 by the 25th of the next month: lit. a) for the old-age pension and the death grant, lit. b) for every social insurance benefit. The 2027 amounts wait on the 2027 social insurance budget law, not published by 24 December 2026. Art. 5 alin. (1): founders insured under lit. b) file the monthly return with or without employees; those under lit. a) without employees file once a year by 15 January. Read in the issue's part I, pages 5-9. The watcher did not report it when it was published: its patterns knew none of the title's words.",
+      "verified": false
+    },
+    {
+      "act": "Ordinul Casei Naționale de Asigurări Sociale nr. 189-A/2026 cu privire la aprobarea formularului tipizat (Forma TFMCAS27) - Declarația privind încadrarea în categoria de plătitori care se asigură pentru toate tipurile de prestații de asigurări sociale conform taxei fixe anuale a contribuției de asigurări sociale și a Instrucțiunii cu privire la modul de completare a formularului nominalizat",
+      "article": "pct. 2 și 4; anexa nr. 2 pct. 2, 4, 5, 7 și 8",
+      "publication": "Monitorul Oficial nr. 543-544, art. 906a, 31.10.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3368",
+      "cite": {
+        "ro": "Ordinul CNAS 189-A/2026",
+        "ru": "Приказ CNAS 189-A/2026",
+        "en": "CNAS Order 189-A/2026"
+      },
+      "quote": "Prima perioadă pentru care se declară opțiunea pentru aplicarea taxei fixe anuale a contribuției de asigurări sociale care conferă dreptul la toate tipurile de prestații de asigurări sociale, potrivit formularului tipizat aprobat, este anul 2027. [...] Prezentul ordin intră în vigoare la 1 ianuarie 2027. [...] prezintă Declarația o dată pe an, până la data de 25 ianuarie inclusiv a anului pentru care se solicită aplicarea opțiunii.",
+      "readIn": "act",
+      "readOn": "2026-12-24",
+      "note": "Filed with CNAS electronically, through the single reporting window (Ghișeul unic) that SFS runs. A declaration can be corrected until its own term ends, not after. Read in the issue's part III, pages 42-46. The watcher did not report it when it was published: it skipped entries numbered with a letter.",
+      "verified": false
     }
   ],
   "profiles": [
@@ -799,9 +847,9 @@
         "employer"
       ],
       "who": {
-        "ro": "Angajatorii și ceilalți plătitori de venituri care rețin impozit. Nu se depune pentru o lună fără plăți, fără contribuții calculate și fără angajați.",
-        "ru": "Работодатели и другие плательщики доходов, удерживающие налог. Не подаётся за месяц без выплат, без начисленных взносов и без работников.",
-        "en": "Employers and other payers of income who withhold tax. Not filed for a month with no payments, no contributions and no employees."
+        "ro": "Angajatorii și ceilalți plătitori de venituri care rețin impozit. Nu se depune pentru o lună fără plăți, fără contribuții calculate și fără angajați. Din 2027 o depun lunar, chiar fără angajați, și întreprinderile individuale și gospodăriile țărănești ai căror fondatori sunt asigurați pentru toate prestațiile sociale.",
+        "ru": "Работодатели и другие плательщики доходов, удерживающие налог. Не подаётся за месяц без выплат, без начисленных взносов и без работников. С 2027 года её ежемесячно, даже без работников, подают и индивидуальные предприятия и крестьянские хозяйства, учредители которых застрахованы на все социальные пособия.",
+        "en": "Employers and other payers of income who withhold tax. Not filed for a month with no payments, no contributions and no employees. From 2027 sole traders and peasant farms whose founders are insured for every social benefit file it monthly too, even without employees."
       },
       "schedule": {
         "every": "month",
@@ -812,7 +860,8 @@
       "formSourceIndex": 5,
       "alsoSourceIndexes": [
         3,
-        4
+        4,
+        40
       ],
       "confidence": "unverified",
       "checks": [
@@ -1249,9 +1298,9 @@
         "ii"
       ],
       "who": {
-        "ro": "Fondatorii întreprinderilor individuale și ai gospodăriilor țărănești fără angajați, pentru anul trecut. Se depune electronic, la SFS.",
-        "ru": "Учредители индивидуальных предприятий и крестьянских хозяйств без работников, за прошлый год. Подаётся электронно в ГНС.",
-        "en": "Founders of sole traders and peasant farms without employees, for last year. Filed electronically with SFS."
+        "ro": "Fondatorii întreprinderilor individuale și ai gospodăriilor țărănești fără angajați, pentru anul trecut. Se depune electronic, la SFS. Pentru anul 2027 și următorii, doar cei asigurați pentru pensie și ajutor de deces; cei asigurați pentru toate prestațiile depun IPC21 lunar.",
+        "ru": "Учредители индивидуальных предприятий и крестьянских хозяйств без работников, за прошлый год. Подаётся электронно в ГНС. За 2027 год и последующие: только застрахованные на пенсию и пособие на погребение; застрахованные на все пособия подают IPC21 ежемесячно.",
+        "en": "Founders of sole traders and peasant farms without employees, for last year. Filed electronically with SFS. For 2027 and later years, only those insured for the pension and the death grant; those insured for every benefit file IPC21 monthly."
       },
       "schedule": {
         "every": "year",
@@ -1261,6 +1310,9 @@
         "yearsAfter": 1
       },
       "sourceIndex": 12,
+      "alsoSourceIndexes": [
+        40
+      ],
       "confidence": "unverified",
       "checks": [
         {
@@ -1269,6 +1321,38 @@
           "sourceIndex": 39
         }
       ]
+    },
+    {
+      "id": "tfmcas27",
+      "form": "TFMCAS27",
+      "name": {
+        "ro": "Declarația TFMCAS27: alegerea asigurării sociale pentru toate prestațiile",
+        "ru": "Декларация TFMCAS27: выбор социального страхования на все пособия",
+        "en": "TFMCAS27 declaration: choosing social insurance for every benefit"
+      },
+      "what": "file",
+      "authority": "CNAS",
+      "appliesTo": [
+        "ii"
+      ],
+      "who": {
+        "ro": "Doar fondatorii întreprinderilor individuale și ai gospodăriilor țărănești care aleg, pentru anul în curs, contribuția CNAS în sumă fixă ce dă dreptul la toate prestațiile de asigurări sociale, sau care renunță la ea. Alegerea ține tot anul și se reînnoiește singură. Se depune electronic; cine începe activitatea în cursul anului are 20 de zile de la înregistrare.",
+        "ru": "Только учредители индивидуальных предприятий и крестьянских хозяйств, которые выбирают на текущий год фиксированный взнос CNAS, дающий право на все пособия социального страхования, или отказываются от него. Выбор действует весь год и продлевается сам. Подаётся в электронном виде; у начинающих деятельность в течение года есть 20 дней с регистрации.",
+        "en": "Only founders of sole traders and peasant farms who choose, for the current year, the fixed CNAS contribution that gives the right to every social insurance benefit, or who give it up. The choice holds for the whole year and renews itself. Filed electronically; whoever starts during the year has 20 days from registration."
+      },
+      "schedule": {
+        "every": "year",
+        "dates": [
+          "--01-25"
+        ],
+        "yearsAfter": 0
+      },
+      "shift": "none",
+      "effectiveFrom": "2027-01-01",
+      "sourceIndex": 41,
+      "formSourceIndex": 42,
+      "confidence": "unverified",
+      "note": "Law 489/1999 art. 5^1 alin. (2) says 'până la data de 25 ianuarie inclusiv'. It is not an obligation under the Fiscal Code and no rule was read that moves it off a rest day, so it is not moved; 25 January is a working day in 2027, 2028, 2029 and 2030."
     },
     {
       "id": "cnas_fixed_monthly",

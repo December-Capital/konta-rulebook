@@ -99,14 +99,24 @@
       "report": "may change the fiscal calendar (calendar/)",
       "since": "2025",
       "followAmendments": false,
+      "followCited": [
+        "calendar",
+        "data",
+        "returns",
+        "forms"
+      ],
       "match": [
         "transfer\\w* (?:a |al )?(?:unor |unei )?zil\\w* de (?:odihn|repaus)",
         "zil\\w* de (?:odihn|repaus|sarbatoare)",
         "sarbatori\\w* nelucratoare",
         "\\bcodul\\w* muncii\\b",
         "\\bcodul\\w* fiscal\\b",
-        "\\bpolitic\\w* fiscal\\w*",
-        "\\badministrar\\w* fiscal\\w*",
+        "\\bfiscal\\w*",
+        "\\bimpozit\\w*",
+        "\\btax(?:a|e|ei|ele|elor)\\b",
+        "\\bdividend\\w*",
+        "\\bnumerar\\w*",
+        "\\bcontabil\\w*",
         "dar\\w* de seama",
         "declaratie\\w* (?:fiscal|privind|cu privire la impozit)",
         "factur\\w* fiscal\\w*",
@@ -119,6 +129,19 @@
         "asigurarii obligatorii de asistenta medicala",
         "primelor de asigurare obligatorie",
         "contributii\\w* de asigurari sociale",
+        "asigurari\\w* sociale",
+        "securitat\\w* sociale",
+        "activitat\\w* independent\\w*",
+        "\\bintreprinzator\\w*",
+        "desfasurar\\w* a afacerilor",
+        "mediul\\w* de afaceri",
+        "intreprinderi\\w* mici",
+        "\\bimm-uri\\w*",
+        "zonel\\w* economice libere",
+        "\\bde munca\\b",
+        "internationale a muncii",
+        "\\bconcedi\\w*",
+        "\\bzilier\\w*",
         "contabilitatii si raportarii financiare",
         "situatii\\w* financiare",
         "lucrari\\w* statistice",
@@ -130,12 +153,21 @@
       "exclude": [
         "blocare a fondurilor",
         "blocarea fondurilor",
+        "blocare a tranzactiei",
         "echipamentului de casa",
         "sistemul bugetar",
         "sectorul public",
         "\\bdecret\\b",
         "registrul emitentilor",
-        "decizie de inadmisibilitate",
+        "\\binadmisibilitate\\b",
+        "modelului de evaluare",
+        "comisia nationala a pietei financiare",
+        "(?:acordarea|aplicare a) facilitatilor fiscale si vamale",
+        "^\\d+[a-z]?\\. lege (?:privind|cu privire la) scutirea de\\b",
+        "organizarea si functionarea (?:casei|agentiei|inspectoratului|serviciului|ministerului)\\b",
+        "ocupar\\w* a fortei de munca",
+        "initierea negocierilor",
+        "\\bratificar\\w*",
         "interdictiilor asupra tranzactiilor",
         "prestatorilor de servicii medicale",
         "programului unic al asigurarii",
@@ -304,6 +336,76 @@
             "act": "HG 705/2026",
             "key": "nr. 705, 14 decembrie 2026",
             "note": "The forecast average monthly wage for 2027, 18,800 lei: md-2027's payroll.average_wage.forecast_monthly. Read 2026-12-15 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3399, Part II, art. 710)."
+          },
+          {
+            "act": "Legea 138/2026",
+            "key": "nr. 138, 9 iulie 2026",
+            "note": "Labour Code art. 1 (the notion of an employee with family responsibilities), art. 47 alin. (2) and art. 103 alin. (6) (single parents of children under 16 added to its list), and Law 156/1998 art. 5 alin. (2) lit. c); in force three months after publication. No rate, amount or deadline. Found on 2026-12-24 when the patterns were widened. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3308, Part I, art. 344)."
+          },
+          {
+            "act": "Legea 179/2026",
+            "key": "nr. 179, 24 august 2026",
+            "note": "From 1 January 2027 the fixed social contribution of Law 489/1999 annex 1 pct. 1.6 and 1.7 comes in two amounts, lit. a) for the pension and the death grant and lit. b) for every benefit, chosen by a declaration to CNAS by 25 January (art. 5^1); founders under lit. b) file the monthly return with or without employees. Recorded in calendar/md-changes.json (founder-social-insurance-choice-2027) and calendar/md-deadlines.json (tfmcas27). The amounts wait on the 2027 social insurance budget law. Not reported when published on 2 October 2026: no pattern knew its title. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3354, Part I, art. 517)."
+          },
+          {
+            "act": "Legea 201/2026",
+            "key": "nr. 201, 3 septembrie 2026",
+            "note": "Equal treatment in social security: principles added to Laws 156/1998, 489/1999, 756/1999, 133/2008, 5/2006 and 121/2012 on publication; the Labour Code art. 124 alin. (1) and the maternity and child-raising benefits of Law 289/2004 (art. 6, 7, 16 and 18) from 1 January 2028, paid by CNAS. Nothing the employer computes changes. Found on 2026-12-24 when the patterns were widened. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3354, Part I, art. 519)."
+          },
+          {
+            "act": "Convenția colectivă (nivel național) nr. 3/2026",
+            "key": "nr. 3, 7 octombrie 2026",
+            "note": "The minimum wage for units in the real sector, 7,600 lei a month from 1 January 2027 (169 hours, 44.97 lei an hour), by the employers' and trade unions' national confederations. Recorded in calendar/md-changes.json (minimum-wage-real-sector-2027) without a rule-set key: whether it binds employers outside the confederations is for the compliance owner. Not reported when published on 13 October 2026: the watcher skipped entries numbered with a letter. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3358, Part III, art. 857a)."
+          },
+          {
+            "act": "Ordinul CNAS 189-A/2026",
+            "key": "nr. 189-A, 22 octombrie 2026",
+            "note": "Form TFMCAS27, the declaration choosing the fixed contribution for every social insurance benefit (Law 489/1999 art. 5^1), first for 2027, from 1 January 2027: calendar/md-deadlines.json's tfmcas27. Not reported when published on 31 October 2026: the watcher skipped entries numbered with a letter. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3368, Part III, art. 906a)."
+          },
+          {
+            "act": "Legea 260/2026",
+            "key": "nr. 260, 5 noiembrie 2026",
+            "note": "Law 179/2016 on small and medium enterprises: new financial thresholds for classifying them and a 'small mid-cap' category from 1 January 2028 (art. I pct. 4, 5 and 8, art. III alin. (1) lit. b)); the rest is guarantees and export credit. No rule set reads those thresholds; the accounting law's own size categories are calendar/md-changes.json's accounting-size-2027. Found on 2026-12-24 when the patterns were widened; read for what it amends and when, not article by article (monitorul.gov.md/ro/monitor/3389, Part I, art. 638)."
+          },
+          {
+            "act": "Ordinul MF 169/2026",
+            "key": "nr. 169, 9 decembrie 2026",
+            "note": "Form TGTPI27, the monthly return on the 12-lei fee for imported distance-sale parcels (Fiscal Code art. 92^1), filed by the postal or delivery provider by the last day of the next month, first for January 2027. Recorded in calendar/md-changes.json (tgtpi27-return-2027); a trade's return, listed among calendar/md-deadlines.json's deliberate exclusions. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3400, Part III, art. 1033)."
+          },
+          {
+            "act": "Ordinul SFS 623/2026",
+            "key": "nr. 623, 10 decembrie 2026",
+            "note": "Repeals IFPS Order 317/2009 (the information on the road tax for vehicles over the admitted mass, axle load or dimensions) and IFPS Order 274/2013 (the returns for certain road taxes), after Law 247/2026 art. III pct. 98 repealed Fiscal Code art. 352 alin. (10) and (11); in force on publication. Road-tax returns are among the calendar's deliberate exclusions; which form codes the two orders carried was not checked. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3400, Part III, art. 1040)."
+          },
+          {
+            "act": "Ordinul SFS 629/2026",
+            "key": "nr. 629, 11 decembrie 2026",
+            "note": "Amends the Instruction on the record of obligations to the budget (IFPS Order 400/2014): each year, within 10 days of closing December, the obligations of Fiscal Code art. 172 alin. (3) are found and cancelled automatically; repeals SFS Order 417/2018. From 1 January 2027. SFS's own records; nothing here changes. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3401, Part III, art. 1043)."
+          },
+          {
+            "act": "Ordinul SFS 636/2026",
+            "key": "nr. 636, 15 decembrie 2026",
+            "note": "The 2027 list of persons allowed to value seized goods. Not the product's. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3401, Part III, art. 1044)."
+          },
+          {
+            "act": "Ordinul SFS 638/2026",
+            "key": "nr. 638, 16 decembrie 2026",
+            "note": "BIJ17 (SFS Order 73/2021, annex 3): a new relief code CFIBI0181 for irrigation water users' associations (Fiscal Code art. 283 as completed by Law 235/2026) and CFIBI013 renamed CFIBI008, from the 2027 fiscal period. The BIJ17 dates in calendar/md-deadlines.json do not change. Not reported when published on 18 December 2026: the watcher skipped entries numbered with a letter. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3401, Part III, art. 1044a)."
+          },
+          {
+            "act": "Ordinul MF 171/2026",
+            "key": "nr. 171, 16 decembrie 2026",
+            "note": "The terms for the 2026 financial reports of central public authorities and of local finance directorates (Law 181/2014 art. 74). Public sector only. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3402, Part III, art. 1046)."
+          },
+          {
+            "act": "Ordinul SFS 646/2026",
+            "key": "nr. 646, 18 decembrie 2026",
+            "note": "The lists of large taxpayers for 2027-2028 (SFS Order 471/2022), from 1 January 2027. No rate, amount or deadline here changes. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3404, Part III, art. 1050)."
+          },
+          {
+            "act": "Ordinul MF 173/2026",
+            "key": "nr. 173, 21 decembrie 2026",
+            "note": "Replaces the IPC21 form from 1 January 2027 (Order 94/2020) and amends IRM19 and the founders' annual return (Order 126/2017): codes 421 and 541 for dividends from 2027 profits, no CPAS code for 2027 periods, founders insured for every benefit on a monthly IPC21 even without employees. Recorded in calendar/md-changes.json (ipc21-form-2027) and in the wording of ipc21 and cas18an in calendar/md-deadlines.json. Not reported when published on 24 December 2026: its title names only the orders it amends. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3406, Part III, art. 1056)."
           }
         ],
         "related": []
