@@ -5,7 +5,7 @@
   "jurisdiction": "MD",
   "publishedOn": "2026-10-15",
   "status": "draft",
-  "notes": "DRAFT. The days that are not working days in the Republic of Moldova: Saturday and Sunday, the public holidays of the Labour Code art. 111, and each year's transfers of rest days. Art. 111 is reconstructed from its 2003 text and the eight amending laws, each read in Monitorul Oficial on 2026-10-15; the consolidated text on legis.md was out of reach and has to be checked by hand. A holiday falling on a weekend is not moved (art. 111 alin. (1^1), Law 19/2019). The local 'hram' day (art. 111 lit. j)) is non-working only in its locality: localDays records those an authority has announced, which never move a national deadline. Since Law 69/2020 a Government transfer of rest days binds only public authorities and institutions; a private employer may transfer days itself after consulting its employees' representatives. No Government transfer was published for 2024, 2025 or 2026 (Monitorul Oficial searched month by month up to nr. 508-511 of 13.10.2026). Orthodox Easter is computed by tools/calendar.mjs (Julian computus); 12 April 2026 and 2 May 2027.",
+  "notes": "DRAFT. The days that are not working days in the Republic of Moldova: Saturday and Sunday, the public holidays of the Labour Code art. 111, and each year's transfers of rest days. Art. 111 is reconstructed from its 2003 text and the eight amending laws, each read in Monitorul Oficial on 2026-10-15; the consolidated text on legis.md was out of reach and has to be checked by hand. A holiday falling on a weekend is not moved (art. 111 alin. (1^1), Law 19/2019). The local 'hram' day (art. 111 lit. j)) is non-working only in its locality: localDays records those an authority has announced, which never move a national deadline. Since Law 69/2020 a Government transfer of rest days binds only public authorities and institutions; a private employer may transfer days itself after consulting its employees' representatives. No Government transfer was published for 2024, 2025 or 2026, nor yet for 2027 (Monitorul Oficial searched month by month up to nr. 508-511 of 13.10.2026, and from there to nr. 667-670 of 24.12.2026 by the watcher's patterns over every issue's contents). Orthodox Easter is computed by tools/calendar.mjs (Julian computus); 12 April 2026 and 2 May 2027.",
   "sources": [
     {
       "act": "Codul muncii al Republicii Moldova nr. 154/2003",
@@ -344,12 +344,22 @@
     },
     "2026": {
       "transfers": [],
-      "checkedOn": "2026-10-15",
+      "checkedOn": "2026-12-24",
       "sourceIndex": 7,
       "note": {
-        "ro": "Guvernul nu a transferat zile de odihnă în 2026, până la 13 octombrie. Un transfer al Guvernului privește doar autoritățile și instituțiile publice; un angajator privat poate transfera zile singur, după consultarea salariaților.",
-        "ru": "Правительство не переносило дни отдыха в 2026 году, по состоянию на 13 октября. Перенос Правительства касается только органов и учреждений публичной власти; частный работодатель может перенести дни сам, после консультации с работниками.",
-        "en": "The Government has transferred no rest days in 2026, as of 13 October. A Government transfer binds only public authorities and institutions; a private employer may transfer days itself after consulting its employees."
+        "ro": "Guvernul nu a transferat zile de odihnă în 2026, până la 24 decembrie. Un transfer al Guvernului privește doar autoritățile și instituțiile publice; un angajator privat poate transfera zile singur, după consultarea salariaților.",
+        "ru": "Правительство не переносило дни отдыха в 2026 году, по состоянию на 24 декабря. Перенос Правительства касается только органов и учреждений публичной власти; частный работодатель может перенести дни сам, после консультации с работниками.",
+        "en": "The Government has transferred no rest days in 2026, as of 24 December. A Government transfer binds only public authorities and institutions; a private employer may transfer days itself after consulting its employees."
+      }
+    },
+    "2027": {
+      "transfers": [],
+      "checkedOn": "2026-12-24",
+      "sourceIndex": 7,
+      "note": {
+        "ro": "Până la 24 decembrie 2026, Guvernul nu a transferat zile de odihnă pentru 2027. Un transfer al Guvernului privește doar autoritățile și instituțiile publice; un angajator privat poate transfera zile singur, după consultarea salariaților.",
+        "ru": "По состоянию на 24 декабря 2026 года Правительство не переносило дни отдыха на 2027 год. Перенос Правительства касается только органов и учреждений публичной власти; частный работодатель может перенести дни сам, после консультации с работниками.",
+        "en": "As of 24 December 2026 the Government has transferred no rest days for 2027. A Government transfer binds only public authorities and institutions; a private employer may transfer days itself after consulting its employees."
       }
     }
   },

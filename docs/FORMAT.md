@@ -290,12 +290,24 @@ mailing `mail@konta.md`, logging to `/var/log/konta-rulebook-watch.log`. It neve
 and add the act to `known` in the same commit.
 
 The fiscal calendar is watched in the gazette only, as one entry (`fiscal-calendar`) with its own
-patterns: transfers of rest days and the Labour Code, the Fiscal Code and fiscal policy, returns
-and forms, invoices and e-Factura, wages, the social and health insurance budgets, financial
+patterns: transfers of rest days and the Labour Code, anything fiscal, taxes and duties, returns
+and forms, invoices and e-Factura, wages, social insurance and the social and health insurance
+budgets, independent activity and entrepreneurs, employment and leave, accounting, financial
 statements and statistics, and every act of SFS whatever its title (`matchUnder`, on the issue's
-heading). Opinions on bills, securities issues, Constitutional Court inadmissibility decisions and
-medical-service orders are excluded. Over the ten months to October 2026 it would have reported
-about two acts a month.
+heading). It also follows every act the data cites (`followCited`): each `nr. N/YYYY` in the
+sources of `calendar/`, `data/`, `returns/` and `forms/` is a pattern, because an amending order's
+title often names nothing but the orders it amends. Entries the gazette adds to an issue late,
+numbered with a letter (`1044a.`), are read like the rest. Opinions on bills, ratifications,
+securities issues, Constitutional Court inadmissibility decisions, one project's tax reliefs,
+real-estate valuation models and medical-service orders are excluded. Over the five months to
+December 2026 it reports about seven acts a month, a third of them SFS's own orders.
+
+Three acts it missed until 2026-12-24 are why it is this wide: Law 179/2026 and CNAS Order
+189-A/2026 (the founders' choice of social insurance, in force 1 January 2027) and Ministry of
+Finance Order 173/2026 (the IPC21 form). The first has a title with no word the patterns knew, the
+second a letter in its number, the third a title of numbers only. A title that says nothing of tax
+or work, such as Law 235/2026 on irrigation, which completes the Fiscal Code's art. 283, is still
+out of its reach.
 
 ## The fiscal calendar
 
@@ -390,7 +402,8 @@ Recorded rather than guessed at. Resolving them is Phase 0 work.
 | Is the VAT refund ceiling really 70% for e-Factura and MEV users? | Reported by secondary sources, absent from the Ministry of Finance summary of the 2026 changes. It is the strongest positive incentive to adopt e-Factura. |
 | Final 2027 figures | Law nr. 247 of 22 October 2026 (bill nr. 326) was promulgated on 30 October and published in Monitorul Oficial nr. 543-544 of 31 October 2026, art. 588; `md-2027` and `md-2027.2` were read against it on 2026-12-01 and cite it for the personal (40,020), major (46,680) and dependant (11,040) exemptions, the VAT rates and the gas limit from 1 April 2027, 8% on dividends from 2027 profits, the undistributed-profit regime for 2027-2029, 18% for section K in 2027, the 12-lei parcel fee and CNAS 24% for all employees. Every figure matched the text adopted on 22 October; none of them is `provisional` any more. |
 | How does SIA e-Factura round VAT per line? | `tax.vat.line_rounding` says half away from zero; konta-efactura rounds half to even. They must agree with the platform; confirm on the first test round trip. |
-| The 2027 values that come from acts not yet published | `md-2027` carries every key the product requires, so documents and payroll dated 2027 are not refused. It changes only what the law changes; the rest is carried over from `md-2026` with a note saying why. Two are carried over only provisionally: the CNAM premium (9%; the 2027 fund law passed its first reading on 26-27 November 2026) and the minimum wage (6,300; the Ministry of Labour's draft decision proposes 7,000 from 1 January 2027). The founder's fixed CNAS and CNAM amounts for 2027 (`founder.*`, optional to the product) are missing until the 2027 social insurance budget law and fund law are published. Monitorul Oficial read up to nr. 610-613 on 2026-12-01. `npm run validate` counts what is `provisional`. |
+| The 2027 values that come from acts not yet published | `md-2027` carries every key the product requires, so documents and payroll dated 2027 are not refused. It changes only what the law changes; the rest is carried over from `md-2026` with a note saying why. One is carried over only provisionally: the CNAM premium (9%; the 2027 fund law passed its first reading on 26-27 November 2026). The minimum wage is 7,000 lei since HG 704/2026. The founder's fixed CNAS and CNAM amounts for 2027 (`founder.*`, optional to the product) are missing until the 2027 social insurance budget law and fund law are published; from 2027 the fixed CNAS comes in two amounts (Law 179/2026: the pension and the death grant, or every benefit), so `founder.cnas.fixed_annual` will need a second key beside it. Neither budget law is in Monitorul Oficial up to nr. 667-670 of 24 December 2026. `npm run validate` counts what is `provisional`. |
+| Does the real sector's minimum wage bind every private employer? | Collective convention (national level) nr. 3 of 7 October 2026, between the employers' and the trade unions' confederations, sets 7,600 lei a month for units in the real sector from 1 January 2027 (Monitorul Oficial nr. 508-511 of 13 October 2026, art. 857a). `payroll.minimum_wage.monthly` is the national minimum, 7,000 lei. If the convention binds employers outside the confederations, the product's minimum for a private company is 7,600 and wants a key of its own. For the compliance owner. |
 
 ## Licence
 

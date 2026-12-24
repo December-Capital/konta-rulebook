@@ -268,6 +268,66 @@
       "readOn": "2026-12-15",
       "note": "Read in the issue's part I PDF, SHA-256 95ce9bf599994f8693a339cbacead3834b86ab33834af52ebe5aba07a5b04f6f, pages 13-21. The rest of the law (the EU parent-subsidiary, interest and royalties rules) waits on the treaty of accession; art. I pct. 13 (art. 274^2, a complaint against double taxation) applies from 1 January 2027.",
       "verified": false
+    },
+    {
+      "act": "Legea nr. 179/2026 pentru modificarea unor acte normative (aplicarea principiului egalității de tratament între bărbații și femeile care desfășoară o activitate independentă)",
+      "article": "art. II pct. 3-5 (Legea nr. 489/1999 art. 5 alin. (1) lit. a) și b), art. 5^1, anexa nr. 1 pct. 1.6 și 1.7), art. VII alin. (1)",
+      "publication": "Monitorul Oficial nr. 494-497, art. 517, 02.10.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3354",
+      "cite": { "ro": "Legea 179/2026", "ru": "Закон 179/2026", "en": "Law 179/2026" },
+      "quote": "prezintă declarația prevăzută de prezentul articol o dată pe an, până la data de 25 ianuarie inclusiv a anului respectiv. (3) În cazul în care activitatea întreprinzătorilor individuali începe pe parcursul anului, declarația respectivă se prezintă în termen de 20 de zile de la data înregistrării desfășurării activității. [...] (5) Opțiunea pentru aplicarea taxei fixe anuale a contribuției de asigurări sociale care conferă dreptul la toate tipurile de prestații de asigurări sociale de stat este valabilă pentru întregul an și nu poate fi modificată pe parcursul acestuia. [...] Art. VII. - (1) Prezenta lege intră în vigoare la data de 1 ianuarie 2027.",
+      "readIn": "act",
+      "readOn": "2026-12-24",
+      "note": "Annex 1 pct. 1.6 to Law 489/1999 now has two fixed contributions, each 'în conformitate cu legea bugetului asigurărilor sociale de stat anuală' and paid monthly, 1/12 by the 25th of the next month: lit. a) for the old-age pension and the death grant, lit. b) for every social insurance benefit. The 2027 amounts wait on the 2027 social insurance budget law, not published by 24 December 2026. Art. 5 alin. (1): founders insured under lit. b) file the monthly return with or without employees; those under lit. a) without employees file once a year by 15 January. Read in the issue's part I, pages 5-9. The watcher did not report it when it was published: its patterns knew none of the title's words.",
+      "verified": false
+    },
+    {
+      "act": "Ordinul Casei Naționale de Asigurări Sociale nr. 189-A/2026 cu privire la aprobarea formularului tipizat (Forma TFMCAS27) - Declarația privind încadrarea în categoria de plătitori care se asigură pentru toate tipurile de prestații de asigurări sociale conform taxei fixe anuale a contribuției de asigurări sociale și a Instrucțiunii cu privire la modul de completare a formularului nominalizat",
+      "article": "pct. 2 și 4; anexa nr. 2 pct. 2, 4, 5, 7 și 8",
+      "publication": "Monitorul Oficial nr. 543-544, art. 906a, 31.10.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3368",
+      "cite": { "ro": "Ordinul CNAS 189-A/2026", "ru": "Приказ CNAS 189-A/2026", "en": "CNAS Order 189-A/2026" },
+      "quote": "Prima perioadă pentru care se declară opțiunea pentru aplicarea taxei fixe anuale a contribuției de asigurări sociale care conferă dreptul la toate tipurile de prestații de asigurări sociale, potrivit formularului tipizat aprobat, este anul 2027. [...] Prezentul ordin intră în vigoare la 1 ianuarie 2027. [...] prezintă Declarația o dată pe an, până la data de 25 ianuarie inclusiv a anului pentru care se solicită aplicarea opțiunii.",
+      "readIn": "act",
+      "readOn": "2026-12-24",
+      "note": "Filed with CNAS electronically, through the single reporting window (Ghișeul unic) that SFS runs. A declaration can be corrected until its own term ends, not after. Read in the issue's part III, pages 42-46. The watcher did not report it when it was published: it skipped entries numbered with a letter.",
+      "verified": false
+    },
+    {
+      "act": "Convenția colectivă bipartită (nivel național) nr. 3 din 07.10.2026 pentru aprobarea modificărilor ce se operează în Convenția colectivă bipartită (nivel național) nr. 1 din 28 noiembrie 2024 privind stabilirea cuantumului salariului minim pentru unitățile din sectorul real al economiei naționale",
+      "article": "art. 2; anexa, pct. 1 și 2 (Convenția nr. 1/2024 art. 1 și art. 1^1)",
+      "publication": "Monitorul Oficial nr. 508-511, art. 857a, 13.10.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3358",
+      "cite": { "ro": "Convenția colectivă nr. 3/2026", "ru": "Коллективное соглашение № 3/2026", "en": "Collective convention 3/2026" },
+      "quote": "Se stabilește, începând cu 1 ianuarie 2027, pentru unitățile din sectorul real al economiei naționale, salariul minim în cuantum de 7600 de lei lunar pentru un program complet de lucru de 169 de ore (în medie pe lună), ceea ce reprezintă 44,97 lei pe oră. [...] Cuantumul salariului minim prevăzut la Art. 1 se aplică salariaților al căror salariu tarifar sau salariu de funcție, pentru un program complet de muncă, este mai mic decât cuantumul salariului minim stabilit prin prezenta Convenție colectivă.",
+      "readIn": "act",
+      "readOn": "2026-12-24",
+      "note": "Signed by the National Confederation of Employers and the National Confederation of Trade Unions, in force on publication. Whether it binds a real-sector employer that belongs to neither is for the compliance owner; until then md-2027's payroll.minimum_wage.monthly stays the national minimum of HG 704/2026, 7,000 lei. Read in the issue's part III, page 126. The watcher did not report it when it was published: it skipped entries numbered with a letter.",
+      "verified": false
+    },
+    {
+      "act": "Ordinul Ministerului Finanțelor nr. 169/2026 cu privire la aprobarea formularului tipizat al Dării de seamă privind taxa pentru gestionarea fluxurilor de trimiteri poștale care fac obiectul vânzării la distanță de mărfuri importate (Forma TGTPI27) și instrucțiunii privind modul de completare și prezentare a acesteia",
+      "article": "pct. 2-4; anexa nr. 2 pct. 3-5",
+      "publication": "Monitorul Oficial nr. 649-652, art. 1033, 17.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3400",
+      "cite": { "ro": "Ordinul MF 169/2026", "ru": "Приказ МФ 169/2026", "en": "Ministry of Finance Order 169/2026" },
+      "quote": "se prezintă Serviciului Fiscal de Stat de către subiecții specificați la art. 92^1 alin. (3) din Codul fiscal până în ultima zi a lunii următoare celei în care a avut loc predarea trimiterii poștale persoanei destinatare. 3. Prima perioadă de raportare [...] este luna ianuarie a anului 2027. 4. Prezentul ordin se publică în Monitorul Oficial al Republicii Moldova și intră în vigoare la data de 1 ianuarie 2027.",
+      "readIn": "act",
+      "readOn": "2026-12-24",
+      "note": "Filed by the provider of postal or delivery services that hands the parcel to its recipient, only electronically; parcels not handed over are left out. Read in the issue's part III, pages 97-98.",
+      "verified": false
+    },
+    {
+      "act": "Ordinul Ministerului Finanțelor nr. 173/2026 cu privire la modificarea Ordinului ministrului finanțelor nr. 126/2017 și a Ordinului ministrului finanțelor nr. 94/2020",
+      "article": "pct. 1 (Ordinul nr. 94/2020, anexele nr. 1-4), pct. 2 (Ordinul nr. 126/2017, anexele nr. 4, 4^1, 6 și 8), pct. 3",
+      "publication": "Monitorul Oficial nr. 667-670, art. 1056, 24.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3406",
+      "cite": { "ro": "Ordinul MF 173/2026", "ru": "Приказ МФ 173/2026", "en": "Ministry of Finance Order 173/2026" },
+      "quote": "la codul 421 col. 4 - suma dividendelor, distribuite din profiturile generate începând cu perioada fiscală 2027, inclusiv sub formă de acțiuni sau cote-părți, achitate în folosul persoanelor fizice rezidente; [...] Începând cu perioada de declarare a anului 2027, col. 4 nu se completează. [...] Declarația IPC21 se prezintă lunar, indiferent dacă întreprinzătorii individuali și gospodăriile țărănești (de fermier) respective au sau nu angajați. [...] Termenul de prezentare a dării de seamă este până la data de 15 ianuarie a anului următor celui de gestiune. [...] Prezentul ordin se publică în Monitorul Oficial al Republicii Moldova și intră în vigoare la data de 1 ianuarie 2027.",
+      "readIn": "act",
+      "readOn": "2026-12-24",
+      "note": "Replaces the IPC21 form (annex 1 to Order 94/2020), its classifier of insured persons and its completion requirements, and amends the instructions for IPC21, for IRM19 and for the founders' annual return (Order 126/2017, annex 6 pct. 5). It has no transitional rule: which form the return for December 2026, due 25 January 2027, is filed on is not said. Read in the issue's part III, pages 38-47. The watcher did not report it when it was published: its title names only the orders it amends.",
+      "verified": false
     }
   ],
   "changes": [
@@ -610,6 +670,51 @@
       "unit": "MDL/month",
       "state": "law",
       "sourceIndex": 19
+    },
+    {
+      "id": "founder-social-insurance-choice-2027",
+      "effectiveFrom": "2027-01-01",
+      "recordedOn": "2026-12-24",
+      "topic": "deadline",
+      "title": { "ro": "Fondatorii de întreprinderi individuale și gospodării țărănești aleg asigurarea socială până la 25 ianuarie", "ru": "Учредители индивидуальных предприятий и крестьянских хозяйств выбирают социальное страхование до 25 января", "en": "Founders of sole traders and peasant farms choose their social insurance by 25 January" },
+      "detail": { "ro": "Din 2027 contribuția CNAS în sumă fixă are două mărimi, stabilite de legea bugetului asigurărilor sociale: una pentru pensia pentru limită de vârstă și ajutorul de deces, alta pentru toate prestațiile de asigurări sociale. Cine o alege pe a doua depune la CNAS, electronic, declarația TFMCAS27 până la 25 ianuarie inclusiv, iar cine începe activitatea în cursul anului, în 20 de zile de la înregistrare. Alegerea ține tot anul și se reînnoiește singură, dacă nu se renunță la ea până la 25 ianuarie. La fel aleg celelalte persoane de la pct. 1.6 din anexa 1 la Legea 489/1999; titularii de patentă, la solicitarea patentei. Sumele pentru 2027 nu sunt încă publicate.", "ru": "С 2027 года фиксированный взнос CNAS имеет два размера, которые устанавливает закон о бюджете социального страхования: один для пенсии по возрасту и пособия на погребение, другой для всех пособий социального страхования. Кто выбирает второй, подаёт в CNAS в электронном виде декларацию TFMCAS27 до 25 января включительно, а кто начинает деятельность в течение года, в течение 20 дней с регистрации. Выбор действует весь год и продлевается сам, если от него не отказаться до 25 января. Так же выбирают остальные лица п. 1.6 приложения 1 к Закону 489/1999; обладатели патента, при обращении за патентом. Суммы на 2027 год ещё не опубликованы.", "en": "From 2027 the fixed CNAS contribution comes in two amounts, set by the social insurance budget law: one for the old-age pension and the death grant, one for every social insurance benefit. Whoever chooses the second files the TFMCAS27 declaration with CNAS, electronically, by 25 January inclusive, or within 20 days of registration when starting during the year. The choice holds for the whole year and renews itself unless it is given up by 25 January. The other persons of item 1.6 of annex 1 to Law 489/1999 choose the same way; patent holders, when applying for the patent. The amounts for 2027 are not published yet." },
+      "state": "law",
+      "sourceIndex": 23,
+      "note": "The form and its instruction are CNAS Order 189-A/2026 (source 24); the yearly date is calendar/md-deadlines.json's tfmcas27."
+    },
+    {
+      "id": "minimum-wage-real-sector-2027",
+      "effectiveFrom": "2027-01-01",
+      "recordedOn": "2026-12-24",
+      "topic": "wage",
+      "title": { "ro": "Salariul minim în sectorul real, prin convenție colectivă", "ru": "Минимальная заработная плата в реальном секторе, по коллективному соглашению", "en": "Minimum wage in the real sector, by collective convention" },
+      "detail": { "ro": "Confederația Națională a Patronatului și Confederația Națională a Sindicatelor au stabilit, de la 1 ianuarie 2027, 7 600 de lei pe lună pentru unitățile din sectorul real, la un program complet de 169 de ore (44,97 lei pe oră). Se aplică salariaților al căror salariu tarifar sau de funcție este mai mic; pentru ceilalți majorarea nu este obligatorie. Salariul minim pe țară este 7 000 de lei (HG 704/2026).", "ru": "Национальная конфедерация патроната и Национальная конфедерация профсоюзов установили с 1 января 2027 года 7 600 леев в месяц для единиц реального сектора, при полной норме 169 часов (44,97 лея в час). Применяется к работникам, чья тарифная или должностная ставка ниже; для остальных повышение не обязательно. Минимальная заработная плата по стране составляет 7 000 леев (ПП 704/2026).", "en": "The National Confederation of Employers and the National Confederation of Trade Unions set, from 1 January 2027, 7,600 lei a month for units in the real sector, for a full programme of 169 hours (44.97 lei an hour). It applies to employees whose tariff or position salary is lower; for the others a raise is not mandatory. The national minimum wage is 7,000 lei (Government Decision 704/2026)." },
+      "after": "7600",
+      "unit": "MDL/month",
+      "state": "law",
+      "sourceIndex": 25,
+      "note": "No key: the rule sets carry the national minimum only (payroll.minimum_wage.monthly, 7,000). Whether the convention binds employers outside the signatory confederations is for the compliance owner."
+    },
+    {
+      "id": "ipc21-form-2027",
+      "effectiveFrom": "2027-01-01",
+      "recordedOn": "2026-12-24",
+      "topic": "form",
+      "title": { "ro": "IPC21: formular nou din 2027", "ru": "IPC21: новая форма с 2027 года", "en": "IPC21: a new form from 2027" },
+      "detail": { "ro": "Ordinul MF 173/2026 înlocuiește formularul IPC21 de la 1 ianuarie 2027. Coduri noi, 421 și 541, pentru dividendele din profiturile obținute începând cu 2027, plătite persoanelor fizice rezidente și nerezidente. Codul CPAS nu se mai completează pentru perioadele din 2027, nici în IRM19: persoana se identifică prin IDNP. Întreprinderile individuale și gospodăriile țărănești ai căror fondatori sunt asigurați pentru toate prestațiile sociale depun IPC21 lunar, chiar fără angajați; cele fără angajați, cu fondatori asigurați doar pentru pensie și ajutor de deces, rămân cu darea de seamă anuală, până la 15 ianuarie.", "ru": "Приказ МФ 173/2026 заменяет форму IPC21 с 1 января 2027 года. Новые коды, 421 и 541, для дивидендов из прибыли, полученной начиная с 2027 года, выплаченных физическим лицам, резидентам и нерезидентам. Код CPAS больше не заполняется за периоды 2027 года, в том числе в IRM19: лицо определяется по IDNP. Индивидуальные предприятия и крестьянские хозяйства, учредители которых застрахованы на все социальные пособия, подают IPC21 ежемесячно, даже без работников; те, что без работников и с учредителями, застрахованными только на пенсию и пособие на погребение, по-прежнему подают годовой отчёт до 15 января.", "en": "Ministry of Finance Order 173/2026 replaces the IPC21 form from 1 January 2027. New codes, 421 and 541, for dividends from profits earned from 2027, paid to resident and non-resident individuals. The CPAS code is no longer filled in for 2027 periods, on IRM19 either: the person is identified by IDNP. Sole traders and peasant farms whose founders are insured for every social benefit file IPC21 monthly, even without employees; those without employees whose founders are insured only for the pension and the death grant keep the annual return, by 15 January." },
+      "state": "law",
+      "sourceIndex": 27,
+      "note": "The order has no transitional rule for the December 2026 return, due 25 January 2027."
+    },
+    {
+      "id": "tgtpi27-return-2027",
+      "effectiveFrom": "2027-01-01",
+      "recordedOn": "2026-12-24",
+      "topic": "form",
+      "title": { "ro": "TGTPI27: darea de seamă lunară privind taxa pe colete", "ru": "TGTPI27: ежемесячный отчёт по сбору за посылки", "en": "TGTPI27: the monthly return on the parcel fee" },
+      "detail": { "ro": "Furnizorii de servicii poștale și de livrare care predau destinatarilor colete importate din vânzări la distanță declară taxa de 12 lei pe colet lunar, electronic, până în ultima zi a lunii următoare celei în care au predat coletele. Prima perioadă este ianuarie 2027. Coletele nepredate nu se includ.", "ru": "Поставщики почтовых услуг и услуг доставки, вручающие получателям импортированные посылки дистанционной торговли, декларируют сбор 12 леев за посылку ежемесячно, в электронном виде, до последнего дня месяца, следующего за месяцем вручения. Первый период: январь 2027 года. Невручённые посылки не включаются.", "en": "Postal and delivery providers that hand recipients imported parcels from distance sales declare the fee of 12 lei a parcel monthly, electronically, by the last day of the month after the one in which the parcels were handed over. The first period is January 2027. Parcels not handed over are left out." },
+      "state": "law",
+      "sourceIndex": 26
     },
     {
       "id": "vat-gas-cap-2027-04",

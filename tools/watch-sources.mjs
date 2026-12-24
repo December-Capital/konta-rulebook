@@ -25,7 +25,7 @@
  */
 
 import { createHash } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import process from "node:process";
@@ -78,6 +78,13 @@ for (const act of config.acts) {
   for (const amendment of act.followAmendments === false ? [] : act.known.amendments) {
     act.patterns.push(new RegExp(`\\b${amendment.order.replace("/", "\\/")}\\b`, "i"));
   }
+  // An act amending one the data cites changes the data, and its title may name nothing but
+  // numbers: OMF 173/2026 replaced the IPC21 form as "modificarea Ordinului ministrului finanțelor
+  // nr.126/2017 și a Ordinului ministrului finanțelor nr.94/2020". So every "nr. N/YYYY" in the
+  // sources of the folders listed in `followCited` is a pattern too, and cannot fall behind them.
+  for (const cited of await citedActs(act.followCited ?? [])) {
+    act.patterns.push(new RegExp(`\\bnr\\.?\\s*${cited.replace("/", "\\/")}\\b`, "i"));
+  }
   act.knownKeys = {
     amendments: act.known.amendments.map((a) => fold(a.key)),
     related: (act.known.related ?? []).map(fold),
@@ -117,6 +124,24 @@ async function readState() {
     if (error.code !== "ENOENT") throw error;
     return { gazetteLastId: null, reported: {}, failures: {}, sources: {} };
   }
+}
+
+/** Every act number ("94/2020") in the `sources` of the JSON files under these folders. */
+async function citedActs(folders) {
+  const numbers = new Set();
+  for (const folder of folders) {
+    const entries = await readdir(join(root, folder), { recursive: true, withFileTypes: true });
+    for (const entry of entries) {
+      if (!entry.isFile() || !entry.name.endsWith(".json")) continue;
+      const file = JSON.parse(await readFile(join(entry.parentPath, entry.name), "utf8"));
+      for (const source of file.sources ?? []) {
+        for (const match of (source.act ?? "").matchAll(/nr\.\s*(\d+)\/(\d{4})\b/g)) {
+          numbers.add(`${match[1]}/${match[2]}`);
+        }
+      }
+    }
+  }
+  return [...numbers].sort();
 }
 
 async function attempt(source, run) {
@@ -255,7 +280,8 @@ function readIssue(id, url, html) {
   for (const block of contents.split(/<\/(?:div|p|h\d)>|<br\s*\/?>/i)) {
     const line = textOf(block);
     if (!line) continue;
-    if (!/^\d+\.\s/.test(line)) {
+    // An act added to an issue after its numbering was set carries a letter: "1044a. Ordin ...".
+    if (!/^\d+[a-z]?\.\s/.test(line)) {
       heading = line;
       continue;
     }
