@@ -6,7 +6,7 @@
   "effectiveTo": "2027-12-31",
   "publishedOn": "2026-09-26",
   "status": "draft",
-  "notes": "DRAFT. It follows Law nr. 247 of 22 October 2026 on the 2027 fiscal and customs policy ('pentru modificarea unor acte normative (simplificarea legislației fiscale și vamale)', the Government's bill NU-599-MF-2026, registered in Parliament as bill nr. 326 of 8 September 2026), promulgated on 30 October 2026 and published in Monitorul Oficial nr. 543-544 of 31 October 2026, art. 588, in force on 1 January 2027 with the exceptions of its art. XVIII. Every value taken from it was read in the published text on 2026-12-01 (sources, the entry citing Monitorul Oficial nr. 543-544): the personal exemption 40,020, the major exemption 46,680 and the dependant's 11,040 (art. 33 and 35), the VAT rates of art. 96, peasant farms at 12% with art. 15 lit. c) repealed, 18% profit tax for section K in 2027 (Law 1164/1997 art. 24 alin. (38)), 8% on dividends from profits made from 2027 (art. 90^1 and 91), the undistributed-profit regime for 2027-2029 (art. 87 alin. (1^2), art. 84 alin. (6)), the 12-lei handling fee per imported parcel (art. 92^1), accelerated depreciation's excluded section L (art. 26^1 alin. (6^1)), CNAS 24% for all employees (Law 489/1999 annex 1, art. VII pct. 2), and the gas limit for the 8% rate from 1 April 2027, which is in md-2027.2. Each figure is the one Parliament adopted; the earlier sources still listed (the bill, the Government's opinion on the amendments, the committee's report, the text adopted on 22 October) are how it was reached. One value remains `provisional`, saying what replaces it: the CNAM premium (9%, the 2027 fund law passed only a first reading; not in Monitorul Oficial up to nr. 645-648 of 15 December 2026). The minimum wage is 7,000 from HG 704/2026 and the forecast average wage 18,800 from HG 705/2026 (both Monitorul Oficial nr. 645-648, 15 December 2026, read 2026-12-15); the VAT refund ceiling of HG 93/2013 pct. 47^3 is 100% since HG 699/2026 (11 December 2026, md-2026.3) and carries into the year. The founder's fixed CNAS and CNAM amounts for 2027 (founder.*) are not here: the 2027 social insurance budget law and fund law are not published (read up to Monitorul Oficial nr. 645-648, 2026-12-15). Law 247/2026 also rewords Law 289/2004 (art. XII: sick pay 'financed' rather than 'paid' from the budget, and its art. 7 now citing Law 489/1999 annex 1 pct. 1.1) and Codul fiscal art. 35^2 (its title and alin. (3) and (6)), without changing a figure this set holds. Ends 2027-12-31, as md-2026 ends with its year, so that a set for 2028 is asked for in time (the product's readiness check reads every key 60 days ahead). Every key the product reads is here but the four founder.* keys, which it treats as optional (checked on 2026-12-01 against konta's ProductRules, 131 keys). A value the law changes cites the law. A value it leaves alone is carried over from md-2026 explicitly, citing the act it stands on, with a note saying so and why. Not encoded from the law: the vice tax, the special VAT regime for distance sales (title III chapter 10, from 1 November 2026), the excise annexes. The June 2026 consultation draft differed; what it alone carried (3% for independent activity, closing new registrations of individual enterprises and peasant farms) was dropped from the bill and removed here on 2026-10-11. Do not file from it. Fixed assets (assets.*, tax.depreciation.*, ledger.assets.*) were added on 2026-10-22 for konta's fixed-assets branch, carried over from md-2026: the law amends neither Codul fiscal art. 28 nor art. 26^1 other than its alin. (6^1), and the regulation (HG 704/2019), the catalogue (HG 941/2020), the standard and the chart are not acts it touches. The keys for invoices and payments in a foreign currency (ledger.fx.initial_rate_date, ledger.fx.settlement_rate_date, ledger.fx.invoice_conversion, tax.vat.foreign_currency_rate_date, ledger.payments.currency_bank_account) were added on 2026-10-24 for konta's foreign-currency-documents branch, carried over from md-2026: the Fiscal Code in force from 01.01.2027 keeps art. 21 alin. (3), art. 97 (but for alin. (7), banks in liquidation) and art. 108 as they are today. The transit accounts (ledger.transit.accounts) were added on 2026-10-29 for konta's month-close branch, carried over from md-2026: the law does not touch the chart. The cash in transit and currency exchange accounts (ledger.cash.in_transit_account, ledger.fx.exchange_account, ledger.fx.exchange_gain_account, ledger.fx.exchange_loss_account) were added on 2026-10-30 for konta's bank-transit branch, carried over from md-2026. The capital accounts (ledger.capital.share_capital_account, ledger.capital.unpaid_account, ledger.capital.contribution_accounts) were added on 2026-10-30 for konta's associates-capital branch, carried over from md-2026.",
+  "notes": "DRAFT. It follows Law nr. 247 of 22 October 2026 on the 2027 fiscal and customs policy ('pentru modificarea unor acte normative (simplificarea legislației fiscale și vamale)', the Government's bill NU-599-MF-2026, registered in Parliament as bill nr. 326 of 8 September 2026), promulgated on 30 October 2026 and published in Monitorul Oficial nr. 543-544 of 31 October 2026, art. 588, in force on 1 January 2027 with the exceptions of its art. XVIII. Every value taken from it was read in the published text on 2026-12-01 (sources, the entry citing Monitorul Oficial nr. 543-544): the personal exemption 40,020, the major exemption 46,680 and the dependant's 11,040 (art. 33 and 35), the VAT rates of art. 96, peasant farms at 12% with art. 15 lit. c) repealed, 18% profit tax for section K in 2027 (Law 1164/1997 art. 24 alin. (38)), 8% on dividends from profits made from 2027 (art. 90^1 and 91), the undistributed-profit regime for 2027-2029 (art. 87 alin. (1^2), art. 84 alin. (6)), the 12-lei handling fee per imported parcel (art. 92^1), accelerated depreciation's excluded section L (art. 26^1 alin. (6^1)), CNAS 24% for all employees (Law 489/1999 annex 1, art. VII pct. 2), and the gas limit for the 8% rate from 1 April 2027, which is in md-2027.2. Each figure is the one Parliament adopted; the earlier sources still listed (the bill, the Government's opinion on the amendments, the committee's report, the text adopted on 22 October) are how it was reached. No value is provisional any longer: the CNAM premium is 9.0% by the 2027 fund law (Law 308/2026 art. 4 alin. (1), Monitorul Oficial nr. 675-678 of 28 December 2026, read 2027-01-01). The minimum wage is 7,000 from HG 704/2026 and the forecast average wage 18,800 from HG 705/2026 (both Monitorul Oficial nr. 645-648, 15 December 2026, read 2026-12-15); the VAT refund ceiling of HG 93/2013 pct. 47^3 is 100% since HG 699/2026 (11 December 2026, md-2026.3) and carries into the year. The founder's fixed amounts for 2027 (founder.*) are from the same issue, read 2027-01-01: CNAS 25,395 lei, or 34,372 lei for the contribution that gives the right to every benefit (Law 309/2026 art. 3 alin. (1) and (2)); CNAM 12,636 lei, or 3,160 lei within the term (Law 308/2026 art. 4 alin. (2) and (3)). Law 328/2026 (Monitorul Oficial nr. 695-697 of 30 December 2026, read 2027-01-01) amended Law 247/2026 before it took effect (its art. XI) and the Fiscal Code itself (art. I), from 1 January 2027: wording and references to CAEM Rev. 2.1, and no figure this set holds; the notes of tax.profit.section_k_rate, tax.dividend.rate, tax.profit.undistributed_deferral_until, tax.vat.higher_reduced_rate and tax.postal_parcel.handling_fee say what it changed for each. Law 247/2026 also rewords Law 289/2004 (art. XII: sick pay 'financed' rather than 'paid' from the budget, and its art. 7 now citing Law 489/1999 annex 1 pct. 1.1) and Codul fiscal art. 35^2 (its title and alin. (3) and (6)), without changing a figure this set holds. Ends 2027-12-31, as md-2026 ends with its year, so that a set for 2028 is asked for in time (the product's readiness check reads every key 60 days ahead). Every key the product reads is here, the four founder.* keys it treats as optional since 2027-01-01 (checked on 2026-12-01 against konta's ProductRules, 131 keys); founder.cnas.fixed_annual_all_benefits is new and not read by the product. A value the law changes cites the law. A value it leaves alone is carried over from md-2026 explicitly, citing the act it stands on, with a note saying so and why. Not encoded from the law: the reverse charge on cereals and oilseeds between VAT payers (Codul fiscal art. 101^9, art. III pct. 39, from 1 January 2027; recorded in calendar/md-changes.json), the vice tax, the special VAT regime for distance sales (title III chapter 10, from 1 November 2026), the excise annexes. The June 2026 consultation draft differed; what it alone carried (3% for independent activity, closing new registrations of individual enterprises and peasant farms) was dropped from the bill and removed here on 2026-10-11. Do not file from it. Fixed assets (assets.*, tax.depreciation.*, ledger.assets.*) were added on 2026-10-22 for konta's fixed-assets branch, carried over from md-2026: the law amends neither Codul fiscal art. 28 nor art. 26^1 other than its alin. (6^1), and the regulation (HG 704/2019), the catalogue (HG 941/2020), the standard and the chart are not acts it touches. The keys for invoices and payments in a foreign currency (ledger.fx.initial_rate_date, ledger.fx.settlement_rate_date, ledger.fx.invoice_conversion, tax.vat.foreign_currency_rate_date, ledger.payments.currency_bank_account) were added on 2026-10-24 for konta's foreign-currency-documents branch, carried over from md-2026: the Fiscal Code in force from 01.01.2027 keeps art. 21 alin. (3), art. 97 (but for alin. (7), banks in liquidation) and art. 108 as they are today. The transit accounts (ledger.transit.accounts) were added on 2026-10-29 for konta's month-close branch, carried over from md-2026: the law does not touch the chart. The cash in transit and currency exchange accounts (ledger.cash.in_transit_account, ledger.fx.exchange_account, ledger.fx.exchange_gain_account, ledger.fx.exchange_loss_account) were added on 2026-10-30 for konta's bank-transit branch, carried over from md-2026. The capital accounts (ledger.capital.share_capital_account, ledger.capital.unpaid_account, ledger.capital.contribution_accounts) were added on 2026-10-30 for konta's associates-capital branch, carried over from md-2026.",
   "sources": [
     {
       "act": "Proiectul legii pentru modificarea unor acte normative (politica fiscală și vamală pentru 2027), NU-599-MF-2026, aprobat de Guvern la 8.09.2026",
@@ -343,6 +343,33 @@
       "publication": "Monitorul Oficial nr. 96-99, art. 60, 26.02.2026",
       "url": "https://monitorul.gov.md/ro/monitor/3234",
       "verified": false
+    },
+    {
+      "act": "Legea fondurilor asigurării obligatorii de asistență medicală pentru anul 2027 nr. 308 din 18.12.2026",
+      "article": "art. 4 alin. (1): „Prima de asigurare obligatorie de asistență medicală în formă de contribuție procentuală la salariu și la alte recompense, calculată pentru categoriile de plătitori prevăzute în anexa nr. 1 la Legea nr. 1593/2002 [...], se stabilește în mărime de 9,0 %”; alin. (2): prima în sumă fixă, 12 636 de lei; alin. (3): 3 160 de lei pentru persoanele de la pct. 1, 3 și 4 din anexa nr. 2 la Legea nr. 1593/2002, cu excepția nomazilor digitali, care achită prima în termenul stabilit la art. 22 alin. (1), dacă nu fac parte concomitent din categoriile de la pct. 2 și 2^1; art. 12: în vigoare la 1 ianuarie 2027; read 2027-01-01 in the issue's part I, pages 89-90",
+      "publication": "Monitorul Oficial nr. 675-678, art. 733, 28.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3408",
+      "verified": false
+    },
+    {
+      "act": "Legea bugetului asigurărilor sociale de stat pentru anul 2027 nr. 309 din 18.12.2026",
+      "article": "art. 3 alin. (1): taxa fixă anuală pentru plătitorii de la pct. 1.6 lit. a) și pct. 1.7 lit. a) din anexa nr. 1 la Legea nr. 489/1999, 25 395 de lei; alin. (2): pentru plătitorii de la pct. 1.6 lit. b), pct. 1.6^1 și pct. 1.7 lit. b), 34 372 de lei; art. 4: majorarea de întârziere, 0,1 % pe zi; art. 17: în vigoare la 1 ianuarie 2027; read 2027-01-01 in the issue's part I, pages 92-93",
+      "publication": "Monitorul Oficial nr. 675-678, art. 735, 28.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3408",
+      "verified": false
+    },
+    {
+      "act": "Legea nr. 1593/2002 cu privire la mărimea, modul și termenele de achitare a primelor de asigurare obligatorie de asistență medicală",
+      "article": "art. 22 alin. (1), as CNAM states it: „Termenul limită legal de achitare a primei în sumă fixă în mod individual este 31 martie”; the act itself not read (legis.md refuses automated requests); carried over from md-2026",
+      "url": "https://cnam.md/statut-aoam/",
+      "verified": false
+    },
+    {
+      "act": "Legea nr. 328 din 29.12.2026 cu privire la modificarea unor acte normative (actualizarea cadrului normativ în domeniul fiscal, vamal, al achizițiilor publice și al actelor conexe)",
+      "article": "art. XI (Legea nr. 247/2026): pct. 1, la art. III pct. 12 (Codul fiscal art. 35^2 alin. (6)), pct. 20 (art. 74 alin. (1^1)), pct. 23 (art. 84 alin. (6): nu se aplică agenților economici de la art. 87 alin. (1^1) și (1^2) pentru perioadele fiscale 2023-2029), pct. 24 (art. 87 alin. (1^2) lit. b)), pct. 27 (art. 90^1 alin. (3^1) și (3^4)), pct. 29 (art. 92^1 alin. (2)-(5)), pct. 33 (art. 96 alin. (2) pct. 1) lit. a) și b), pct. 2) lit. d)) și pct. 51 (art. 124 alin. (19^1)); pct. 2, la art. IV („secțiunea K a Clasificatorului activităților din economia Moldovei” devine „secțiunea L a Clasificatorului activităților din economia Moldovei, revizia 2.1 (CAEM Rev. 2.1),”); pct. 3 (art. XVII). Art. I modifică direct Codul fiscal (art. 14, 20, 24, 54^1, anexa la capitolul 10^4, art. 74, 81, 101, 103, 113, 124, 126^1, 260, 297 și 372). Art. XII alin. (1): în vigoare la 1 ianuarie 2027, cu excepția art. IV (1 iunie 2027) și a art. VI-X (la publicare); read 2027-01-01 in the issue's part I, pages 9-12",
+      "publication": "Monitorul Oficial nr. 695-697, art. 766, 30.12.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3413",
+      "verified": false
     }
   ],
   "values": {
@@ -351,7 +378,7 @@
       "unit": "ratio",
       "sourceIndex": 1,
       "confidence": "unverified",
-      "note": "Art. 15 lit. b) untouched by Law 247/2026. Its art. IV sets 18% for 2027 for legal entities in section K (financial and insurance activities), by derogation in Law 1164/1997 art. 24 alin. (38): tax.profit.section_k_rate."
+      "note": "Art. 15 lit. b) untouched by Law 247/2026. Its art. IV sets 18% for 2027 for legal entities with financial and insurance activities (section L of CAEM Rev. 2.1, as Law 328/2026 words it), by derogation in Law 1164/1997 art. 24 alin. (38): tax.profit.section_k_rate."
     },
     "tax.profit.ivao_rate": {
       "number": "0.04",
@@ -372,14 +399,14 @@
       "unit": "ratio",
       "sourceIndex": 44,
       "confidence": "unverified",
-      "note": "Law 1164/1997 art. 24 alin. (38), added by Law 247/2026 art. IV: 'Prin derogare de la prevederile art. 15 lit. b) din Codul fiscal nr. 1163/1997, pentru perioada fiscală 2027, persoanele juridice care desfășoară activități financiare și de asigurări prevăzute în secțiunea K a Clasificatorului activităților din economia Moldovei aplică impozitul pe venit în mărime de 18 % din venitul impozabil.' For the fiscal period 2027 only; tax.profit.standard_rate otherwise. The same law (art. III pct. 9 and 24) calls financial and insurance activities section L of CAEM Rev. 2.1 elsewhere, as Rev. 2.1 numbers them, while art. IV says section K without naming the revision: which section a company's code falls in is for the compliance owner. Not read by the product: it computes no profit tax."
+      "note": "Law 1164/1997 art. 24 alin. (38), added by Law 247/2026 art. IV: 'Prin derogare de la prevederile art. 15 lit. b) din Codul fiscal nr. 1163/1997, pentru perioada fiscală 2027, persoanele juridice care desfășoară activități financiare și de asigurări prevăzute în secțiunea L a Clasificatorului activităților din economia Moldovei, revizia 2.1 (CAEM Rev. 2.1), aplică impozitul pe venit în mărime de 18 % din venitul impozabil.' For the fiscal period 2027 only; tax.profit.standard_rate otherwise. As published, art. IV said 'secțiunea K a Clasificatorului activităților din economia Moldovei' without naming the revision, while the same law called these activities section L of Rev. 2.1 elsewhere; Law 328/2026 art. XI pct. 2 (source 53) replaced those words before the article took effect, so the question left to the compliance owner is settled by the law: section L of Rev. 2.1. The key keeps its name. Not read by the product: it computes no profit tax."
     },
     "tax.dividend.rate": {
       "number": "0.08",
       "unit": "ratio",
       "sourceIndex": 44,
       "confidence": "unverified",
-      "note": "Codul fiscal art. 90^1 alin. (3^1) lit. b) as Law 247/2026 art. III pct. 27 rewrites it (and art. 91 alin. (1) lit. c) for non-residents, pct. 28): 8% on dividends distributed from profits generated from the fiscal period 2027 onwards; lit. a) keeps 6% for dividends from earlier profits. A profit-vintage rule, not a payment-date rule: the engine must resolve the rate from the year the profit arose. The Government's bill said the same."
+      "note": "Codul fiscal art. 90^1 alin. (3^1) lit. b) as Law 247/2026 art. III pct. 27 rewrites it (and art. 91 alin. (1) lit. c) for non-residents, pct. 28): 8% on dividends distributed from profits generated from the fiscal period 2027 onwards; lit. a) keeps 6% for dividends from earlier profits. A profit-vintage rule, not a payment-date rule: the engine must resolve the rate from the year the profit arose. The Government's bill said the same. Law 328/2026 art. XI pct. 1 (source 53) adds, after lit. c), that lit. a)-c) apply to dividends paid in advance during the fiscal period too, and excepts from lit. e) the payments made to individual entrepreneurs and peasant farms; the rates stand."
     },
     "tax.gospodarie_tarneasca.rate": {
       "number": "0.12",
@@ -422,7 +449,7 @@
       "unit": "date",
       "sourceIndex": 44,
       "confidence": "unverified",
-      "note": "A deferral, not a zero rate. Codul fiscal art. 87 alin. (1^2) (Law 247/2026 art. III pct. 24): tax on profit earned in the fiscal periods 2027-2029 inclusive is paid by the 25th of the month after the month dividends are paid or losses covered, in the proportion the dividends bear to the profit before tax; the option is taken in the income tax return. Art. 84 alin. (6) changes 2023-2026 to 2023-2029 (pct. 23)."
+      "note": "A deferral, not a zero rate. Codul fiscal art. 87 alin. (1^2) (Law 247/2026 art. III pct. 24): tax on profit earned in the fiscal periods 2027-2029 inclusive is paid by the 25th of the month after the month dividends are paid or losses covered, in the proportion the dividends bear to the profit before tax; the option is taken in the income tax return. Art. 84 alin. (6) changes 2023-2026 to 2023-2029 (pct. 23); Law 328/2026 art. XI pct. 1 (source 53) restates it, 'Prevederile prezentului articol nu se aplică agenților economici menționați la art. 87 alin. (1^1) și (1^2) pentru perioadele fiscale 2023-2029', and rewords alin. (1^2) lit. b): the denominator is the total profit before tax shown in the financial statements of the fiscal period from which dividends are paid or earlier years' losses are covered."
     },
     "tax.vat.registration_threshold": {
       "number": "1700000",
@@ -444,7 +471,7 @@
       "unit": "ratio",
       "sourceIndex": 44,
       "confidence": "unverified",
-      "note": "Art. 96 alin. (2) pct. 1) as Law 247/2026 (art. III pct. 33) rewrites it, the higher of two reduced rates: (a) food, prepared or not, with services allowing its immediate consumption, in activities under section I of CAEM (HoReCa); (b) accommodation in a hotel, motel, guest house, camping, holiday village or camp, under section I of CAEM; (c) livestock, crop and horticultural produce in natural form at the tariff positions listed; (d) fresh fruit at 080840000 and 081030; (e) milk and dairy products at 0402 and 0403 produced and delivered in Moldova; (f) wheat, maize, sunflower and the other cereals and oilseeds at 1001-1005, 1007, 1201, 1205 and 120600, only from 1 January 2028 (art. XVIII alin. (1) lit. f)); until then they are at tax.vat.reduced_rate (pct. 2) lit. g)). (a) and (b) are 8% until 2027: Law 212/2023 art. II pct. 22 replaced 12% by 8% at art. 96 lit. b), dashes eight and nine, from 10 August 2023 (Monitorul Oficial nr. 297-301, art. 514). Which goods and services a line is, the person entering it decides; the product offers the rate, it does not classify."
+      "note": "Art. 96 alin. (2) pct. 1) as Law 247/2026 (art. III pct. 33) rewrites it, the higher of two reduced rates: (a) food and drink, alcoholic production excepted, prepared or not, with services allowing immediate consumption, in activities under section I of CAEM Rev. 2.1 (HoReCa); (b) accommodation in a hotel, motel, guest house, camping, holiday village or camp, under section I of CAEM Rev. 2.1; (a) and (b) in the words of Law 328/2026 art. XI pct. 1 (source 53), which added the drinks and named the revision before the article took effect; (c) livestock, crop and horticultural produce in natural form at the tariff positions listed; (d) fresh fruit at 080840000 and 081030; (e) milk and dairy products at 0402 and 0403 produced and delivered in Moldova; (f) wheat, maize, sunflower and the other cereals and oilseeds at 1001-1005, 1007, 1201, 1205 and 120600, only from 1 January 2028 (art. XVIII alin. (1) lit. f)); until then they are at tax.vat.reduced_rate (pct. 2) lit. g)). (a) and (b) are 8% until 2027: Law 212/2023 art. II pct. 22 replaced 12% by 8% at art. 96 lit. b), dashes eight and nine, from 10 August 2023 (Monitorul Oficial nr. 297-301, art. 514). Which goods and services a line is, the person entering it decides; the product offers the rate, it does not classify."
     },
     "tax.vat.reduced_rate": {
       "number": "0.08",
@@ -627,16 +654,16 @@
       "unit": "ratio",
       "sourceIndex": 44,
       "confidence": "unverified",
-      "note": "Law 489/1999 annex 1 position 1.1, column two, as Law 247/2026 art. VII pct. 2 rewrites it from 1 January 2027 (art. XVIII alin. (1)): „24% la suma salariilor și recompenselor calculate lunar pentru toți angajații”, ending the 29% for budget and public-authority employers; for the employers the product serves the rate is 24% in 2026 and 2027 alike. The 2027 state social insurance budget law, which could set derogations for some categories, passed only its first reading (26 November 2026, as reported) and is not in Monitorul Oficial up to nr. 610-613: read it when published.",
+      "note": "Law 489/1999 annex 1 position 1.1, column two, as Law 247/2026 art. VII pct. 2 rewrites it from 1 January 2027 (art. XVIII alin. (1)): „24% la suma salariilor și recompenselor calculate lunar pentru toți angajații”, ending the 29% for budget and public-authority employers; for the employers the product serves the rate is 24% in 2026 and 2027 alike. The 2027 state social insurance budget law (Law 309/2026, Monitorul Oficial nr. 675-678 of 28 December 2026, read 2027-01-01) sets the fixed annual contributions (art. 3) and the late-payment rate (art. 4) and no derogation from this rate.",
       "citationChanged": "Law 247/2026 art. VII pct. 2 restates Law 489/1999 annex 1 position 1.1 from 1 January 2027: 24% for all employees, where md-2026 cites the wording of Law 60/2020 (24% for private-sector employers)."
     },
     "payroll.cnam.employee_rate": {
       "number": "0.09",
       "unit": "ratio",
-      "sourceIndex": 10,
+      "sourceIndex": 50,
       "confidence": "unverified",
-      "provisional": "The law on the compulsory health insurance funds for 2027 (Legea fondurilor asigurării obligatorii de asistență medicală pe anul 2027), once published: its art. 4 alin. (1).",
-      "note": "Carried over unchanged from md-2026 PROVISIONALLY: the premium is set each year by the fund law, 9.0% for 2026 by Law 321/2025 art. 4 alin. (1). The 2027 fund law passed only its first reading in Parliament (26-27 November 2026, as reported), and is not in Monitorul Oficial up to nr. 610-613 (read 2026-12-01). Law 247/2026 art. X only drops a reference to art. 89 from Law 1593/2002 art. 3. Replace when the 2027 law is published."
+      "note": "Law 308/2026 art. 4 alin. (1): 9.0% for 2027, the same as for 2026 (Law 321/2025 art. 4 alin. (1)). Carried over provisionally until 2027-01-01, when the 2027 fund law was read as published in Monitorul Oficial nr. 675-678 of 28 December 2026 (art. 733). Law 247/2026 art. X only drops a reference to art. 89 from Law 1593/2002 art. 3.",
+      "citationChanged": "The premium is set a year at a time by the fund law: Law 308/2026 art. 4 alin. (1) for 2027, where md-2026 cites Law 321/2025 for 2026."
     },
     "payroll.minimum_wage.monthly": {
       "number": "7000",
@@ -1056,7 +1083,7 @@
       "unit": "MDL",
       "sourceIndex": 44,
       "confidence": "unverified",
-      "note": "Codul fiscal art. 92^1 alin. (1), in the new title II^1 added by Law 247/2026 art. III pct. 29: 'Pentru fiecare trimitere poștală care face obiectul vânzării la distanță de mărfuri importate [...] se aplică o taxă de gestionare în cuantum de 12 lei.' Per parcel, paid by the recipient (alin. (2)), collected by the delivery or postal provider as a condition of handing the parcel over (alin. (3)-(4)) and paid over by the last day of the next month (alin. (5)). In force from 1 January 2027: pct. 29 is not among art. XVIII alin. (1)'s exceptions. The special VAT regime for distance sales of imported goods it refers to (title III chapter 10, pct. 45) starts on 1 November 2026 (art. XVIII alin. (1) lit. d)), and Parliament's press release of 22 October 2026 puts the 12 lei from 1 November too; the law as published says 1 January 2027 (art. XVIII alin. (1) lit. d) names only pct. 45 and art. XV pct. 14 for 1 November 2026), read 2026-12-01. Not read by the product: a company in Konta pays it only as a postal provider, which it does not handle."
+      "note": "Codul fiscal art. 92^1 alin. (1), in the new title II^1 added by Law 247/2026 art. III pct. 29: 'Pentru fiecare trimitere poștală care face obiectul vânzării la distanță de mărfuri importate [...] se aplică o taxă de gestionare în cuantum de 12 lei.' Per parcel, paid by the recipient or, in advance, by the sender, as they choose (alin. (2)), once for each parcel (alin. (4)); collected by the delivery or postal provider, as a condition of handing the parcel over when the sender has not paid (alin. (3)-(4)), and declared and paid over by the last day of the next month (alin. (5)): alin. (2)-(5) as Law 328/2026 art. XI pct. 1 (source 53) restated them before they took effect. In force from 1 January 2027: pct. 29 is not among art. XVIII alin. (1)'s exceptions. The special VAT regime for distance sales of imported goods it refers to (title III chapter 10, pct. 45) starts on 1 November 2026 (art. XVIII alin. (1) lit. d)), and Parliament's press release of 22 October 2026 puts the 12 lei from 1 November too; the law as published says 1 January 2027 (art. XVIII alin. (1) lit. d) names only pct. 45 and art. XV pct. 14 for 1 November 2026), read 2026-12-01. Not read by the product: a company in Konta pays it only as a postal provider, which it does not handle."
     },
     "ledger.fx.initial_rate_date": {
       "text": "document_date",
@@ -1392,7 +1419,7 @@
       "unit": "ratio",
       "sourceIndex": 44,
       "confidence": "unverified",
-      "note": "Law 247/2026 art. III pct. 4: peasant farms join art. 15 lit. a) at 12% and lit. c) (7%) is repealed, from 1 January 2027. Data only. The founder fixed CNAS and CNAM amounts for 2027 are not here: the 2027 BASS and FAOAM laws passed only their first reading (26-27 November 2026) and are not in Monitorul Oficial up to nr. 610-613 (2026-12-01)."
+      "note": "Law 247/2026 art. III pct. 4: peasant farms join art. 15 lit. a) at 12% and lit. c) (7%) is repealed, from 1 January 2027. Data only. The founder's fixed CNAS and CNAM amounts for 2027 are the founder.* keys."
     },
     "tax.vat.refund_ceiling_efactura_or_mev": {
       "number": "1.00",
@@ -1400,6 +1427,42 @@
       "sourceIndex": 47,
       "confidence": "unverified",
       "note": "Not in the Fiscal Code: the Regulation approved by HG 93/2013, pct. 47^3 subpct. 1), caps the refund under art. 101^6 at a share of the VAT that buyers paid, documented through SIA e-Factura and through cash registers connected to MEV. HG 699/2026 pct. 2.4 raised it from 70% to 100%, in force on publication, 11 December 2026 (md-2026.3); the Regulation has no term, so the figure carries into 2027. The product does not read this key."
+    },
+    "founder.cnas.fixed_annual": {
+      "number": "25395",
+      "unit": "MDL/year",
+      "sourceIndex": 51,
+      "confidence": "unverified",
+      "note": "Legea BASS 2027 art. 3 alin. (1): 'taxa fixă anuală … pentru plătitorii specificați la pct. 1.6 lit. a) și pct. 1.7 lit. a) din anexa nr. 1 la Legea nr. 489/1999 … se stabilește în mărime de 25 395 de lei.' Since Law 179/2026 (from 1 January 2027) pct. 1.6 has two fixed contributions: lit. a), this one, for the old-age pension and the death grant, which a founder of an individual enterprise or a peasant farm owes unless the other is chosen; lit. b) is founder.cnas.fixed_annual_all_benefits. Up from 22,878 lei for 2026, when there was one amount. Paid at least 1/12 a month, 2,116.25 lei, by the 25th of the next month (the calendar's cnas_fixed_monthly); not owed by pensioners, persons with disabilities or founders employed under an individual labour contract (SFS), as md-2026 says. The product reads this key and shows it as the founder's amount for the year."
+    },
+    "founder.cnas.fixed_annual_all_benefits": {
+      "number": "34372",
+      "unit": "MDL/year",
+      "sourceIndex": 51,
+      "confidence": "unverified",
+      "note": "Legea BASS 2027 art. 3 alin. (2): 34 372 de lei for the payers of pct. 1.6 lit. b), pct. 1.6^1 and pct. 1.7 lit. b) of annex 1 to Law 489/1999: the fixed contribution that gives the right to every social insurance benefit, chosen for the whole year on form TFMCAS27 by 25 January (Law 489/1999 art. 5^1, added by Law 179/2026; the calendar's tfmcas27), or within 20 days of registration when starting during the year. New in 2027. A twelfth is 2,864.33(3) lei, so at least 2,864.34 lei a month. Data only: the product does not read it, so a founder who chose it is shown the smaller amount on Termene until the product offers the choice."
+    },
+    "founder.cnam.fixed_premium": {
+      "number": "12636",
+      "unit": "MDL/year",
+      "sourceIndex": 50,
+      "confidence": "unverified",
+      "note": "Legea FAOAM 2027 art. 4 alin. (2): the compulsory health insurance premium in a fixed sum, 12 636 lei, unchanged from 2026; what a founder of an individual enterprise who pays after the term owes (CNAM). A founder insured as an employee does not owe it (SFS BGPF 36.1.1.3).",
+      "citationChanged": "The fixed premium is set a year at a time by the fund law: Law 308/2026 art. 4 alin. (2) for 2027, where md-2026 cites Law 321/2025 for 2026."
+    },
+    "founder.cnam.fixed_premium_on_time": {
+      "number": "3160",
+      "unit": "MDL/year",
+      "sourceIndex": 50,
+      "confidence": "unverified",
+      "note": "Legea FAOAM 2027 art. 4 alin. (3): persons at pct. 1, 3 and 4 of annex 2 to Law 1593/2002, digital nomads excepted, who pay within the term of art. 22 alin. (1) pay 3 160 lei, if they are not at the same time payers of pct. 2 and 2^1; up from 2 527 lei for 2026. CNAM names founders of individual enterprises among them, paid with the founder's IDNP (md-2026). The question md-2026 leaves to the compliance owner stands: whether the reduction applies to a founder registered after the term."
+    },
+    "founder.cnam.on_time_until": {
+      "text": "--03-31",
+      "unit": "date",
+      "sourceIndex": 52,
+      "confidence": "unverified",
+      "note": "Carried over unchanged from md-2026: Law 1593/2002 art. 22 alin. (1), as CNAM states it: the fixed premium is paid individually by 31 March of the year; the calendar's cnam_fixed_premium. Law 308/2026 art. 4 alin. (3) refers to that term and does not restate it."
     }
   }
 }
