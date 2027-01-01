@@ -65,9 +65,10 @@ din acest registru, așa că o cotă schimbată aici face exemplele să cadă p�
 
 - Dacă e-Factura va deveni obligatorie pentru toate firmele, și de când.
 - Dacă plafonul de rambursare a TVA crește la 70% pentru firmele care folosesc e-Factura.
-- Prima CNAM, salariul minim și contribuțiile fixe ale fondatorului unei întreprinderi individuale
-  pentru 2027: legile bugetelor pe 2027 și hotărârea Guvernului nu sunt publicate încă. Celelalte
-  cifre pentru 2027 vin din Legea nr. 247/2026, publicată în Monitorul Oficial la 31 octombrie 2026.
+- Dacă salariul minim de 7.600 lei din sectorul real, stabilit prin convenție colectivă de la
+  1 ianuarie 2027, este obligatoriu pentru orice angajator privat. Cifrele pentru 2027 vin din Legea
+  nr. 247/2026, din legile bugetelor pe 2027 (nr. 308/2026 și nr. 309/2026) și din hotărârile
+  Guvernului, toate publicate în Monitorul Oficial.
 
 ## Pentru cine vrea să contribuie
 

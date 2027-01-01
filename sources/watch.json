@@ -406,6 +406,56 @@
             "act": "Ordinul MF 173/2026",
             "key": "nr. 173, 21 decembrie 2026",
             "note": "Replaces the IPC21 form from 1 January 2027 (Order 94/2020) and amends IRM19 and the founders' annual return (Order 126/2017): codes 421 and 541 for dividends from 2027 profits, no CPAS code for 2027 periods, founders insured for every benefit on a monthly IPC21 even without employees. Recorded in calendar/md-changes.json (ipc21-form-2027) and in the wording of ipc21 and cas18an in calendar/md-deadlines.json. Not reported when published on 24 December 2026: its title names only the orders it amends. Read 2026-12-24 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3406, Part III, art. 1056)."
+          },
+          {
+            "act": "Legea 308/2026",
+            "key": "nr. 308, 18 decembrie 2026",
+            "note": "The 2027 health insurance funds law: the percentage premium 9.0% (art. 4 alin. (1)), so payroll.cnam.employee_rate in md-2027 is no longer provisional; the fixed premium 12,636 lei and 3,160 lei within the term (alin. (2) and (3)), the founder.cnam.* keys of md-2027. Recorded in calendar/md-changes.json (cnam-fixed-on-time-2027) and in the wording of cnam_fixed_premium in calendar/md-deadlines.json. Read 2027-01-01 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3408, Part I, art. 733)."
+          },
+          {
+            "act": "Legea 309/2026",
+            "key": "nr. 309, 18 decembrie 2026",
+            "note": "The 2027 state social insurance budget law: the fixed annual contribution 25,395 lei (art. 3 alin. (1)) and, for every benefit, 34,372 lei (alin. (2)), the founder.cnas.* keys of md-2027; no derogation from the 24% rate. Recorded in calendar/md-changes.json (cnas-fixed-2027, cnas-fixed-all-benefits-2027) and in the wording of cnas_fixed_monthly in calendar/md-deadlines.json. Read 2027-01-01 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3408, Part I, art. 735)."
+          },
+          {
+            "act": "Hotărârea Consiliului Concurenței 15/2026",
+            "key": "nr. 15, 13 octombrie 2026",
+            "note": "A regulation on applying the Competition Law to collective agreements of self-employed persons without employees. Not a fiscal or payroll rule; nothing here changes. Judged from its title and first page, 2027-01-01 (monitorul.gov.md/ro/monitor/3409, Part III, art. 1075)."
+          },
+          {
+            "act": "Hotărârea Guvernului 752/2026",
+            "key": "nr. 752, 28 decembrie 2026",
+            "note": "Amends HG 837/2016, the pay of employees of public medical institutions in the health insurance system. Public sector pay; nothing here changes. Judged from its title and first page, 2027-01-01 (monitorul.gov.md/ro/monitor/3411, Part II, art. 766)."
+          },
+          {
+            "act": "Legea 328/2026",
+            "key": "nr. 328, 29 decembrie 2026",
+            "note": "Amends the Fiscal Code (art. I) and Law 247/2026 before it took effect (art. XI), from 1 January 2027: drinks other than alcoholic production under the 12% rate of art. 96 alin. (2) pct. 1) lit. a), section L of CAEM Rev. 2.1 for the 18% profit tax of 2027, the parcel fee payable in advance by the sender (art. 92^1 alin. (2)-(5)), art. 84 alin. (6), art. 87 alin. (1^2) lit. b), art. 90^1 alin. (3^1), references to CAEM Rev. 2.1. No rate, ceiling or deadline changes. Recorded in the notes of md-2027 and in calendar/md-changes.json (fiscal-corrections-2027 and the wording of vat-horeca-2027, profit-tax-section-k-2027, postal-parcel-fee-2027). Read 2027-01-01 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3413, Part I, art. 766)."
+          },
+          {
+            "act": "Ordinul MF 189/2026",
+            "key": "nr. 189, 30 decembrie 2026",
+            "note": "Amends the tax invoice instruction (Order 118/2017) from 1 January 2027: the „Taxare inversă” note for Fiscal Code art. 101^9 too (cereals and oilseeds between VAT payers, Law 247/2026 art. III pct. 39) and a section V on the self-invoice for the handling tariff of the packaging deposit system. Recorded in calendar/md-changes.json (invoice-instruction-2027, reverse-charge-cereals-2027); forms/md-factura-fiscala-2026.json was not changed and wants a reading against it. Read 2027-01-01 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3414, Part III, art. 1096)."
+          },
+          {
+            "act": "Ordinul SFS 666/2026",
+            "key": "nr. 666, 29 decembrie 2026",
+            "note": "Amends the regulation on recording and sealing cash registers (SFS Order 632/2020): the record is kept through SIA MEV, and a taxpayer whose cash registers are connected to MEV keeps no register for each. Cash registers are not the product. Read 2027-01-01 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3414, Part III, art. 1101)."
+          },
+          {
+            "act": "Ordinul MF 186/2026",
+            "key": "nr. 186, 28 decembrie 2026",
+            "note": "Approves form TV27, the return on the vice tax on taking part in gambling (Fiscal Code art. 92^2), filed by gambling organisers. A trade of its own, among the deliberate exclusions; md-2027 does not encode the vice tax. Judged from the order and the first points of its instruction, 2027-01-01 (monitorul.gov.md/ro/monitor/3416, Part III, art. 1102)."
+          },
+          {
+            "act": "Ordinul MIDR 282/2026",
+            "key": "nr. 282, 30 decembrie 2026",
+            "note": "Amends the programme of reliefs on airport service charges (Order 184/2023). Not a tax; nothing here changes. Judged from its title, 2027-01-01 (monitorul.gov.md/ro/monitor/3416, Part III, art. 1102a)."
+          },
+          {
+            "act": "Ordinul SFS 659/2026",
+            "key": "nr. 659, 28 decembrie 2026",
+            "note": "Amends the regulation on the non-financial recognition of honest taxpayers (SFS Order 09/2024). Nothing here changes. Judged from its title, 2027-01-01 (monitorul.gov.md/ro/monitor/3416, Part III, art. 1107)."
           }
         ],
         "related": []
