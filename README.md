@@ -47,6 +47,15 @@ formularul publicat de SFS: fiecare boxă cu numărul și denumirea ei, cu formu
 înregistrate. Este un proiect: nu a fost încă verificată de un contabil autorizat și nici comparată
 cu o declarație depusă.
 
+## Taxarea inversă
+
+În `vat/md-reverse-charge.json` sunt livrările din țară la care TVA o calculează cumpărătorul, iar
+vânzătorul scrie pe factură „Taxare inversă”, fără suma TVA: energia electrică și gazele naturale
+livrate unui comerciant (art. 101⁷ din Codul fiscal, de la 1 ianuarie 2026) și cerealele și
+semințele oleaginoase de la pozițiile tarifare 1001-1005, 1007, 1201, 1205 și 120600 (art. 101⁹, de
+la 1 ianuarie 2027). Modul de completare a Declarației privind TVA spune în ce boxe trece
+cumpărătorul energia (7, 8, 16 și 17); pentru cereale și pentru vânzător nu spune încă nimic.
+
 ## Exemple de calcul al salariului
 
 În `vectors/payroll-md-2026.json` sunt exemple de salarii calculate lună de lună după metoda

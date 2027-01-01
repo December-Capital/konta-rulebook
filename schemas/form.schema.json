@@ -286,6 +286,68 @@
         },
         "source": {
           "$ref": "#/$defs/citation"
+        },
+        "blank": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          },
+          "description": "The columns left empty on a line that carries the mention. Cited by 'blankSource'."
+        },
+        "blankSource": {
+          "$ref": "#/$defs/citation"
+        },
+        "amendments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "effectiveFrom",
+              "source"
+            ],
+            "properties": {
+              "effectiveFrom": {
+                "type": "string",
+                "format": "date"
+              },
+              "source": {
+                "$ref": "#/$defs/citation"
+              }
+            }
+          },
+          "description": "Later acts that widened where the mention is written without changing its words or columns, each from its day."
+        },
+        "electronic": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "dash",
+            "text",
+            "source"
+          ],
+          "properties": {
+            "dash": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              },
+              "description": "The columns the electronic invoice shows a sign in instead of a figure."
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The sign."
+            },
+            "source": {
+              "$ref": "#/$defs/citation"
+            }
+          },
+          "description": "What the electronic invoice of SIA e-Factura shows on a line that carries the mention."
         }
       }
     },

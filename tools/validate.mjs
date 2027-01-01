@@ -21,6 +21,7 @@ import { validateCalendar } from "./validate-calendar.mjs";
 import { validateClassifiers } from "./validate-classifiers.mjs";
 import { validateForms } from "./validate-forms.mjs";
 import { validateReturns } from "./validate-returns.mjs";
+import { validateVat } from "./validate-vat.mjs";
 
 const root = resolve(import.meta.dirname, "..");
 const dataDir = join(root, "data");
@@ -414,7 +415,8 @@ const calendarSummary = await validateCalendar({ root, ajv, sets, fail, warn });
 
 const formSummary = await validateForms({ root, ajv, fail, warn });
 const classifierSummary = await validateClassifiers({ root, ajv, fail, warn });
-const returnSummary = await validateReturns({ root, ajv, fail, warn });
+const vat = await validateVat({ root, ajv, fail, warn });
+const returnSummary = await validateReturns({ root, ajv, fail, warn, cases: vat.cases });
 
 for (const warning of warnings) {
   console.warn(`warn  ${warning}`);
@@ -438,4 +440,5 @@ for (const { chart } of charts) {
 for (const line of calendarSummary) console.log(line);
 for (const line of classifierSummary) console.log(line);
 for (const line of formSummary) console.log(line);
+for (const line of vat.summary) console.log(line);
 for (const line of returnSummary) console.log(line);

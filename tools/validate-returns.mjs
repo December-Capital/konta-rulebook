@@ -3,7 +3,9 @@
  * Schema cannot say: every citation's source exists, a box code appears once and the boxes are in
  * the form's order, every printed row names boxes the return has and every box is on a row, a
  * formula names boxes the return has and nothing depends on itself, the formula the form prints
- * under a box says what its fill computes, no two boxes share an element of the electronic file,
+ * under a box says what its fill computes, a box that adds reverse-charge figures cites the
+ * instruction's sentence for them and names a case vat/md-reverse-charge.json has, no two boxes
+ * share an element of the electronic file,
  * an annex totals columns it has, its deadline is in the calendar, and an approved return carries
  * nothing unverified. Called from tools/validate.mjs.
  */
@@ -29,7 +31,7 @@ function printed(formula) {
 
 const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
 
-export async function validateReturns({ root, ajv, fail, warn }) {
+export async function validateReturns({ root, ajv, fail, warn, cases = [] }) {
   const dir = join(root, "returns");
   const schema = JSON.parse(await readFile(join(root, "schemas", "return.schema.json"), "utf8"));
   delete schema.$schema;
@@ -80,6 +82,7 @@ export async function validateReturns({ root, ajv, fail, warn }) {
       form.electronic?.source,
       ...form.header.map((h) => h.source),
       ...boxes.map((b) => b.source),
+      ...boxes.map((b) => b.plusSource),
       ...form.annexes.flatMap((a) => [a.source, a.requiredSource]),
     ].filter(Boolean);
 
@@ -120,6 +123,23 @@ export async function validateReturns({ root, ajv, fail, warn }) {
           if (!same(want.sum, has.sum) || !same(want.minus, has.minus)) {
             fail(shown, `box ${box.code} prints ${box.formula} and its fill computes something else.`);
           }
+        }
+      }
+    }
+
+    // Reverse-charge figures: a sentence of the instruction behind them, a case the rulebook has,
+    // and no case placed in a return whose periods end before the case starts.
+    for (const box of boxes) {
+      const plus = box.fill.plus ?? [];
+      if (plus.length > 0 && !box.plusSource) fail(shown, `box ${box.code} adds reverse-charge figures and cites nothing for them.`);
+      if (plus.length === 0 && box.plusSource) fail(shown, `box ${box.code} cites a sentence for figures it does not add.`);
+      for (const figure of plus) {
+        const id = figure.split(".")[2];
+        const found = cases.find((c) => c.id === id);
+        if (!found) {
+          fail(shown, `box ${box.code} adds ${figure}, a case vat/md-reverse-charge.json does not have.`);
+        } else if (form.effectiveTo && found.effectiveFrom > form.effectiveTo) {
+          fail(shown, `box ${box.code} adds ${figure}, a case that starts after the return's last period.`);
         }
       }
     }
@@ -181,9 +201,10 @@ export async function validateReturns({ root, ajv, fail, warn }) {
     }
     if (status === "draft") warn(shown, "status is draft — this return has not been checked against the act by a licensed accountant, nor against a return as filed.");
 
+    const placed = [...new Set(boxes.flatMap((b) => b.fill.plus ?? []).map((f) => f.split(".")[2]))];
     const read = boxes.filter((b) => b.fill.from).length;
     const computed = boxes.filter((b) => b.fill.sum).length;
-    summary.push(`ok    return ${form.id}: ${boxes.length} boxes (${read} read from the books, ${computed} computed), ${form.annexes.length} annexes, ${citations.length} citations validated.`);
+    summary.push(`ok    return ${form.id}: ${boxes.length} boxes (${read} read from the books, ${computed} computed), ${form.annexes.length} annexes, ${citations.length} citations validated${placed.length > 0 ? `; reverse charge placed: ${placed.join(", ")}` : ""}.`);
   }
 
   return summary;

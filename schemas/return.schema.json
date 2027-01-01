@@ -279,6 +279,10 @@
           },
           "source": {
             "$ref": "form.schema.json#/$defs/citation"
+          },
+          "plusSource": {
+            "$ref": "form.schema.json#/$defs/citation",
+            "description": "The instruction's sentence that puts the figures of 'fill.plus' in this box. Required with them."
           }
         }
       }
@@ -530,7 +534,7 @@
       }
     },
     "fill": {
-      "description": "What fills a box. Exactly one of: 'from', a figure a product reads from the books for the period; 'sum' (with 'minus' and 'notBelow'), a formula over other boxes of the same return; 'previous', boxes of the previous period's return added up; 'entered', a figure only a person knows.",
+      "description": "What fills a box. Exactly one of: 'from', a figure a product reads from the books for the period, with 'plus' where the instruction puts reverse-charge deliveries in the same box; 'sum' (with 'minus' and 'notBelow'), a formula over other boxes of the same return; 'previous', boxes of the previous period's return added up; 'entered', a figure only a person knows.",
       "oneOf": [
         {
           "type": "object",
@@ -558,6 +562,16 @@
                 "purchases.imported.value",
                 "purchases.imported.vat"
               ]
+            },
+            "plus": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^(purchases\\.reverseCharged\\.[a-z][a-z0-9_]*\\.(value|vat|deducted)|supplies\\.reverseCharged\\.[a-z][a-z0-9_]*\\.value)$"
+              },
+              "description": "Figures of reverse-charge deliveries added to the box beside 'from', each named after a case of vat/md-reverse-charge.json: purchases.reverseCharged.<case>.value (what was bought, without VAT), .vat (the VAT the buyer computed), .deducted (the part of it deducted); supplies.reverseCharged.<case>.value (what was sold with the mention, without VAT). A case no box names is placed nowhere: a product shows its figures beside the return and says so."
             }
           }
         },

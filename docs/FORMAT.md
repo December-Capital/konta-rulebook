@@ -46,6 +46,8 @@ forms/md-cash-*-2026.json      the cash orders and the cash book: forms the enti
 schemas/form.schema.json       the contract for a document form
 returns/md-tva12-2026.json     the VAT return TVA12 with TVA FACT and TVA LIVR: its boxes, what fills each, the instruction's sentence
 schemas/return.schema.json     the contract for a fiscal return
+vat/md-reverse-charge.json     the deliveries on which the buyer computes the VAT (Fiscal Code art. 101^7, 101^9): from when, for which goods
+schemas/vat-reverse-charge.schema.json  the contract for them
 calendar/md-holidays.json      the weekend, the Labour Code's public holidays, each year's transfers of rest days
 calendar/md-deadlines.json     filing and payment deadlines, who they apply to, the rule for a non-working day
 calendar/md-changes.json       changes in the law: from when, the value before and after, the act
@@ -186,15 +188,18 @@ approved one.
 `forms/` holds the layout of a primary document as its act prescribes it, so the product prints in
 the act's own numbering and words and never in labels of its own (rule 1). `md-factura-fiscala-2026`
 is the factură fiscală of OMF 118/2017, with every amendment found in Monitorul Oficial applied by
-us and the seven that touch it listed with each PDF's SHA-256: the title and every row and column a
+us and the ones that touch it listed, the earlier seven with each PDF's SHA-256: the title and every row and column a
 sales invoice of goods or services fills, in Romanian and in Russian as the bilingual form (Anexa
 nr. 1, read from the page image) prints them; who assigns the series and number (the State Tax
 Service, Instrucțiunea pct. 7); the languages it may be printed in (Romanian always, Ordinul pct. 5
-as OMF 66/2022 rewrote it); the zero rate's "0" and the reverse-charge mention; and the
-Instrucțiunea's sentence behind each, with its page. The transport rows and columns 10.10-10.12 are
+as OMF 66/2022 rewrote it); the zero rate's "0"; the reverse-charge mention (`reverseCharge`: its words and the column they
+are written in, the columns left empty on such a line, the later acts that widened it with the day
+each starts, and under `electronic` the sign SIA e-Factura shows instead of the rate and the VAT);
+and the Instrucțiunea's sentence behind each, with its page. The transport rows and columns 10.10-10.12 are
 not encoded. `tools/validate-forms.mjs` refuses a citation of a source the form does not list, an id
 twice, columns out of the act's order, a total or the reverse-charge mention naming a column the form
-lacks, and a required language it may not be printed in.
+lacks (the one it is written in, the ones it leaves empty), the mention written in a column it
+leaves empty, and a required language it may not be printed in.
 
 Some documents have no form in any act in force, only a list of what they must contain. The cash
 orders (`md-cash-receipt-order-2026`, `md-cash-payment-order-2026`) and the cash book
@@ -231,6 +236,10 @@ from 1 January 2026, and its page. It governs fiscal periods from January 2026.
   - `from`: a figure a product reads from the books for the period, by a name the schema lists
     (`supplies.standard.value`, `purchases.domestic.vat`, ...). What each name means is in the
     return's `notes`; a product that does not keep a figure leaves the box empty and says so.
+    With `plus`, the figures of reverse-charge deliveries the instruction puts in the same box,
+    each named after a case of `vat/md-reverse-charge.json`
+    (`purchases.reverseCharged.energy.vat`), and `plusSource` on the box, the instruction's
+    sentence for them. A case no box names is placed nowhere, and a product says so.
   - `sum`, with `minus` and `notBelow`: a formula over other boxes of the same return. Box 21 is
     13 less 20 and never under zero; box 23 is 20 less 13 and 24, never under zero.
   - `previous`: boxes of the previous period's return added up (box 19 is last month's box 23).
@@ -247,7 +256,8 @@ from 1 January 2026, and its page. It governs fiscal periods from January 2026.
 
 `tools/validate-returns.mjs` refuses a citation of a source the return does not list, a box twice or
 out of the form's order, a box on no row or on two, a formula naming a box the return lacks or
-depending on itself, a printed formula that differs from the fill, an element named twice, an annex
+depending on itself, a printed formula that differs from the fill, reverse-charge figures without
+the instruction's sentence or for a case the rulebook lacks, an element named twice, an annex
 totalling a column it lacks, a deadline the calendar does not have, two returns governing one day,
 and an approved return whose sources are unverified, or whose electronic layout, where it has one, no filed
 return has confirmed.
@@ -256,6 +266,31 @@ To read by hand before approving: Ordinul SFS 20/2023 and Ordinul IFPS 1164/2012
 amendment on legis.md (it refuses automated requests); the three readings the notes name (a settled
 advance taken back out of boxes 1 to 4, purchases without VAT left out of box 14, a later
 cancellation shown in the boxes of supplies rather than as an adjustment); and one return as filed.
+
+## VAT reverse charge
+
+`vat/md-reverse-charge.json` lists the deliveries within the country on which the buyer computes
+the VAT and declares it both as collected and as deductible, and the seller writes „Taxare inversă"
+on the invoice with no VAT: `energy` (Fiscal Code art. 101^7, electricity and natural gas to a
+trader, from 1 January 2026) and `cereals` (art. 101^9, the cereals and oilseeds at the tariff
+positions the article lists, from 1 January 2027). Each case has the day it starts, who the parties
+must be, the goods with the tariff positions the act names, what else the act asks of the buyer
+(which a product cannot check and shows as a sentence), and the act's sentences for the seller, the
+buyer and the lost deduction, each with its page in Monitorul Oficial.
+
+Reverse charge is not a rate: the goods keep the rate of art. 96, so a product keeps the case
+beside the line's rate. The mention's words and columns are in the factură fiscală's form; the
+boxes of a return that take the figures are in `returns/`; the accounts for the VAT the buyer
+computes are `ledger.purchases.reverse_charge.collected_account` and `.deductible_account` in the
+rule sets. Not here, because the VAT is paid to the budget: art. 95 alin. (1) lit. e) and f),
+imported services, energy bought from outside the country.
+
+`tools/validate-vat.mjs` refuses a citation of a source the file does not list, a case or a tariff
+position twice, positions without a citation, and an approved file with unverified sources.
+
+To ask the compliance owner before approving: the box of TVA12 for the buyer of art. 101^9's goods
+and for the seller of any of them (the instruction in force on 1 January 2027 has no sentence for
+either); the entry for the computed VAT; an advance before such a delivery.
 
 ## Adding or changing a rule
 
