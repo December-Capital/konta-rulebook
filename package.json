@@ -43,6 +43,6 @@
     "contabilitate"
   ],
   "devDependencies": {
-    "nodemailer": "^10.4.0"
+    "nodemailer": "^11.4.1"
   }
 }
