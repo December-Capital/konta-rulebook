@@ -1,0 +1,211 @@
+{
+  "$schema": "../schemas/vat-reverse-charge.schema.json",
+  "id": "md-reverse-charge",
+  "jurisdiction": "MD",
+  "publishedOn": "2027-01-01",
+  "status": "draft",
+  "notes": "DRAFT, not checked by a licensed accountant. The deliveries within the country on which the buyer, not the seller, computes the VAT (Fiscal Code art. 101^7 and 101^9), each with the day it starts, the parties, the goods and the act's own sentences. A product offers a case on an invoice line only on days the case is in force and between VAT payers; the rate of the goods stays the line's own (electricity at the standard rate; cereals and oilseeds at the reduced rate of art. 96 alin. (2) pct. 2) lit. g) until 31 December 2027), so reverse charge is not a rate. Not here, because the VAT is paid to the budget and not both collected and deducted: the property of art. 95 alin. (1) lit. e) and f), imported services, and energy bought from a seller outside the country (art. 101 alin. (1^1) and (1^2)). The buyer's condition for energy (a licence from ANRE, buying to resell, own use of at most 1%, on SFS's list by its own declaration) is something a product cannot check and shows as a sentence. Law 247/2026 art. III pct. 38 rewrote the opening of art. 101^7 alin. (3) pct. 1) from 1 January 2027 (the market operator is named by its licence for the day-ahead and intraday markets; 'de comercializare' became 'de trading' at lit. a)); the sentence kept here says what both versions say. The Russian and English wording is our translation. Where a return shows these deliveries is in returns/, box by box with the instruction's sentence; for art. 101^9 and for the seller's side the instruction in force on 1 January 2027 has no sentence.",
+  "sources": [
+    {
+      "act": "Legea nr. 139 din 12.06.2025 pentru modificarea unor acte normative (Codul fiscal: taxarea inversă la energia electrică și gazele naturale)",
+      "article": "art. I pct. 5 (Codul fiscal art. 101^7); art. III alin. (1)",
+      "publication": "Monitorul Oficial nr. 340-342, art. 389, 28.06.2025",
+      "url": "https://monitorul.gov.md/ro/monitor/3114",
+      "readIn": "act",
+      "readOn": "2027-01-01",
+      "verified": false
+    },
+    {
+      "act": "Legea nr. 247 din 22.10.2026 pentru modificarea unor acte normative (simplificarea legislației fiscale și vamale)",
+      "article": "art. III pct. 38 (Codul fiscal art. 101^7 alin. (3) pct. 1)) și pct. 39 (art. 101^9); art. XVIII alin. (1)",
+      "publication": "Monitorul Oficial nr. 543-544, art. 588, 31.10.2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3368",
+      "readIn": "act",
+      "readOn": "2027-01-01",
+      "verified": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "energy",
+      "effectiveFrom": "2026-01-01",
+      "article": "Codul fiscal art. 101^7",
+      "title": {
+        "ro": "Energie electrică și gaze naturale, către un comerciant (art. 101⁷)",
+        "ru": "Электроэнергия и природный газ, торговцу (ст. 101⁷)",
+        "en": "Electricity and natural gas, to a trader (art. 101⁷)"
+      },
+      "parties": "vat_payers",
+      "buyerCondition": {
+        "text": {
+          "ro": "Cumpărătorul este comerciant: are licență de la ANRE, cumpără pentru revânzare, iar consumul propriu este de cel mult 1%; se află în lista SFS, în baza declarației pe propria răspundere.",
+          "ru": "Покупатель является торговцем: имеет лицензию НАРЭ, покупает для перепродажи, а собственное потребление не превышает 1%; состоит в списке ГНС на основании декларации под собственную ответственность.",
+          "en": "The buyer is a trader: it holds a licence from ANRE, buys to resell and uses at most 1% itself; it is on SFS's list by its own declaration."
+        },
+        "source": {
+          "sourceIndex": 0,
+          "article": "art. 101^7 alin. (1), (3) și (4)",
+          "page": 25,
+          "quote": "Prevederile prezentului articol se aplică livrărilor de energie electrică și de gaze naturale prevăzute pentru tranzacțiile desfășurate între subiecții înregistrați ca plătitori de TVA, atunci când cumpărătorul are statut de comerciant conform prevederilor alin. (3)."
+        }
+      },
+      "goods": [
+        {
+          "name": {
+            "ro": "Energie electrică",
+            "ru": "Электроэнергия",
+            "en": "Electricity"
+          }
+        },
+        {
+          "name": {
+            "ro": "Gaze naturale",
+            "ru": "Природный газ",
+            "en": "Natural gas"
+          }
+        }
+      ],
+      "seller": {
+        "sourceIndex": 0,
+        "article": "art. 101^7 alin. (2)",
+        "page": 25,
+        "quote": "Vânzătorul are obligația să înscrie pe factura fiscală mențiunea „Taxare inversă”, fără a înscrie suma TVA aferentă acestor livrări."
+      },
+      "buyer": {
+        "sourceIndex": 0,
+        "article": "art. 101^7 alin. (2)",
+        "page": 25,
+        "quote": "Suma TVA aferentă acestor mărfuri este calculată de comerciant și înregistrată atât ca TVA colectată, cât și ca TVA deductibilă în declarația de TVA prevăzută la art. 115 alin. (1)."
+      },
+      "warning": {
+        "text": {
+          "ro": "Dacă vânzătorul trece TVA pe factură, fără mențiune, cumpărătorul care o deduce pierde dreptul la deducere pentru această procurare.",
+          "ru": "Если продавец указал НДС в накладной без отметки, покупатель, который его вычитает, теряет право на вычет по этой покупке.",
+          "en": "If the seller writes VAT on the invoice, without the note, a buyer who deducts it loses the right to deduct for this purchase."
+        },
+        "source": {
+          "sourceIndex": 0,
+          "article": "art. 101^7 alin. (5)",
+          "page": 26,
+          "quote": "În cazul neaplicării taxării inverse și în situația în care vânzătorul emite o factură fiscală cu suma TVA pentru operațiunile prevăzute la alin. (3) și nu face mențiunea „Taxare inversă” în respectiva factură fiscală, iar comerciantul a dedus suma TVA înscrisă în factura fiscală, acesta își pierde dreptul de deducere pentru achiziția respectivă."
+        }
+      }
+    },
+    {
+      "id": "cereals",
+      "effectiveFrom": "2027-01-01",
+      "article": "Codul fiscal art. 101^9",
+      "title": {
+        "ro": "Cereale și semințe oleaginoase (art. 101⁹)",
+        "ru": "Зерновые и масличные (ст. 101⁹)",
+        "en": "Cereals and oilseeds (art. 101⁹)"
+      },
+      "parties": "vat_payers",
+      "goods": [
+        {
+          "tariffPosition": "1001",
+          "name": {
+            "ro": "Grâu și meslin",
+            "ru": "Пшеница и меслин",
+            "en": "Wheat and meslin"
+          }
+        },
+        {
+          "tariffPosition": "1002",
+          "name": {
+            "ro": "Secară",
+            "ru": "Рожь",
+            "en": "Rye"
+          }
+        },
+        {
+          "tariffPosition": "1003",
+          "name": {
+            "ro": "Orz",
+            "ru": "Ячмень",
+            "en": "Barley"
+          }
+        },
+        {
+          "tariffPosition": "1004",
+          "name": {
+            "ro": "Ovăz",
+            "ru": "Овёс",
+            "en": "Oats"
+          }
+        },
+        {
+          "tariffPosition": "1005",
+          "name": {
+            "ro": "Porumb",
+            "ru": "Кукуруза",
+            "en": "Maize"
+          }
+        },
+        {
+          "tariffPosition": "1007",
+          "name": {
+            "ro": "Sorg",
+            "ru": "Сорго",
+            "en": "Sorghum"
+          }
+        },
+        {
+          "tariffPosition": "1201",
+          "name": {
+            "ro": "Boabe de soia, chiar sfărâmate",
+            "ru": "Соевые бобы, дроблёные или недроблёные",
+            "en": "Soya beans, whether or not broken"
+          }
+        },
+        {
+          "tariffPosition": "1205",
+          "name": {
+            "ro": "Semințe de rapiță sau de rapiță sălbatică, chiar sfărâmate",
+            "ru": "Семена рапса или кользы, дроблёные или недроблёные",
+            "en": "Rape or colza seeds, whether or not broken"
+          }
+        },
+        {
+          "tariffPosition": "120600",
+          "name": {
+            "ro": "Semințe de floarea-soarelui, chiar sfărâmate",
+            "ru": "Семена подсолнечника, дроблёные или недроблёные",
+            "en": "Sunflower seeds, whether or not broken"
+          }
+        }
+      ],
+      "goodsSource": {
+        "sourceIndex": 1,
+        "article": "art. III pct. 39: art. 101^9 alin. (4), tabelul",
+        "page": 20,
+        "quote": "Pozițiile tarifare aferente cerealelor și culturilor industriale, inclusiv semințelor oleaginoase prevăzute la alin. (1), sunt următoarele:"
+      },
+      "seller": {
+        "sourceIndex": 1,
+        "article": "art. III pct. 39: art. 101^9 alin. (2)",
+        "page": 20,
+        "quote": "Vânzătorul are obligația să înscrie pe factura fiscală mențiunea „Taxare inversă”, fără a înscrie suma TVA aferentă acestor livrări."
+      },
+      "buyer": {
+        "sourceIndex": 1,
+        "article": "art. III pct. 39: art. 101^9 alin. (2)",
+        "page": 20,
+        "quote": "Suma TVA aferentă acestor mărfuri este calculată de beneficiar și înregistrată atât ca TVA colectată, cât și ca TVA deductibilă în declarația de TVA prevăzută la art. 115 alin. (1)."
+      },
+      "warning": {
+        "text": {
+          "ro": "Dacă vânzătorul trece TVA pe factură, fără mențiune, cumpărătorul care o deduce pierde dreptul la deducere pentru această procurare.",
+          "ru": "Если продавец указал НДС в накладной без отметки, покупатель, который его вычитает, теряет право на вычет по этой покупке.",
+          "en": "If the seller writes VAT on the invoice, without the note, a buyer who deducts it loses the right to deduct for this purchase."
+        },
+        "source": {
+          "sourceIndex": 1,
+          "article": "art. III pct. 39: art. 101^9 alin. (3)",
+          "page": 20,
+          "quote": "În cazul neaplicării taxării inverse și în situația în care vânzătorul emite o factură fiscală cu suma TVA pentru operațiunile prevăzute la alin. (1) și nu face mențiunea „Taxare inversă” în respectiva factură fiscală, iar beneficiarul a dedus suma TVA înscrisă în factura fiscală, acesta își pierde dreptul de deducere pentru achiziția respectivă."
+        }
+      }
+    }
+  ]
+}

@@ -544,6 +544,20 @@
       "confidence": "unverified",
       "note": "Carried over unchanged from md-2026: the chart of accounts is unchanged, and so is the open question. Chapter III prescribes neither choice: holding deductible VAT on 2252 and offsetting it against 5344 is the act's own path; debiting 534 (5344) directly, as the product does, is common practice. To be decided by the compliance owner."
     },
+    "ledger.purchases.reverse_charge.collected_account": {
+      "text": "534",
+      "unit": "code",
+      "sourceIndex": 12,
+      "confidence": "unverified",
+      "note": "Carried over unchanged from md-2026: the chart of accounts is unchanged, and so is the open question. The account credited with the VAT a buyer computes on a delivery made with the „Taxare inversă” mention (Fiscal Code art. 101^7 alin. (2), and art. 101^9 alin. (2) from 2027: the VAT is recorded as collected). Chapter III names no entry for it; 534 Datorii față de buget (5344) is credited as for VAT charged on sales. To be decided by the compliance owner, with ledger.purchases.reverse_charge.deductible_account: 534 on both sides, or through 225."
+    },
+    "ledger.purchases.reverse_charge.deductible_account": {
+      "text": "534",
+      "unit": "code",
+      "sourceIndex": 12,
+      "confidence": "unverified",
+      "note": "Carried over unchanged from md-2026: the chart of accounts is unchanged, and so is the open question. The account debited with the part of that VAT the buyer deducts (the same articles: recorded as deductible too), the same account ledger.purchases.vat_account debits for a supplier's VAT, with the same open choice between 534 (5344) directly and 2252. The part that cannot be deducted is not posted here but added to the cost of what was bought."
+    },
     "ledger.payments.bank_account": {
       "text": "242",
       "unit": "code",

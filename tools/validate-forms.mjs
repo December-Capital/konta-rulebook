@@ -1,7 +1,8 @@
 /**
  * Validates every document form in forms/ against schemas/form.schema.json, then what a JSON
  * Schema cannot say: every citation's source exists (the layout's too), field and column ids are
- * unique, columns are in the act's order, a total and the reverse-charge mention name columns the form has, the
+ * unique, columns are in the act's order, a total and the reverse-charge mention (its column, the
+ * columns it leaves empty, the ones the electronic invoice shows a sign in) name columns the form has, the
  * required language is one it may be printed in, and an approved form carries nothing unverified.
  * Called from tools/validate.mjs.
  */
@@ -59,6 +60,9 @@ export async function validateForms({ root, ajv, fail, warn }) {
       form.layout?.source,
       form.zeroRate?.source,
       form.reverseCharge?.source,
+      form.reverseCharge?.blankSource,
+      form.reverseCharge?.electronic?.source,
+      ...(form.reverseCharge?.amendments ?? []).map((a) => a.source),
       ...form.fields.map((f) => f.source),
       ...form.columns.map((c) => c.source),
       ...form.totals.map((t) => t.source),
@@ -82,6 +86,15 @@ export async function validateForms({ root, ajv, fail, warn }) {
     }
     if (form.reverseCharge && !codes.includes(form.reverseCharge.column)) {
       fail(shown, `the reverse-charge mention goes in column ${form.reverseCharge.column}, which the form does not have.`);
+    }
+    if (form.reverseCharge) {
+      const named = [...(form.reverseCharge.blank ?? []), ...(form.reverseCharge.electronic?.dash ?? [])];
+      for (const code of named) if (!codes.includes(code)) fail(shown, `a reverse-charge line leaves column ${code} empty, which the form does not have.`);
+      if (form.reverseCharge.blank && !form.reverseCharge.blankSource) fail(shown, "the reverse-charge mention leaves columns empty and cites nothing for it.");
+      if ((form.reverseCharge.blank ?? []).includes(form.reverseCharge.column)) fail(shown, "the reverse-charge mention is written in a column it leaves empty.");
+      for (const change of form.reverseCharge.amendments ?? []) {
+        if (change.effectiveFrom < form.effectiveFrom) fail(shown, "a reverse-charge amendment starts before the form does.");
+      }
     }
     if (!form.languages.allowed.includes(form.languages.required)) fail(shown, "the required language is not one it may be printed in.");
 

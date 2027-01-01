@@ -1,0 +1,239 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://december-capital.github.io/konta-rulebook/schemas/vat-reverse-charge.schema.json",
+  "title": "Konta VAT reverse-charge cases",
+  "description": "The deliveries on which the buyer computes the VAT instead of the seller, as the Fiscal Code names them: from which day, between whom, for which goods, and the act's sentences for the seller and the buyer. A product offers a case on an invoice line from this and nothing of its own; the rate stays the line's.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "jurisdiction",
+    "publishedOn",
+    "status",
+    "sources",
+    "cases"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^md-[a-z0-9-]+$"
+    },
+    "jurisdiction": {
+      "const": "MD"
+    },
+    "publishedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "approved",
+        "superseded"
+      ]
+    },
+    "approvedBy": {
+      "type": "string"
+    },
+    "approvedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "act",
+          "article",
+          "publication",
+          "url",
+          "verified"
+        ],
+        "properties": {
+          "act": {
+            "type": "string",
+            "minLength": 1
+          },
+          "article": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publication": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The issue of Monitorul Oficial, its article number and date."
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "readIn": {
+            "type": "string",
+            "enum": [
+              "act",
+              "consolidated"
+            ]
+          },
+          "readOn": {
+            "type": "string",
+            "format": "date"
+          },
+          "verified": {
+            "type": "boolean",
+            "description": "True only once a licensed accountant has read the act."
+          }
+        }
+      }
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "effectiveFrom",
+          "article",
+          "title",
+          "parties",
+          "goods",
+          "seller",
+          "buyer"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "description": "What a product keeps on an invoice line, and what a return's figures are named after. Never reused for another case."
+          },
+          "effectiveFrom": {
+            "type": "string",
+            "format": "date",
+            "description": "The first day of delivery the case applies to."
+          },
+          "effectiveTo": {
+            "type": "string",
+            "format": "date",
+            "description": "The last day; left out while the article is in force."
+          },
+          "article": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "parties": {
+            "type": "string",
+            "enum": [
+              "vat_payers"
+            ],
+            "description": "Who the seller and the buyer must be: both registered as VAT payers."
+          },
+          "buyerCondition": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "source"
+            ],
+            "properties": {
+              "text": {
+                "$ref": "#/$defs/text"
+              },
+              "source": {
+                "$ref": "form.schema.json#/$defs/citation"
+              }
+            },
+            "description": "What else the act asks of the buyer, which a product cannot check and shows to the person."
+          },
+          "goods": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "tariffPosition": {
+                  "type": "string",
+                  "pattern": "^[0-9]{4,10}$",
+                  "description": "The position of the goods nomenclature the act names, where it names one."
+                },
+                "name": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            }
+          },
+          "goodsSource": {
+            "$ref": "form.schema.json#/$defs/citation"
+          },
+          "seller": {
+            "$ref": "form.schema.json#/$defs/citation",
+            "description": "The act's sentence on what the seller writes on the invoice."
+          },
+          "buyer": {
+            "$ref": "form.schema.json#/$defs/citation",
+            "description": "The act's sentence on what the buyer computes and declares."
+          },
+          "warning": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "source"
+            ],
+            "properties": {
+              "text": {
+                "$ref": "#/$defs/text"
+              },
+              "source": {
+                "$ref": "form.schema.json#/$defs/citation"
+              }
+            },
+            "description": "What the act takes away when the mechanism is not applied, said to the buyer."
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ro",
+        "ru",
+        "en"
+      ],
+      "properties": {
+        "ro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ru": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

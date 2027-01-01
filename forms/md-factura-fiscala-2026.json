@@ -11,7 +11,7 @@
   "effectiveTo": null,
   "publishedOn": "2026-10-15",
   "status": "draft",
-  "notes": "DRAFT. The factură fiscală as OMF 118/2017 lays it out (Anexa nr. 1, the bilingual form, read from the page image because the PDF's text layer is broken; Anexa nr. 2, the Instrucțiune), with every later amendment found in Monitorul Oficial's tables of contents from September 2017 to October 2026 applied by us: 143/2017, 39/2018, 72/2019, 88/2019, 170/2019, 96/2021, 66/2022, 28/2024, 158/2024, 135/2025 and 47/2026 (the seven that touch what is here are in sources). No consolidated text was read (legis.md refuses automated requests). Only what a sales invoice of goods or services fills is encoded: the transport rows (3, 5-9, 15, 16, 18-22) and columns 10.10-10.12 are not. The Instrucțiune approved by HG 294/1998, to which pct. 10 refers for the mandatory indicators, and Codul fiscal art. 117 were not read. Page numbers are the physical pages of the PDF named in each source.",
+  "notes": "DRAFT. The factură fiscală as OMF 118/2017 lays it out (Anexa nr. 1, the bilingual form, read from the page image because the PDF's text layer is broken; Anexa nr. 2, the Instrucțiune), with every later amendment found in Monitorul Oficial's tables of contents from September 2017 to October 2026 applied by us: 143/2017, 39/2018, 72/2019, 88/2019, 170/2019, 96/2021, 66/2022, 28/2024, 158/2024, 135/2025, 47/2026 and 189/2026 (the eight that touch what is here are in sources). The reverse-charge mention: its words and column 10.9 (pct. 11 subpct. 19)), column 10.7 left empty (subpct. 17)), both for art. 101^7 from 2026 and for art. 101^9 too from 1 January 2027 (OMF 189/2026, under 'amendments'; the order's section V, the self-invoice of the packaging deposit system, is not encoded); the instruction says nothing of column 10.6 for such a line, and what SIA e-Factura shows instead (a dash in 10.6 and 10.7, SFS Order 121/2026) is under 'electronic'. Which deliveries carry the mention is in vat/md-reverse-charge.json. No consolidated text was read (legis.md refuses automated requests). Only what a sales invoice of goods or services fills is encoded: the transport rows (3, 5-9, 15, 16, 18-22) and columns 10.10-10.12 are not. The Instrucțiune approved by HG 294/1998, to which pct. 10 refers for the mandatory indicators, and Codul fiscal art. 117 were not read. Page numbers are the physical pages of the PDF named in each source.",
   "sources": [
     {
       "act": "Ordinul Ministrului Finanțelor nr. 118 din 28.08.2017 cu privire la factura fiscală (ordinul, Anexa nr. 1 formularul, Anexa nr. 2 Instrucțiunea)",
@@ -60,6 +60,20 @@
       "publication": "Monitorul Oficial nr. 156-159, art. 281, 09.04.2026",
       "article": "partea 3, p. 1-2, SHA-256 cdd44cf5f07bfe9e35c90b5bb190a875810452e819757d3273142fdb1eddf9ef",
       "url": "https://monitorul.gov.md/ro/monitor/3256",
+      "verified": false
+    },
+    {
+      "act": "Ordinul Ministrului Finanțelor nr. 189 din 30.12.2026",
+      "publication": "Monitorul Oficial nr. 698-701, art. 1096, 31.12.2026",
+      "article": "partea 3, p. 63; aplicabil de la 1 ianuarie 2027",
+      "url": "https://monitorul.gov.md/ro/monitor/3414",
+      "verified": false
+    },
+    {
+      "act": "Ordinul Serviciului Fiscal de Stat nr. 121 din 04.03.2026 (modificarea Regulamentului SIA „e-Factura”, aprobat prin Ordinul SFS nr. 317/2020)",
+      "publication": "Monitorul Oficial nr. 112-115, art. 180, 12.03.2026",
+      "article": "partea 3, p. 135; în vigoare din 1 ianuarie 2026",
+      "url": "https://monitorul.gov.md/ro/monitor/3239",
       "verified": false
     }
   ],
@@ -357,6 +371,39 @@
       "article": "Instrucțiunea, pct. 11 subpct. 19), în redacția OMF 135/2025",
       "page": 32,
       "quote": "în coloana respectivă se indică mențiunea „Taxare inversă”"
+    },
+    "blank": [
+      "10.7"
+    ],
+    "blankSource": {
+      "sourceIndex": 5,
+      "article": "Instrucțiunea, pct. 11 subpct. 17), completat prin OMF 135/2025",
+      "page": 32,
+      "quote": "Pentru operațiunile efectuate în conformitate cu art. 101⁷ din Codul fiscal, coloana respectivă nu se completează."
+    },
+    "amendments": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "source": {
+          "sourceIndex": 7,
+          "article": "pct. 1 subpct. 1) și 2): Instrucțiunea, pct. 3 subpct. 1) lit. c), pct. 11 subpct. 17) și 19)",
+          "page": 63,
+          "quote": "la subpunctul 17) ultima propoziție după textul „art.101⁷” se adaugă textul „ și art.101⁹”; b) la subpunctul 19), alineatul cinci după textul „art. 101⁷” se completează cu textul „ , precum și art. 101⁹”."
+        }
+      }
+    ],
+    "electronic": {
+      "dash": [
+        "10.6",
+        "10.7"
+      ],
+      "text": "-",
+      "source": {
+        "sourceIndex": 8,
+        "article": "pct. 1 subpct. 1): Regulamentul SIA „e-Factura”, pct. 36²",
+        "page": 135,
+        "quote": "În cazul aplicării mențiunii „Taxare inversă”, de către un plătitor de TVA, coloana 10.6 „Cota TVA, %” și coloana 10.7 „Suma totală a TVA, lei” nu se completează, indicându-se semnul „–”, iar în coloana 10.8 se înscrie valoarea totală a operațiunii"
+      }
     }
   },
   "totals": [

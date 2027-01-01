@@ -103,7 +103,8 @@
         "calendar",
         "data",
         "returns",
-        "forms"
+        "forms",
+        "vat"
       ],
       "match": [
         "transfer\\w* (?:a |al )?(?:unor |unei )?zil\\w* de (?:odihn|repaus)",
@@ -435,7 +436,7 @@
           {
             "act": "Ordinul MF 189/2026",
             "key": "nr. 189, 30 decembrie 2026",
-            "note": "Amends the tax invoice instruction (Order 118/2017) from 1 January 2027: the „Taxare inversă” note for Fiscal Code art. 101^9 too (cereals and oilseeds between VAT payers, Law 247/2026 art. III pct. 39) and a section V on the self-invoice for the handling tariff of the packaging deposit system. Recorded in calendar/md-changes.json (invoice-instruction-2027, reverse-charge-cereals-2027); forms/md-factura-fiscala-2026.json was not changed and wants a reading against it. Read 2027-01-01 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3414, Part III, art. 1096)."
+            "note": "Amends the tax invoice instruction (Order 118/2017) from 1 January 2027: the „Taxare inversă” note for Fiscal Code art. 101^9 too (cereals and oilseeds between VAT payers, Law 247/2026 art. III pct. 39) and a section V on the self-invoice for the handling tariff of the packaging deposit system. Recorded in calendar/md-changes.json (invoice-instruction-2027, reverse-charge-cereals-2027); forms/md-factura-fiscala-2026.json has it since 2027-01-01 (reverseCharge.amendments), with the column the mention leaves empty; which deliveries carry the mention is in vat/md-reverse-charge.json. Read 2027-01-01 from the text in Monitorul Oficial (monitorul.gov.md/ro/monitor/3414, Part III, art. 1096)."
           },
           {
             "act": "Ordinul SFS 666/2026",
